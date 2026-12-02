@@ -4,15 +4,15 @@ title: "Secção 17 — Saúde materna, do recém-nascido e da criança, e plane
 
 Consulta pré-natal, partos e cuidados obstétricos de urgência, consulta pós-parto, rastreios e cuidados ao recém-nascido, cuidados à criança menor de 5 anos e planeamento familiar.
 
-[65 campos, contra 6 na Ficha 19_01; mais 11 se o bloco do recém-nascido pequeno ou doente (17.3.2) for incluído.]{.campos}
+[76 campos, contra 6 na Ficha 19_01.]{.campos}
 
 ::: {.tempo-aplicacao}
 **Tempo estimado de aplicação, em minutos**
 
 | Forma de recolha | Todas as portas abertas | Todas as portas fechadas |
 |---|:-:|:-:|
-| Com visita (presencial, com inquiridor) | 16 | 5 |
-| Autorreferida | 11 | 3 |
+| Com visita (presencial, com inquiridor) | 16 | 3 |
+| Autorreferida | 11 | 2 |
 :::
 
 <details class="medir-seccao">
@@ -25,7 +25,7 @@ Consulta pré-natal, partos e cuidados obstétricos de urgência, consulta pós-
 | 17.2 a 17.2.4 | Partos, CONU-B e CONU-C, funções-sinal, cobertura 24 horas [(23 indicadores do HHFA)]{.hhfa} |
 | 17.3 | Consulta pós-parto à mãe e ao recém-nascido [(2 indicadores do HHFA)]{.hhfa} |
 | 17.3.1.0 a 17.3.1.8 | Rastreios do recém-nascido, realizados na unidade ou por envio de amostra [(medida própria do Mapa Sanitário)]{.hhfa} |
-| 17.3.2.0 a 17.3.2.10 | Cuidados ao recém-nascido pequeno ou doente (a decidir) [(13 indicadores do HHFA, se incluído)]{.hhfa} |
+| 17.3.2.0 a 17.3.2.10 | Cuidados ao recém-nascido pequeno ou doente [(13 indicadores do HHFA)]{.hhfa} |
 | 17.4 e 17.4.1 | Cuidados à criança menor de 5 anos, serviço a serviço [(12 indicadores do HHFA)]{.hhfa} |
 | 17.4.2 | Procura activa de crianças menores de 1 ano que faltam à puericultura [(medida própria do Mapa Sanitário)]{.hhfa} |
 | 17.5 a 17.5.12 | Planeamento familiar, método a método [(16 indicadores do HHFA)]{.hhfa} |
@@ -630,12 +630,10 @@ A escala de três níveis é a mesma dos blocos de laboratório, pela mesma raz�
 **Nota para a revisão:** se for preciso cortar, as linhas 3 a 6 são as de menor exequibilidade na rede de cuidados primários e as candidatas naturais; as linhas 1, 2, 7 e 8 fazem-se com uma punção e um papel de filtro.
 :::
 
-## 17.3.2.0 · Recém-nascido pequeno ou doente — porta [A DECIDIR]{.etiqueta .decidir}
+## 17.3.2.0 · Recém-nascido pequeno ou doente — porta [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
-
-Só se o bloco for incluído.
 
 **Indicador.** Percentagem de unidades sanitárias que prestam cuidados em internamento ao recém-nascido pequeno ou doente.
 
@@ -648,7 +646,7 @@ Só se o bloco for incluído.
 </details>
 
 ::: {.hhfa .fonte-indicadores}
-**Fonte dos indicadores** · catálogo do HHFA (OMS) · só se o bloco for incluído
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
 
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|
@@ -672,23 +670,21 @@ Esta unidade sanitária presta cuidados em internamento ao recém-nascido pequen
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Se a resposta for «Não», terminar o bloco.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Se a resposta for «Não», saltar para 17.4.
 :::
 
 ::: {.nota .interno}
-**Fica registado para decisão.** Trata dos cuidados ao recém-nascido pequeno ou doente, que a proposta ainda não cobre.
+**Incluído** por decisão de 2 de Dezembro de 2026. Trata dos cuidados ao recém-nascido pequeno ou doente.
 
 É **declarada** — não exige observação —, são 11 campos para 13 indicadores, e **nada há a inventar: as perguntas existem, estão validadas e têm indicador**. Ao contrário dos rastreios de 17.3.1, aqui o retorno é imediato.
 
 A porta de três níveis distingue a unidade com unidade de cuidados especiais da que interna recém-nascidos doentes nas enfermarias comuns — distinção que a secção 9 não capta, porque a lista de camas decompõe por especialidade e por sexo da enfermaria e tem UCI neonatal, mas não cuidados especiais neonatais.
 :::
 
-## 17.3.2.1 a 17.3.2.10 · Cuidados ao recém-nascido pequeno ou doente [A DECIDIR]{.etiqueta .decidir}
+## 17.3.2.1 a 17.3.2.10 · Cuidados ao recém-nascido pequeno ou doente [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
-
-Só se o bloco for incluído.
 
 **Indicadores.**
 
@@ -702,7 +698,7 @@ Só se o bloco for incluído.
 </details>
 
 ::: {.hhfa .fonte-indicadores}
-**Fonte dos indicadores** · catálogo do HHFA (OMS) · só se o bloco for incluído
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
 
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|

@@ -400,3 +400,22 @@ Quesitos novos na secção 6, sem renumerar os outros. O 6.2 (fonte de electrici
 | 6.2.4.1 | Verificação (só na recolha com visita) |
 | 6.2.5 | Funcionamento dos painéis solares |
 | 6.2.6 | Utilização da energia solar |
+
+## Decisões sobre as pendências (2 de Dezembro de 2026)
+
+Sem renumerar os quesitos existentes. Os quesitos 20.1.4 a 20.1.8 traduzem as perguntas 902 a 935 do questionário do HHFA.
+
+| Código | Quesito | HHFA |
+|---|---|---|
+| 10.1.9, 10.1.24, 10.1.25 | Ecógrafos por tipo de exame (antes: obstetrícia e geral) | — |
+| 20.1.4 | Gestão de fundos pela unidade (porta) | Q902 |
+| 20.1.4.1 | Conta bancária própria | Q903 |
+| 20.1.4.2 | Autonomia no uso dos fundos | Q904 |
+| 20.1.5 | Linhas orçamentais | Q917 |
+| 20.1.6 | Fundos de outras fontes (porta) | Q920 |
+| 20.1.6.1 | Peso de cada fonte | Q922 |
+| 20.1.7 | Taxas cobradas aos utentes (porta) | Q926 |
+| 20.1.7.1 | Taxas no ambulatório e no internamento | Q927, Q929 |
+| 20.1.7.2 | Serviços pelos quais se cobram taxas | Q933 (sem a linha 11) |
+| 20.1.7.3 e 20.1.7.3.1 | Isenções e descontos, e verificação | Q931 |
+| 20.1.8 e 20.1.8.1 | Auditoria financeira externa, e verificação | Q935 |

@@ -4,7 +4,7 @@ title: "Secção 16 — Vacinação"
 
 Vacinação de rotina: periodicidade, vacinas administradas, rupturas de stock, cadeia de frio e procura activa de crianças com doses em atraso.
 
-[28 campos, contra 6 na Ficha 19_01.]{.campos}
+[39 campos, contra 6 na Ficha 19_01.]{.campos}
 
 ::: {.tempo-aplicacao}
 **Tempo estimado de aplicação, em minutos**
@@ -21,7 +21,7 @@ Vacinação de rotina: periodicidade, vacinas administradas, rupturas de stock, 
 | Quesito | O que se obtém |
 |---|---|
 | 16.1 a 16.1.2 | Unidades que vacinam, periodicidade e antigénios oferecidos [(30 indicadores do HHFA)]{.hhfa} |
-| 16.1.3 | Rupturas de stock por antigénio nos últimos 3 meses [(a decidir nesta revisão; 11 indicadores do HHFA, se incluída)]{.hhfa} |
+| 16.1.3 | Rupturas de stock por antigénio nos últimos 3 meses [(11 indicadores do HHFA)]{.hhfa} |
 | 16.1.4.1 a 16.1.4.9 | Cadeia de frio: caixa térmica e porta-vacinas, frigorífico, monitorização e temperatura [(4 indicadores do HHFA)]{.hhfa} |
 | 16.1.5 | Procura activa de crianças com doses de vacina em atraso [(medida própria do Mapa Sanitário)]{.hhfa} |
 
@@ -43,7 +43,7 @@ Vacinação de rotina: periodicidade, vacinas administradas, rupturas de stock, 
 
 **Desagregação:** categoria da unidade (2.6), província, município e zona (2.11).
 
-**Função no formulário.** É a porta do bloco da vacinação. As unidades com resposta 1 formam o denominador dos indicadores de 16.1.1, 16.1.2, 16.1.3 (se incluída) e 16.1.5. As unidades com resposta 1 ou 2 formam o denominador da cadeia de frio (16.1.4.1 a 16.1.4.9). As unidades com resposta 3 saltam para a secção 17 e não entram em nenhum destes denominadores.
+**Função no formulário.** É a porta do bloco da vacinação. As unidades com resposta 1 formam o denominador dos indicadores de 16.1.1, 16.1.2, 16.1.3 e 16.1.5. As unidades com resposta 1 ou 2 formam o denominador da cadeia de frio (16.1.4.1 a 16.1.4.9). As unidades com resposta 3 saltam para a secção 17 e não entram em nenhum destes denominadores.
 
 </details>
 
@@ -229,12 +229,10 @@ A **febre amarela** é acrescento próprio, por ser doença com transmissão em 
 **Pendência a abrir com o PAV:** confirmar estas dezanove linhas contra o calendário nacional de vacinação em vigor, retirando os antigénios que Angola não utiliza e acrescentando os que faltem. Retirar uma linha custa apenas o indicador correspondente e não afecta nenhum dos outros.
 :::
 
-## 16.1.3 · Rupturas de stock por antigénio [A DECIDIR]{.etiqueta .decidir}
+## 16.1.3 · Rupturas de stock por antigénio [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
-
-Só se a coluna for incluída.
 
 **Indicadores.** Para cada uma das 11 vacinas da grelha: percentagem de unidades que vacinam que tiveram ruptura de stock dessa vacina em algum período dos últimos 3 meses.
 
@@ -245,7 +243,7 @@ Só se a coluna for incluída.
 </details>
 
 ::: {.hhfa .fonte-indicadores}
-**Fonte dos indicadores** · catálogo do HHFA (OMS) · só se a coluna for incluída
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
 
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|
@@ -263,7 +261,7 @@ Só se a coluna for incluída.
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Coluna (B) opcional, a acrescentar à grelha de 16.1.2. Fazer esta pergunta apenas em 11 das 18 linhas (BCG, VOP, VPI, pentavalente, sarampo, rotavírus, pneumocócica, HPV, raiva, COVID-19, hepatite B).
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Fazer a pergunta para cada uma das 11 vacinas da grelha que a unidade administra (16.1.2). Deixar em branco as que a unidade não administra.
 :::
 
 ::: {.enunciado .rotulado}
@@ -291,13 +289,7 @@ Nos últimos 3 meses, houve algum período em que esta vacina não estivesse dis
 :::
 
 ::: {.nota .interno}
-**É a única decisão de peso deste bloco.**
-
-*A favor:* 11 indicadores por 11 campos, todos autorreferidos, e a ruptura de stock é provavelmente a causa mais frequente de oportunidade perdida de vacinação — mede-se a cadeia de abastecimento sem precisar de observar a geleira. A ruptura é a única parte da família dos medicamentos que não exige verificação física, porque é memória de quem responde e não contagem de prateleira.
-
-*Contra:* faz passar a grelha do PAV de 18 para 29 campos.
-
-*Recomendação:* incluir, mas só para os antigénios do calendário infantil de rotina que Angola utiliza — o que, feita a confirmação com o PAV, deve reduzir as 11 linhas a 7 ou 8.
+**Incluída** por decisão de 2 de Dezembro de 2026, com as 11 vacinas que têm indicador no HHFA. São 11 campos declarados: a ruptura de stock é dita de memória e não exige verificação física. A lista ajusta-se quando se confirmar o calendário nacional com o PAV.
 :::
 
 ## 16.1.4.1 e 16.1.4.2 · Cadeia de frio — caixa térmica e porta-vacinas [NOVO]{.etiqueta .novo}

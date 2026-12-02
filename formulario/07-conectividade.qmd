@@ -1335,7 +1335,7 @@ Nesta unidade, cada utente tem um só processo, que reúne a sua história de sa
 97. Não se aplica
 :::
 
-## 7.5.6 Programa informático do processo clínico electrónico [A DECIDIR]{.etiqueta .decidir}
+## 7.5.6 Programa informático do processo clínico electrónico [NOVO]{.etiqueta .novo}
 
 ::: {.hhfa .fonte-indicadores}
 **Fonte:** HHFA, perguntas 1012 e 1023 (página 40 e 41), sem indicador no catálogo. A lista de programas é para adaptar ao país, como o HHFA indica.

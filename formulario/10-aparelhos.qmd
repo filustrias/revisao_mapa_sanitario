@@ -4,14 +4,14 @@ title: "Secção 10 — Aparelhos médico-cirúrgicos"
 
 Número de aparelhos médico-cirúrgicos de cada tipo e, nas unidades visitadas, a verificação do equipamento básico na área principal de atendimento: presente e a funcionar.
 
-[39 campos, contra 16 na Ficha 19_01. As colunas de verificação aplicam-se só nas unidades visitadas.]{.campos}
+[40 campos, contra 16 na Ficha 19_01. As colunas de verificação aplicam-se só nas unidades visitadas.]{.campos}
 
 ::: {.tempo-aplicacao}
 **Tempo estimado de aplicação, em minutos**
 
 | Forma de recolha | Todas as portas abertas | Todas as portas fechadas |
 |---|:-:|:-:|
-| Com visita (presencial, com inquiridor) | 15 | 10 |
+| Com visita (presencial, com inquiridor) | 16 | 10 |
 | Autorreferida | 7 | 7 |
 :::
 
@@ -20,14 +20,14 @@ Número de aparelhos médico-cirúrgicos de cada tipo e, nas unidades visitadas,
 
 | Quesito | O que se obtém |
 |---|---|
-| 10.1.1 a 10.1.15 e 10.1.24 | Número de aparelhos de cada tipo em condições de utilização, em cada unidade e na rede [(medida própria do Mapa Sanitário)]{.hhfa} |
+| 10.1.1 a 10.1.15, 10.1.24 e 10.1.25 | Número de aparelhos de cada tipo em condições de utilização, em cada unidade e na rede [(medida própria do Mapa Sanitário)]{.hhfa} |
 | 10.1.16 a 10.1.23 e colunas A e B | Equipamento básico na área de atendimento, observado e a funcionar, item a item; proporção do equipamento básico reunida em cada unidade e unidades com todos os itens [(14 indicadores do HHFA)]{.hhfa} |
 | 10.2 | Método de esterilização do material; com 10.1.1, unidades com esterilização a funcionar ou envio para fora [(3 indicadores do HHFA)]{.hhfa} |
 | 10.3 | Observações e outros equipamentos relevantes [(medida própria do Mapa Sanitário)]{.hhfa} |
 
 </details>
 
-## 10.1.1 a 10.1.15 e 10.1.24 Número de aparelhos [ALTERADO]{.etiqueta .alterado}
+## 10.1.1 a 10.1.15 Número de aparelhos (com 10.1.24 e 10.1.25) [ALTERADO]{.etiqueta .alterado}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
@@ -39,7 +39,7 @@ Número de aparelhos médico-cirúrgicos de cada tipo e, nas unidades visitadas,
   - **Denominador:** não se aplica (contagem).
 - Para cada tipo de aparelho da grelha: percentagem de unidades sanitárias com pelo menos um aparelho em condições de utilização.
   - **Numerador:** unidades com número ≥ 1 na linha.
-  - **Denominador:** unidades a que a secção se aplica nesta versão (centros e postos de saúde).
+  - **Denominador:** todas as unidades sanitárias inquiridas.
 
 **Desagregação:** categoria da unidade (2.6), província e município.
 
@@ -54,7 +54,7 @@ Indicador mais próximo: 3.2.1.2.7 — unidades com serviço de vacinação que 
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Nesta versão, a secção aplica-se a centros e postos de saúde; ver a pendência sobre o âmbito no fim da secção.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — A secção aplica-se a todas as unidades sanitárias, incluindo os hospitais. Contar cada ecógrafo uma só vez, na linha do exame para que é mais usado.
 :::
 
 ::: {.enunciado .rotulado}
@@ -76,8 +76,9 @@ Para cada um dos aparelhos seguintes, indique quantas unidades existem nesta uni
 | 10.1.6 | Estetoscópio fetal de Pinard | \_\_\_ | ☐ |
 | 10.1.7 | Estetoscópio clínico | \_\_\_ | ☐ |
 | 10.1.8 | Aparelho de medir a tensão arterial, digital ou esfigmomanómetro manual | \_\_\_ | ☐ |
-| 10.1.9 | Ecógrafo de obstetrícia | \_\_\_ | ☐ |
-| 10.1.24 | Ecógrafo geral (abdominal, cardíaco ou outro) | \_\_\_ | ☐ |
+| 10.1.9 | Ecógrafo para ecografia obstétrica e ginecológica (via abdominal e/ou transvaginal) | \_\_\_ | ☐ |
+| 10.1.24 | Ecógrafo para ecografia abdominal e de partes moles (abdómen, rins, tiróide, mama, partes moles) | \_\_\_ | ☐ |
+| 10.1.25 | Ecógrafo para ecocardiograma transtorácico completo (com Doppler e medidas) | \_\_\_ | ☐ |
 | 10.1.10 | Kit para exame vaginal ou cervical, com espéculo | \_\_\_ | ☐ |
 | 10.1.11 | Kit de evacuação uterina (curetagem ou aspirador manual) | \_\_\_ | ☐ |
 | 10.1.12 | Ressuscitador neonatal (insuflador com máscara) | \_\_\_ | ☐ |
@@ -87,7 +88,7 @@ Para cada um dos aparelhos seguintes, indique quantas unidades existem nesta uni
 :::
 
 ::: {.nota .interno}
-**Porque mudou.** Os 15 tipos de aparelho mantêm-se, com os mesmos códigos. O enunciado passa a dizer o que se conta: os aparelhos em condições de utilização no último mês.
+**Porque mudou.** Os 15 tipos de aparelho mantêm-se, com os mesmos códigos. O enunciado passa a dizer o que se conta: os aparelhos em condições de utilização no último mês. O ecógrafo passa a três linhas, por tipo de exame, com os mesmos nomes de 13.7.1 a 13.7.3. A secção passa a aplicar-se a todas as unidades sanitárias (decisão de 2 de Dezembro de 2026); o Guião (folha 17) restringia-a a centros e postos de saúde.
 
 **Remissões.** O esterilizador, o aparelho de raios X e o ecógrafo contam-se aqui como equipamento; o método de esterilização pergunta-se em 10.2 e a oferta de exames de imagem na secção 13.
 :::
@@ -101,7 +102,7 @@ Para cada um dos aparelhos seguintes, indique quantas unidades existem nesta uni
 
 - Para cada um dos doze itens da grelha: percentagem de unidades sanitárias com o item observado e a funcionar na área principal de atendimento.
   - **Numerador:** unidades com coluna A = 1 (Observado) e coluna B = 1 (Sim, funciona) na linha; na fita métrica (10.1.22), só coluna A = 1.
-  - **Denominador:** unidades visitadas com observação (resposta 1 em 1.4) a que a secção se aplica.
+  - **Denominador:** unidades visitadas com observação (resposta 1 em 1.4).
 - Percentagem média dos doze itens de equipamento básico disponíveis por unidade.
   - **Cálculo:** em cada unidade, número de itens que cumprem a condição acima ÷ 12; média entre as unidades do mesmo denominador.
 - Percentagem de unidades sanitárias com os doze itens de equipamento básico.
@@ -182,7 +183,7 @@ Vou perguntar por alguns aparelhos que devem existir na área principal de atend
 
 - Percentagem de unidades sanitárias com equipamento de esterilização a funcionar na unidade ou com sistema de envio do material para esterilizar fora.
   - **Numerador:** unidades com resposta 1 ou 2 em 10.2 e esterilizador em condições de utilização (10.1.1 ≥ 1), ou com resposta 4 em 10.2.
-  - **Denominador:** unidades a que a secção se aplica (centros e postos de saúde).
+  - **Denominador:** todas as unidades sanitárias inquiridas.
 - Percentagem de unidades com partos que têm equipamento de esterilização em condições de utilização.
   - **Numerador:** unidades com 10.1.1 ≥ 1.
   - **Denominador:** unidades com partos (resposta 1 em 17.2).
@@ -252,10 +253,4 @@ Observações sobre os aparelhos desta unidade sanitária.
 [Opções de resposta]{.rotulo}
 
 Texto livre
-:::
-
-## Pendência desta secção
-
-::: {.nota}
-**Âmbito da secção.** Hoje a secção aplica-se apenas a centros e postos de saúde. O Guião (folha 17) justifica a restrição: nos hospitais, a informação sobre aparelhos está incluída nos dados das provas diagnósticas e de tratamento. Falta decidir se a secção passa a aplicar-se a todas as unidades sanitárias. Com a restrição, a contagem e a verificação do equipamento básico ficam disponíveis só para centros e postos de saúde. Como a verificação se faz apenas nas unidades visitadas, o custo de alargar a secção depende do número de visitas e não do total de unidades.
 :::

@@ -2,17 +2,17 @@
 title: "Secção 20 — Gestão"
 ---
 
-Propriedade e entidade gestora da unidade, orçamento próprio, serviços e órgãos de gestão, revisão de óbitos, prevenção e controlo de infecções, garantia de qualidade e opinião dos utentes.
+Propriedade e entidade gestora da unidade, orçamento próprio e financiamento, serviços e órgãos de gestão, revisão de óbitos, prevenção e controlo de infecções, garantia de qualidade e opinião dos utentes.
 
-[43 campos, contra 23 na Ficha 19_01, incluindo a propriedade e a entidade gestora (20.1.1 e 20.1.2) e o orçamento próprio (20.1.3).]{.campos}
+[92 campos, contra 23 na Ficha 19_01, incluindo a propriedade e a entidade gestora (20.1.1 e 20.1.2) e o orçamento próprio e o financiamento (20.1.3 a 20.1.8).]{.campos}
 
 ::: {.tempo-aplicacao}
 **Tempo estimado de aplicação, em minutos**
 
 | Forma de recolha | Todas as portas abertas | Todas as portas fechadas |
 |---|:-:|:-:|
-| Com visita (presencial, com inquiridor) | 12 | 10 |
-| Autorreferida | 8 | 7 |
+| Com visita (presencial, com inquiridor) | 24 | 11 |
+| Autorreferida | 16 | 7 |
 :::
 
 <details class="medir-seccao">
@@ -23,6 +23,11 @@ Propriedade e entidade gestora da unidade, orçamento próprio, serviços e órg
 | 20.1.1 | Tipo de proprietário da unidade — leitura de todos os indicadores por essa via [(medida própria do Mapa Sanitário)]{.hhfa} |
 | 20.1.2 | Nível que gere a unidade — nacional, provincial ou municipal [(medida própria do Mapa Sanitário)]{.hhfa} |
 | 20.1.3 | Unidades com orçamento próprio [(1 indicador do HHFA)]{.hhfa} |
+| 20.1.4 a 20.1.4.2 | Autonomia de gestão: fundos geridos pela unidade, conta bancária própria e fins em que decide os gastos [(11 indicadores do HHFA)]{.hhfa} |
+| 20.1.5 | Linhas orçamentais para manutenção, medicamentos e melhoria da qualidade [(6 indicadores do HHFA)]{.hhfa} |
+| 20.1.6 e 20.1.6.1 | Fontes de financiamento e peso de cada uma [(10 indicadores do HHFA)]{.hhfa} |
+| 20.1.7 a 20.1.7.3 | Taxas cobradas aos utentes, por que serviços, e isenções [(17 indicadores do HHFA)]{.hhfa} |
+| 20.1.8 | Unidades com auditoria financeira externa anual [(1 indicador do HHFA)]{.hhfa} |
 | 20.2.1 a 20.2.17 e 20.2.19 | Existência e funcionamento de 18 serviços e órgãos de gestão [(4 indicadores do HHFA)]{.hhfa} |
 | 20.2.14.1 a 20.2.14.4 | Revisão de óbitos, por tipo de óbito, nas unidades com internamento [(5 indicadores do HHFA)]{.hhfa} |
 | 20.2.13.1 e 20.2.13.2 | Prevenção e controlo de infecções: comissão, reuniões multidisciplinares e reunião mais recente [(3 indicadores do HHFA)]{.hhfa} |
@@ -174,7 +179,565 @@ Esta unidade sanitária tem orçamento próprio?
 :::
 
 ::: {.nota .interno}
-**Porque está aqui.** Na Ficha, este quesito está no cabeçalho, junto da data da recolha. É um quesito de gestão financeira e passa para esta secção, onde deve ser combinado com outras informações sobre o financiamento da unidade. Conserva o código 20.1.3 até essa decisão; as opções estão nas pendências, no fim desta subsecção.
+**Porque está aqui.** Na Ficha, este quesito está no cabeçalho, junto da data da recolha. É um quesito de gestão financeira e passa para esta secção, onde é acompanhado pelas perguntas sobre o financiamento da unidade (20.1.4 a 20.1.8), traduzidas das perguntas 902 a 935 do questionário do HHFA (páginas 35 a 38).
+:::
+
+## 20.1.4 Gestão de fundos pela unidade [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicador.** Percentagem de unidades sanitárias que gerem directamente fundos para o seu funcionamento.
+
+- **Numerador:** unidades com resposta 1 em 20.1.4.
+- **Denominador:** todas as unidades sanitárias inquiridas.
+- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1.1), entidade gestora (20.1.2) e província.
+
+**Função no formulário.** É a porta de 20.1.4.1 e 20.1.4.2. As unidades com resposta 2 passam a 20.1.5 e contam como não tendo conta bancária própria nem autonomia no uso dos fundos.
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+| Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
+|---|---|---|---|
+| Resposta 1 (Sim) | 4.2.1.1.2 | Unidades com autonomia para gerir fundos para o seu funcionamento<br>*Percentage of facilities with autonomy to manage any funds to support facility functioning* | Q902 = 1; todas as unidades |
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+Esta unidade sanitária é directamente responsável pela gestão de fundos para o seu funcionamento, isto é, tem autoridade para usar determinadas verbas no funcionamento da unidade?
+:::
+
+::: {.respostas .rotulado}
+[Opções de resposta]{.rotulo}
+
+1. Sim
+2. Não
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Se possível, fazer as perguntas 20.1.4 a 20.1.8 a quem melhor conhece o orçamento da unidade: o administrador, o responsável financeiro ou o director. Se a resposta for «Não», passar a 20.1.5.
+:::
+
+## 20.1.4.1 Conta bancária própria [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicador.** Percentagem de unidades sanitárias com conta bancária própria.
+
+- **Numerador:** unidades com resposta 1 em 20.1.4.1.
+- **Denominador:** todas as unidades sanitárias inquiridas.
+- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1.1), entidade gestora (20.1.2) e província.
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+| Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
+|---|---|---|---|
+| Resposta 1 (Sim) | 4.2.1.1.1 | Unidades com autonomia para gerir a sua própria conta bancária<br>*Percentage of facilities with autonomy to manage their own facility bank account* | Q903 = 1; todas as unidades |
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+Esta unidade sanitária tem uma conta bancária própria?
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 20.1.4 = 1.
+:::
+
+::: {.respostas .rotulado}
+[Opções de resposta]{.rotulo}
+
+1. Sim
+2. Não
+:::
+
+## 20.1.4.2 Autonomia no uso dos fundos [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicadores.** Para cada linha da grelha: percentagem de unidades sanitárias com autonomia para usar fundos nesse fim.
+
+- **Numerador:** unidades com resposta 1 na linha.
+- **Denominador:** todas as unidades sanitárias inquiridas. As respostas 98 ficam no denominador e fora do numerador.
+- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1.1), entidade gestora (20.1.2) e província.
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+| Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
+|---|---|---|---|
+| Linha 1 · Resposta 1 (Sim) | 4.2.1.1.3 | Unidades com autonomia para gerir fundos: contratação de pessoal para lugares oficiais aprovados<br>*Percentage of facilities with autonomy to manage funds to hire staff for approved positions* | Q904_1 = 1; todas as unidades |
+| Linha 2 · Resposta 1 (Sim) | 4.2.1.1.4 | Unidades com autonomia para gerir fundos: contratação de pessoal temporário ou eventual (por exemplo, trabalhadores ao dia)<br>*Percentage of facilities with autonomy to manage funds to hire temporary or casual staff* | Q904_2 = 1; todas as unidades |
+| Linha 3 · Resposta 1 (Sim) | 4.2.1.1.5 | Unidades com autonomia para gerir fundos: contratos com prestadores externos de serviços de apoio (por exemplo, manutenção do edifício, limpeza, reparação de equipamento, transporte)<br>*Percentage of facilities with autonomy to manage funds for contracts with external providers of support services* | Q904_3 = 1; todas as unidades |
+| Linha 4 · Resposta 1 (Sim) | 4.2.1.1.6 | Unidades com autonomia para gerir fundos: compra de medicamentos e produtos médicos<br>*Percentage of facilities with autonomy to manage funds to purchase medicines and medical commodities* | Q904_4 = 1; todas as unidades |
+| Linha 5 · Resposta 1 (Sim) | 4.2.1.1.7 | Unidades com autonomia para gerir fundos: compra de equipamento médico<br>*Percentage of facilities with autonomy to manage funds to purchase medical equipment* | Q904_5 = 1; todas as unidades |
+| Linha 6 · Resposta 1 (Sim) | 4.2.1.1.8 | Unidades com autonomia para gerir fundos: compra de equipamento e produtos não médicos<br>*Percentage of facilities with autonomy to manage funds to purchase non-medical equipment / commodities* | Q904_6 = 1; todas as unidades |
+| Linha 7 · Resposta 1 (Sim) | 4.2.1.1.9 | Unidades com autonomia para gerir fundos: pagamento das despesas correntes (por exemplo, electricidade, água, telefone, internet)<br>*Percentage of facilities with autonomy to manage funds to pay for routine utilities* | Q904_7 = 1; todas as unidades |
+| Linha 8 · Resposta 1 (Sim) | 4.2.1.1.10 | Unidades com autonomia para gerir fundos: verbas recebidas dos pagamentos ou taxas dos utentes<br>*Percentage of facilities with autonomy to manage funds received from patient payments* | Q904_8 = 1; todas as unidades |
+| Linha 9 · Resposta 1 (Sim) | 4.2.1.1.11 | Unidades com autonomia para gerir fundos: uso ou transferência de verbas entre linhas orçamentais, para responder a novas necessidades<br>*Percentage of facilities with autonomy to manage reallocation of funds to meet evolving needs* | Q904_9 = 1; todas as unidades |
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+Esta unidade sanitária tem autonomia para gerir fundos relacionados com cada um dos seguintes fins? Por autonomia entende-se que pessoas ou comissões da unidade estão autorizadas a usar os fundos sem autorização prévia de um nível administrativo superior.
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 20.1.4 = 1. Ler cada linha e marcar uma resposta em cada uma.
+:::
+
+::: {.grelha .rotulado}
+[Grelha de resposta]{.rotulo}
+
+| N.º | Fim | 1 · Sim | 2 · Não | 98 · Ninguém na unidade sabe responder |
+|---|---|:-:|:-:|:-:|
+| 1 | Contratação de pessoal para lugares oficiais aprovados [HHFA 4.2.1.1.3]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 2 | Contratação de pessoal temporário ou eventual (por exemplo, trabalhadores ao dia) [HHFA 4.2.1.1.4]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 3 | Contratos com prestadores externos de serviços de apoio (por exemplo, manutenção do edifício, limpeza, reparação de equipamento, transporte) [HHFA 4.2.1.1.5]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 4 | Compra de medicamentos e produtos médicos [HHFA 4.2.1.1.6]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 5 | Compra de equipamento médico [HHFA 4.2.1.1.7]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 6 | Compra de equipamento e produtos não médicos [HHFA 4.2.1.1.8]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 7 | Pagamento das despesas correntes (por exemplo, electricidade, água, telefone, internet) [HHFA 4.2.1.1.9]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 8 | Verbas recebidas dos pagamentos ou taxas dos utentes [HHFA 4.2.1.1.10]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 9 | Uso ou transferência de verbas entre linhas orçamentais, para responder a novas necessidades [HHFA 4.2.1.1.11]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+:::
+
+## 20.1.5 Linhas orçamentais [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicadores.** Para cada linha da grelha: percentagem de unidades sanitárias com uma linha orçamental para esse fim.
+
+- **Numerador:** unidades com resposta 1 na linha.
+- **Denominador:** todas as unidades sanitárias inquiridas. As unidades sem orçamento próprio (20.1.3 = 0) contam como não tendo a linha orçamental.
+- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1.1), entidade gestora (20.1.2) e província.
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+| Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
+|---|---|---|---|
+| Linha 1 · Resposta 1 (Sim) | 4.2.1.2.1 | Unidades com linha orçamental: manutenção do edifício ou dos espaços exteriores, incluindo a manutenção preventiva<br>*Percentage of facilities with budget lines for building and/or grounds maintenance* | Q917_1 = 1; todas as unidades. Aproximado: aqui a pergunta só se faz às unidades com orçamento próprio |
+| Linha 2 · Resposta 1 (Sim) | 4.2.1.2.2 | Unidades com linha orçamental: manutenção de rotina e reparação do equipamento médico (por exemplo, aparelhos de laboratório e de raios X)<br>*Percentage of facilities with budget lines for routine maintenance of medical equipment* | Q917_2 = 1; todas as unidades. Aproximado: aqui a pergunta só se faz às unidades com orçamento próprio |
+| Linha 3 · Resposta 1 (Sim) | 4.2.1.2.3 | Unidades com linha orçamental: compra de peças de substituição para o equipamento de laboratório<br>*Percentage of facilities with budget lines for replacement parts for laboratory equipment* | Q917_3 = 1; todas as unidades. Aproximado: aqui a pergunta só se faz às unidades com orçamento próprio |
+| Linha 4 · Resposta 1 (Sim) | 4.2.1.2.4 | Unidades com linha orçamental: compra de medicamentos e produtos médicos<br>*Percentage of facilities with budget lines for procurement of medicines and medical commodities* | Q917_4 = 1; todas as unidades. Aproximado: aqui a pergunta só se faz às unidades com orçamento próprio |
+| Linha 5 · Resposta 1 (Sim) | 4.2.1.2.5 | Unidades com linha orçamental: transporte de medicamentos e produtos médicos do fornecedor ou do armazém até à unidade<br>*Percentage of facilities with budget lines for transport of medicine and commodities to facility* | Q917_5 = 1; todas as unidades. Aproximado: aqui a pergunta só se faz às unidades com orçamento próprio |
+| Linha 6 · Resposta 1 (Sim) | 4.2.1.2.6 | Unidades com linha orçamental: actividades de melhoria da qualidade<br>*Percentage of facilities with budget lines for quality improvement activities* | Q917_6 = 1; todas as unidades. Aproximado: aqui a pergunta só se faz às unidades com orçamento próprio |
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+O orçamento desta unidade sanitária tem uma linha própria, isto é, uma verba reservada, para cada um dos seguintes fins?
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 20.1.3 = 1. Ler cada linha e marcar uma resposta em cada uma. Uma despesa paga com verbas diversas ou com o fundo de maneio não conta como linha orçamental. Usar 97 quando o fim não existe na unidade, por exemplo, peças para o laboratório numa unidade sem laboratório.
+:::
+
+::: {.grelha .rotulado}
+[Grelha de resposta]{.rotulo}
+
+| N.º | Fim | 1 · Sim | 2 · Não | 97 · Não se aplica |
+|---|---|:-:|:-:|:-:|
+| 1 | Manutenção do edifício ou dos espaços exteriores, incluindo a manutenção preventiva [HHFA 4.2.1.2.1]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 2 | Manutenção de rotina e reparação do equipamento médico (por exemplo, aparelhos de laboratório e de raios X) [HHFA 4.2.1.2.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 3 | Compra de peças de substituição para o equipamento de laboratório [HHFA 4.2.1.2.3]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 4 | Compra de medicamentos e produtos médicos [HHFA 4.2.1.2.4]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 5 | Transporte de medicamentos e produtos médicos do fornecedor ou do armazém até à unidade [HHFA 4.2.1.2.5]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 6 | Actividades de melhoria da qualidade [HHFA 4.2.1.2.6]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+:::
+
+## 20.1.6 Fundos de outras fontes [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicador.** Percentagem de unidades sanitárias que receberam, no último ano financeiro concluído, fundos de outras fontes além da sua entidade gestora.
+
+- **Numerador:** unidades com resposta 1 em 20.1.6.
+- **Denominador:** todas as unidades sanitárias inquiridas.
+- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1.1), entidade gestora (20.1.2) e província.
+
+**Função no formulário.** É a porta de 20.1.6.1. As unidades com resposta 2 são financiadas só pela entidade gestora.
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+| Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
+|---|---|---|---|
+| Resposta 1 (Sim) | — | Porta de 4.2.2.1.1 a 4.2.2.1.10 (ver 20.1.6.1) | Q920 |
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+No último ano financeiro concluído, esta unidade sanitária recebeu fundos de outras fontes, além da entidade que a gere?
+:::
+
+::: {.respostas .rotulado}
+[Opções de resposta]{.rotulo}
+
+1. Sim
+2. Não
+
+<!-- -->
+
+98. Ninguém na unidade sabe responder
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — A entidade gestora é a indicada em 20.1.2. Se a resposta for «Não» ou 98, passar a 20.1.7.
+:::
+
+## 20.1.6.1 Peso de cada fonte de financiamento [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicadores.** Para cada fonte da grelha: percentagem de unidades sanitárias em que essa fonte representa mais de metade do orçamento do último ano financeiro concluído.
+
+- **Numerador:** unidades com valor de 51 a 100 na linha. Na linha da entidade gestora contam também as unidades com resposta 2 em 20.1.6.
+- **Denominador:** todas as unidades sanitárias inquiridas.
+- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1.1), entidade gestora (20.1.2) e província.
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+| Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
+|---|---|---|---|
+| Linha 1 · Valor acima de 50 | 4.2.2.1.1 | Unidades com mais de 50% do financiamento do último ano concluído: entidade gestora da unidade<br>*Percentage of facilities with > 50% funding in last complete financial year from managing authority* | Q922_1 > 50 e < 101; todas as unidades. Aproximado: aqui contam também as unidades sem outras fontes (20.1.6 = 2) |
+| Linha 2 · Valor acima de 50 | 4.2.2.1.2 | Unidades com mais de 50% do financiamento do último ano concluído: governo central (quando não é a entidade gestora)<br>*Percentage of facilities with > 50% funding in last complete financial year from central government (other than managing authority)* | Q922_2 > 50 e < 101; todas as unidades |
+| Linha 3 · Valor acima de 50 | 4.2.2.1.3 | Unidades com mais de 50% do financiamento do último ano concluído: governo provincial ou administração municipal (quando não é a entidade gestora)<br>*Percentage of facilities with > 50% funding in last complete financial year from local government (other than managing authority)* | Q922_3 > 50 e < 101; todas as unidades |
+| Linha 4 · Valor acima de 50 | 4.2.2.1.4 | Unidades com mais de 50% do financiamento do último ano concluído: seguro social obrigatório<br>*Percentage of facilities with > 50% funding in last complete financial year from social (mandatory) insurance* | Q922_4 > 50 e < 101; todas as unidades |
+| Linha 5 · Valor acima de 50 | 4.2.2.1.5 | Unidades com mais de 50% do financiamento do último ano concluído: seguro privado voluntário<br>*Percentage of facilities with > 50% funding in last complete financial year from private (voluntary) insurance* | Q922_5 > 50 e < 101; todas as unidades |
+| Linha 6 · Valor acima de 50 | 4.2.2.1.6 | Unidades com mais de 50% do financiamento do último ano concluído: comunidade<br>*Percentage of facilities with > 50% funding in last complete financial year from community sources* | Q922_6 > 50 e < 101; todas as unidades |
+| Linha 7 · Valor acima de 50 | 4.2.2.1.7 | Unidades com mais de 50% do financiamento do último ano concluído: taxas cobradas aos utentes<br>*Percentage of facilities with > 50% funding in last complete financial year from user fees* | Q922_7 > 50 e < 101; todas as unidades |
+| Linha 8 · Valor acima de 50 | 4.2.2.1.8 | Unidades com mais de 50% do financiamento do último ano concluído: organizações não governamentais ou confessionais<br>*Percentage of facilities with > 50% funding in last complete financial year from NGOs or FBOs* | Q922_8 > 50 e < 101; todas as unidades |
+| Linha 9 · Valor acima de 50 | 4.2.2.1.9 | Unidades com mais de 50% do financiamento do último ano concluído: doadores ou parceiros que não sejam organizações não governamentais ou confessionais<br>*Percentage of facilities with > 50% funding in last complete financial year from donors or partners other than NGOs/FBOs* | Q922_9 > 50 e < 101; todas as unidades |
+| Linha 96 · Valor acima de 50 | 4.2.2.1.10 | Unidades com mais de 50% do financiamento do último ano concluído: outras fontes<br>*Percentage of facilities with > 50% funding in last complete financial year from other sources* | Q922_10 > 50 e < 101; todas as unidades |
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+No último ano financeiro concluído, que percentagem do orçamento total desta unidade sanitária veio de cada uma das seguintes fontes?
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 20.1.6 = 1. Escrever a percentagem, de 0 a 100; aceitar uma estimativa. Escrever 998 se a informação não estiver disponível e 997 se a fonte não se aplicar à unidade. A soma das linhas deve ser 100.
+:::
+
+::: {.grelha .rotulado}
+[Grelha de resposta]{.rotulo}
+
+| N.º | Fonte | Percentagem (0–100; 997; 998) |
+|---|---|:-:|
+| 1 | Entidade gestora da unidade [HHFA 4.2.2.1.1]{.hhfa .cod-hhfa} | \_\_\_ |
+| 2 | Governo central (quando não é a entidade gestora) [HHFA 4.2.2.1.2]{.hhfa .cod-hhfa} | \_\_\_ |
+| 3 | Governo provincial ou administração municipal (quando não é a entidade gestora) [HHFA 4.2.2.1.3]{.hhfa .cod-hhfa} | \_\_\_ |
+| 4 | Seguro social obrigatório [HHFA 4.2.2.1.4]{.hhfa .cod-hhfa} | \_\_\_ |
+| 5 | Seguro privado voluntário [HHFA 4.2.2.1.5]{.hhfa .cod-hhfa} | \_\_\_ |
+| 6 | Comunidade [HHFA 4.2.2.1.6]{.hhfa .cod-hhfa} | \_\_\_ |
+| 7 | Taxas cobradas aos utentes [HHFA 4.2.2.1.7]{.hhfa .cod-hhfa} | \_\_\_ |
+| 8 | Organizações não governamentais ou confessionais [HHFA 4.2.2.1.8]{.hhfa .cod-hhfa} | \_\_\_ |
+| 9 | Doadores ou parceiros que não sejam organizações não governamentais ou confessionais [HHFA 4.2.2.1.9]{.hhfa .cod-hhfa} | \_\_\_ |
+| 96 | Outra (especificar): \_\_\_\_\_\_\_\_ [HHFA 4.2.2.1.10]{.hhfa .cod-hhfa} | \_\_\_ |
+:::
+
+## 20.1.7 Taxas cobradas aos utentes [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicador.** Percentagem de unidades sanitárias que cobram taxas aos utentes por algum serviço.
+
+- **Numerador:** unidades com resposta 1 em 20.1.7.
+- **Denominador:** todas as unidades sanitárias inquiridas.
+- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1.1), entidade gestora (20.1.2) e província.
+
+**Função no formulário.** É a porta de 20.1.7.1 a 20.1.7.3. As unidades com resposta 2 passam a 20.1.8 e contam como não cobrando nenhum dos serviços da grelha.
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+| Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
+|---|---|---|---|
+| Resposta 1 (Sim) | — | Porta de 4.2.2.4 a 4.2.2.6 (ver 20.1.7.1 a 20.1.7.3) | Q926 |
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+Esta unidade sanitária cobra taxas aos utentes por algum serviço de ambulatório ou de internamento?
+:::
+
+::: {.respostas .rotulado}
+[Opções de resposta]{.rotulo}
+
+1. Sim
+2. Não
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Se a resposta for «Não», passar a 20.1.8.
+:::
+
+## 20.1.7.1 Taxas no ambulatório e no internamento [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicadores.**
+
+- Percentagem de unidades com ambulatório que cobram taxas por algum serviço de ambulatório.
+- Percentagem de unidades com internamento que cobram taxas por algum serviço de internamento.
+
+<!-- -->
+
+- **Numerador:** unidades com resposta 1 na linha correspondente.
+- **Denominador:** unidades que prestam esse tipo de atendimento, incluindo as que não cobram taxas (20.1.7 = 2).
+- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1.1), entidade gestora (20.1.2) e província.
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+| Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
+|---|---|---|---|
+| Linha 1 · Resposta 1 (Sim) | 4.2.2.5.1 | Unidades com ambulatório que cobram taxas por algum serviço de ambulatório<br>*Percentage of facilities offering outpatient services with user fees charged for any outpatient services* | Q927 = 1; unidades com ambulatório (Q117 = 1 ou 3) |
+| Linha 2 · Resposta 1 (Sim) | 4.2.2.4.1 | Unidades com internamento que cobram taxas por algum serviço de internamento<br>*Percentage of facilities offering inpatient services with user fees charged for any inpatient services* | Q929 = 1; unidades com internamento (Q117 = 2 ou 3) |
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+Esta unidade sanitária cobra taxas aos utentes por algum serviço de cada um destes tipos de atendimento?
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 20.1.7 = 1.
+:::
+
+::: {.grelha .rotulado}
+[Grelha de resposta]{.rotulo}
+
+| N.º | Tipo de atendimento | 1 · Sim | 2 · Não | 97 · A unidade não presta este atendimento |
+|---|---|:-:|:-:|:-:|
+| 1 | Ambulatório [HHFA 4.2.2.5.1]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 2 | Internamento [HHFA 4.2.2.4.1]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+:::
+
+## 20.1.7.2 Serviços pelos quais se cobram taxas [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicadores.** Para cada linha da grelha: percentagem de unidades sanitárias que cobram taxas por esse serviço.
+
+- **Numerador:** unidades com resposta 1 na linha.
+- **Denominador:** nas linhas 1 a 7, 11 e 12, unidades com ambulatório; nas linhas 8 a 10, 13 e 14, unidades com internamento. Entram também as unidades que não cobram taxas (20.1.7 = 2).
+- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1.1), entidade gestora (20.1.2) e província.
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+| Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
+|---|---|---|---|
+| Linha 1 · Resposta 1 (Sim) | 4.2.2.5.3 | Unidades com ambulatório que cobram taxas: consulta externa de adultos<br>*Percentage of facilities offering outpatient services with user fees for outpatient consultations for adults* | Q933_1 = 1; unidades com ambulatório |
+| Linha 2 · Resposta 1 (Sim) | 4.2.2.5.4 | Unidades com ambulatório que cobram taxas: consulta externa de crianças<br>*Percentage of facilities offering outpatient services with user fees for outpatient consultations for children* | Q933_2 = 1; unidades com ambulatório |
+| Linha 3 · Resposta 1 (Sim) | 4.2.2.5.5 | Unidades com ambulatório que cobram taxas: alguma vacina de rotina da criança<br>*Percentage of facilities offering outpatient services with user fees for any routine child immunizations* | Q933_3 = 1; unidades com ambulatório |
+| Linha 4 · Resposta 1 (Sim) | 4.2.2.5.6 | Unidades com ambulatório que cobram taxas: algum método contraceptivo<br>*Percentage of facilities offering outpatient services with user fees for any contraceptive commodities* | Q933_4 = 1; unidades com ambulatório |
+| Linha 5 · Resposta 1 (Sim) | 4.2.2.5.7 | Unidades com ambulatório que cobram taxas: teste de diagnóstico do VIH<br>*Percentage of facilities offering outpatient services with user fees for HIV diagnostic tests* | Q933_5 = 1; unidades com ambulatório |
+| Linha 6 · Resposta 1 (Sim) | 4.2.2.5.8 | Unidades com ambulatório que cobram taxas: teste rápido da malária<br>*Percentage of facilities offering outpatient services with user fees for malaria RDT* | Q933_6 = 1; unidades com ambulatório |
+| Linha 7 · Resposta 1 (Sim) | 4.2.2.5.9 | Unidades com ambulatório que cobram taxas: teste de diagnóstico da tuberculose<br>*Percentage of facilities offering outpatient services with user fees for TB diagnostic test* | Q933_7 = 1; unidades com ambulatório |
+| Linha 8 · Resposta 1 (Sim) | 4.2.2.4.3 | Unidades com internamento que cobram taxas: parto<br>*Percentage of facilities offering inpatient services with user fees for delivery/childbirth services* | Q933_8 = 1; unidades com internamento |
+| Linha 9 · Resposta 1 (Sim) | 4.2.2.4.4 | Unidades com internamento que cobram taxas: cesariana<br>*Percentage of facilities offering inpatient services with user fees for caesarean section* | Q933_9 = 1; unidades com internamento |
+| Linha 10 · Resposta 1 (Sim) | 4.2.2.4.5 | Unidades com internamento que cobram taxas: tratamento do aborto incompleto<br>*Percentage of facilities offering inpatient services with user fees for management of incomplete abortion* | Q933_10 = 1; unidades com internamento |
+| Linha 11 · Resposta 1 (Sim) | 4.2.2.5.10 | Unidades com ambulatório que cobram taxas: todos os medicamentos do ambulatório<br>*Percentage of facilities offering outpatient services with user fees for all outpatient medicines* | Q933_12 = 1; unidades com ambulatório |
+| Linha 12 · Resposta 1 (Sim) | 4.2.2.5.11 | Unidades com ambulatório que cobram taxas: alguns medicamentos do ambulatório<br>*Percentage of facilities offering outpatient services with user fees for some outpatient medicines* | Q933_13 = 1; unidades com ambulatório |
+| Linha 13 · Resposta 1 (Sim) | 4.2.2.4.7 | Unidades com internamento que cobram taxas: todos os medicamentos do internamento<br>*Percentage of facilities offering inpatient services with user fees for all inpatient medicines* | Q933_14 = 1; unidades com internamento |
+| Linha 14 · Resposta 1 (Sim) | 4.2.2.4.8 | Unidades com internamento que cobram taxas: alguns medicamentos do internamento<br>*Percentage of facilities offering inpatient services with user fees for some inpatient medicines* | Q933_15 = 1; unidades com internamento |
+
+Não entra a linha Q933_11 (interrupção da gravidez, 4.2.2.4.6), à espera da decisão sobre 11.30.3.7 e 11.30.3.8.
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+Esta unidade sanitária cobra taxas aos utentes por algum dos seguintes serviços?
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 20.1.7 = 1. Ler cada linha e marcar uma resposta em cada uma. Se a unidade cobra todos os medicamentos, marcar «Sim» na linha «Todos» e 97 na linha «Alguns» do mesmo tipo de atendimento.
+:::
+
+::: {.grelha .rotulado}
+[Grelha de resposta]{.rotulo}
+
+| N.º | Serviço | 1 · Sim | 2 · Não | 97 · Não se aplica |
+|---|---|:-:|:-:|:-:|
+| 1 | Consulta externa de adultos [HHFA 4.2.2.5.3]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 2 | Consulta externa de crianças [HHFA 4.2.2.5.4]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 3 | Alguma vacina de rotina da criança [HHFA 4.2.2.5.5]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 4 | Algum método contraceptivo [HHFA 4.2.2.5.6]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 5 | Teste de diagnóstico do VIH [HHFA 4.2.2.5.7]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 6 | Teste rápido da malária [HHFA 4.2.2.5.8]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 7 | Teste de diagnóstico da tuberculose [HHFA 4.2.2.5.9]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 8 | Parto [HHFA 4.2.2.4.3]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 9 | Cesariana [HHFA 4.2.2.4.4]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 10 | Tratamento do aborto incompleto [HHFA 4.2.2.4.5]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 11 | Todos os medicamentos do ambulatório [HHFA 4.2.2.5.10]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 12 | Alguns medicamentos do ambulatório [HHFA 4.2.2.5.11]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 13 | Todos os medicamentos do internamento [HHFA 4.2.2.4.7]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 14 | Alguns medicamentos do internamento [HHFA 4.2.2.4.8]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+:::
+
+## 20.1.7.3 Isenções e descontos nas taxas [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicadores.**
+
+- Percentagem de unidades que cobram taxas e têm uma norma ou orientação escrita sobre isenções ou descontos, segundo o respondente.
+  - **Numerador:** unidades com resposta 1 em 20.1.7.3.
+  - **Denominador:** unidades que cobram taxas (resposta 1 em 20.1.7).
+- Percentagem de unidades que cobram taxas em que essa norma foi observada.
+  - **Numerador:** unidades com resposta 1 em 20.1.7.3.1.
+  - **Denominador:** unidades que cobram taxas, com recolha presencial e observação (1.4 = 1); as que responderam 2 em 20.1.7.3 contam como não tendo.
+
+**Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1.1), entidade gestora (20.1.2) e província.
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+| Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
+|---|---|---|---|
+| 20.1.7.3.1 · Resposta 1 (Observado) | 4.2.2.6.1 | Unidades que cobram taxas com norma ou orientações escritas sobre isenções ou descontos<br>*Percentage of facilities charging user fees with written policy or guidelines for exemptions or discounts for any user fees* | Q931 = 1 (observado); unidades que cobram taxas (Q929 = 1 ou Q927 = 1) |
+| 20.1.7.3 · Resposta 1 (Sim) | — (medida própria) | O mesmo, declarado | — |
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+Existe uma norma ou orientação escrita sobre isenções ou descontos nas taxas cobradas aos utentes?
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 20.1.7 = 1.
+:::
+
+::: {.respostas .rotulado}
+[Opções de resposta]{.rotulo}
+
+1. Sim
+2. Não
+:::
+
+### 20.1.7.3.1 Verificação da norma sobre isenções e descontos (só na recolha com visita)
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Só na recolha presencial com observação (1.4 = 1) e se 20.1.7.3 = 1. Nas outras formas de recolha, e se 20.1.7.3 = 2, deixar em branco.
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta de verificação · ler ao respondente · só na recolha com visita]{.rotulo}
+
+Posso ver esse documento?
+:::
+
+::: {.respostas .rotulado}
+[Opções de resposta]{.rotulo}
+
+1. Observado
+2. Não foi possível ver
+:::
+
+## 20.1.8 Auditoria financeira externa [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicadores.**
+
+- Percentagem de unidades sanitárias com auditoria externa anual às suas contas, segundo o respondente.
+  - **Numerador:** unidades com resposta 1 em 20.1.8.
+  - **Denominador:** todas as unidades sanitárias inquiridas.
+- Percentagem de unidades sanitárias em que o relatório dessa auditoria foi observado.
+  - **Numerador:** unidades com resposta 1 em 20.1.8.1.
+  - **Denominador:** unidades com recolha presencial e observação (1.4 = 1); as que responderam 2 em 20.1.8 contam como não tendo.
+
+**Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1.1), entidade gestora (20.1.2) e província.
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+| Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
+|---|---|---|---|
+| 20.1.8 · Resposta 1 (Sim) | 4.2.3.1.1 | Unidades com auditoria financeira externa anual<br>*Percentage of facilities that receive an annual external financial audit* | Q935 = 1 ou 2; todas as unidades |
+| 20.1.8.1 · Resposta 1 (Observado) | — (medida própria) | Relatório da auditoria observado | — |
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+As contas desta unidade sanitária são objecto de uma auditoria externa anual?
+:::
+
+::: {.respostas .rotulado}
+[Opções de resposta]{.rotulo}
+
+1. Sim
+2. Não
+:::
+
+### 20.1.8.1 Verificação do relatório da auditoria externa (só na recolha com visita)
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Só na recolha presencial com observação (1.4 = 1) e se 20.1.8 = 1. Nas outras formas de recolha, e se 20.1.8 = 2, deixar em branco.
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta de verificação · ler ao respondente · só na recolha com visita]{.rotulo}
+
+Posso ver o relatório da auditoria?
+:::
+
+::: {.respostas .rotulado}
+[Opções de resposta]{.rotulo}
+
+1. Observado
+2. Não foi possível ver
 :::
 
 ## 20.2.1 a 20.2.17 e 20.2.19 · Lista dos serviços e órgãos de gestão [ALTERADO]{.etiqueta .alterado}
@@ -832,19 +1395,7 @@ Com que frequência é analisada a opinião dos utentes?
 ## Pendências desta secção
 
 ::: {.nota}
-**20.1.3 — Orçamento próprio: com que informações combinar.** O quesito passou do cabeçalho para esta subsecção. Falta decidir que informações sobre o financiamento da unidade o acompanham. O instrumento internacional recolhe-as nestes temas:
-
-| Tema | O que se pergunta |
-|---|---|
-| Autonomia de gestão | Se a unidade gere conta bancária própria e decide os seus gastos |
-| Linhas orçamentais | Se o orçamento tem verbas para manutenção, medicamentos, pessoal e outras despesas |
-| Fontes de financiamento | De onde vem o financiamento da unidade — Estado, parceiros, taxas cobradas aos utentes |
-| Taxas cobradas aos utentes | Se a unidade cobra taxas, por que serviços, e se há isenções |
-| Auditoria financeira | Se a unidade tem auditoria financeira externa anual |
-
-A proposta é começar pela autonomia de gestão e pelas fontes de financiamento, as mais próximas da pergunta actual e as mais fáceis de responder numa visita.
-
 **20.2.8 e 20.2.9 — estatuto de unidade de ensino.** Propõe-se um quesito que registe se esta unidade sanitária acolhe formação de estudantes, internos, médicos em especialização ou técnicos de saúde em formação. Complementa as caixas dos órgãos que a Ficha já tem (escola de formação, núcleo de formação permanente) com a pergunta sobre o estatuto.
 
-**20.2.15 — Comissão de Medicamentos.** A verificar se corresponde a uma comissão de aquisições de medicamentos, produtos e equipamento; se corresponder, a caixa que já existe passa a medir também essa função, sem qualquer alteração.
+**20.2.15 — Comissão de Medicamentos.** A rever em conjunto com a lista de medicamentos (secção 14). A verificar se corresponde a uma comissão de aquisições de medicamentos, produtos e equipamento; se corresponder, a caixa que já existe passa a medir também essa função, sem qualquer alteração.
 :::
