@@ -4,7 +4,7 @@ title: "Secção 5 — Construção e estado físico"
 
 Número e área dos edifícios e das residências do pessoal, uso de tendas ou estruturas improvisadas por falta de espaço, período de construção e material das paredes, e estado de conservação do edifício principal, no conjunto e elemento a elemento.
 
-[24 campos.]{.campos}
+[25 campos.]{.campos}
 
 ::: {.tempo-aplicacao}
 **Tempo estimado de aplicação, em minutos**
@@ -80,11 +80,16 @@ Quantos edifícios, no total, compõem esta unidade sanitária?
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
-**Indicador.** Percentagem de unidades sanitárias que usam tendas ou outras estruturas improvisadas para atender ou acomodar doentes, por falta de espaço nos edifícios.
+**Indicadores.**
 
-- **Numerador:** unidades com resposta 1 em 5.1.1.
-- **Denominador:** todas as unidades sanitárias inquiridas.
-- **Desagregação:** categoria (2.6), província e município.
+- Percentagem de unidades sanitárias que usam tendas ou outras estruturas improvisadas para atender ou acomodar doentes, por falta de espaço nos edifícios, segundo o respondente.
+  - **Numerador:** unidades com resposta 1 em 5.1.1.
+  - **Denominador:** todas as unidades sanitárias inquiridas.
+- Percentagem de unidades sanitárias com essas tendas ou estruturas observadas.
+  - **Numerador:** unidades com resposta 1 em 5.1.1.1.
+  - **Denominador:** unidades com recolha presencial e observação (1.4 = 1); as que responderam 2 em 5.1.1 contam como não tendo.
+
+**Desagregação:** categoria (2.6), província e município.
 
 </details>
 
@@ -109,6 +114,25 @@ Esta unidade sanitária usa actualmente tendas ou outras estruturas improvisadas
 
 ::: {.instrucao .rotulado}
 [Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Contar só as estruturas em uso por falta de espaço nos edifícios. Não contar as que foram montadas por outro motivo, como uma campanha de vacinação, um surto ou obras. Se a resposta for «Não», passar a 5.2.
+:::
+
+### 5.1.1.1 Verificação das tendas ou estruturas improvisadas (só na recolha com visita)
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Só na recolha presencial com observação (1.4 = 1) e se 5.1.1 = 1. Nas outras formas de recolha, e se 5.1.1 = 2, deixar em branco.
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta de verificação · ler ao respondente · só na recolha com visita]{.rotulo}
+
+Posso ver essas tendas ou estruturas?
+:::
+
+::: {.respostas .rotulado}
+[Opções de resposta]{.rotulo}
+
+1. Observado
+2. Não foi possível ver
 :::
 
 ## 5.1.2 Utilização das tendas ou estruturas improvisadas [NOVO]{.etiqueta .novo}

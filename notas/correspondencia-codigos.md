@@ -387,4 +387,16 @@ Quesitos novos na secção 5, sem renumerar os outros. Medida própria do Mapa S
 | Código | Quesito |
 |---|---|
 | 5.1.1 | Uso de tendas ou estruturas improvisadas por falta de espaço nos edifícios |
+| 5.1.1.1 | Verificação (só na recolha com visita) |
 | 5.1.2 | Utilização dessas estruturas (só se 5.1.1 = 1) |
+
+## Painéis solares (2 de Dezembro de 2026)
+
+Quesitos novos na secção 6, sem renumerar os outros. O 6.2 (fonte de electricidade) não muda. Medida própria do Mapa Sanitário: o HHFA só pergunta se o solar é a fonte principal.
+
+| Código | Quesito |
+|---|---|
+| 6.2.4 | Painéis solares instalados (porta) |
+| 6.2.4.1 | Verificação (só na recolha com visita) |
+| 6.2.5 | Funcionamento dos painéis solares |
+| 6.2.6 | Utilização da energia solar |

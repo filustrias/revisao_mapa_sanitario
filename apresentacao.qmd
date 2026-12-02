@@ -39,8 +39,8 @@ A matriz é a fonte, e este documento é a sua versão para leitura.
 | | Número |
 |---|--:|
 | Secções | 23 |
-| Quesitos | 309 |
-| — novos | 219 |
+| Quesitos | 312 |
+| — novos | 222 |
 | — alterados | 66 |
 | — iguais aos da Ficha 19_01 | 20 |
 | — a decidir (ver [Pendências](pendencias.qmd)) | 5 |
@@ -139,7 +139,7 @@ Cada secção mostra no cabeçalho o **tempo estimado de aplicação**, em minut
 ::: {.tempo-aplicacao}
 | Forma de coleta | Todas as portas abertas | Todas as portas fechadas |
 |---|:-:|:-:|
-| Com visita (presencial, com inquiridor) | cerca de 7 h 05 min | cerca de 3 h |
+| Com visita (presencial, com inquiridor) | cerca de 7 h 10 min | cerca de 3 h |
 | Autorreferida | cerca de 4 h 15 min | cerca de 2 h 05 min |
 :::
 
