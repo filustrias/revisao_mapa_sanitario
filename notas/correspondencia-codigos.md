@@ -379,3 +379,12 @@ Os códigos com letras e a fisioterapia, que estava fora de ordem, passam a núm
 | 11.E.1 a 11.E.4 (e linhas 11.E.3.n) | 11.30.1 a 11.30.4 (e 11.30.3.n) | Serviços e prestações aos sobreviventes de violência |
 | 11.29 (e 11.29.1…, 11.29.2…) | 11.31 (e 11.31.1…, 11.31.2…) | Cirurgia |
 | 11.30 a 11.34 | 11.32 a 11.36 | Cirurgia de especialidade |
+
+## Tendas ou estruturas improvisadas (2 de Dezembro de 2026)
+
+Quesitos novos na secção 5, sem renumerar os outros. Medida própria do Mapa Sanitário: não existe na Ficha 19_01 nem no HHFA.
+
+| Código | Quesito |
+|---|---|
+| 5.1.1 | Uso de tendas ou estruturas improvisadas por falta de espaço nos edifícios |
+| 5.1.2 | Utilização dessas estruturas (só se 5.1.1 = 1) |

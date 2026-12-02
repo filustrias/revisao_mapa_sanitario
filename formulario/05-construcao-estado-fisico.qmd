@@ -2,17 +2,17 @@
 title: "Secção 5 — Construção e estado físico"
 ---
 
-Número e área dos edifícios e das residências do pessoal, período de construção e material das paredes, e estado de conservação do edifício principal, no conjunto e elemento a elemento.
+Número e área dos edifícios e das residências do pessoal, uso de tendas ou estruturas improvisadas por falta de espaço, período de construção e material das paredes, e estado de conservação do edifício principal, no conjunto e elemento a elemento.
 
-[19 campos.]{.campos}
+[24 campos.]{.campos}
 
 ::: {.tempo-aplicacao}
 **Tempo estimado de aplicação, em minutos**
 
 | Forma de recolha | Todas as portas abertas | Todas as portas fechadas |
 |---|:-:|:-:|
-| Com visita (presencial, com inquiridor) | 6 | 6 |
-| Autorreferida | 4 | 4 |
+| Com visita (presencial, com inquiridor) | 8 | 6 |
+| Autorreferida | 5 | 4 |
 :::
 
 <details class="medir-seccao">
@@ -21,6 +21,7 @@ Número e área dos edifícios e das residências do pessoal, período de constr
 | Quesito | O que se obtém |
 |---|---|
 | 5.1 | Número de edifícios de cada unidade sanitária [(medida própria do Mapa Sanitário)]{.hhfa} |
+| 5.1.1 e 5.1.2 | Unidades que usam tendas ou estruturas improvisadas por falta de espaço nos edifícios, e para que as usam [(medida própria do Mapa Sanitário)]{.hhfa} |
 | 5.2 | Área coberta de cada unidade sanitária [(medida própria do Mapa Sanitário)]{.hhfa} |
 | 5.3 | Número de residências para trabalhadores [(medida própria do Mapa Sanitário)]{.hhfa} |
 | 5.4 | Área coberta das residências para trabalhadores [(medida própria do Mapa Sanitário)]{.hhfa} |
@@ -61,7 +62,7 @@ Quantos edifícios, no total, compõem esta unidade sanitária?
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Contar todos os edifícios dentro do recinto utilizados pela unidade, incluindo os de apoio — armazém, cozinha, lavandaria, morgue. Não contar residências dos trabalhadores, que são contadas em 5.3. Não contar edifícios em ruína ou sem qualquer utilização.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Contar todos os edifícios dentro do recinto utilizados pela unidade, incluindo os de apoio — armazém, cozinha, lavandaria, morgue. Não contar residências dos trabalhadores, que são contadas em 5.3. Não contar edifícios em ruína ou sem qualquer utilização. Não contar tendas nem estruturas improvisadas, que são registadas em 5.1.1.
 :::
 
 ::: {.respostas .rotulado}
@@ -72,6 +73,82 @@ Quantos edifícios, no total, compõem esta unidade sanitária?
 
 ::: {.nota .interno}
 **Porque mudou.** Mantém-se a regra do Guião — «sem contar as Residências dos Trabalhadores» — e acrescenta-se a regra para dois casos frequentes no terreno: os edifícios de apoio contam, as ruínas não contam. Assim, duas unidades iguais dão o mesmo número.
+:::
+
+## 5.1.1 Tendas ou estruturas improvisadas [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicador.** Percentagem de unidades sanitárias que usam tendas ou outras estruturas improvisadas para atender ou acomodar doentes, por falta de espaço nos edifícios.
+
+- **Numerador:** unidades com resposta 1 em 5.1.1.
+- **Denominador:** todas as unidades sanitárias inquiridas.
+- **Desagregação:** categoria (2.6), província e município.
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+**Fonte:** medida própria do Mapa Sanitário — o catálogo do HHFA não tem indicador para este item.
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+Esta unidade sanitária usa actualmente tendas ou outras estruturas improvisadas, fora dos edifícios, para atender ou acomodar doentes porque o espaço dos edifícios não é suficiente?
+:::
+
+::: {.respostas .rotulado}
+[Opções de resposta]{.rotulo}
+
+1. Sim
+2. Não
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Contar só as estruturas em uso por falta de espaço nos edifícios. Não contar as que foram montadas por outro motivo, como uma campanha de vacinação, um surto ou obras. Se a resposta for «Não», passar a 5.2.
+:::
+
+## 5.1.2 Utilização das tendas ou estruturas improvisadas [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicador.** Para cada utilização: percentagem de unidades com tendas ou estruturas improvisadas que as usam para esse fim.
+
+- **Numerador:** unidades com «Sim» na linha correspondente de 5.1.2.
+- **Denominador:** unidades com resposta 1 em 5.1.1.
+- **Desagregação:** categoria (2.6) e província.
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+**Fonte:** medida própria do Mapa Sanitário — o catálogo do HHFA não tem indicador para este item.
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+Para que são usadas essas tendas ou estruturas?
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 5.1.1 = 1. Ler cada linha e marcar uma resposta em cada uma.
+:::
+
+::: {.grelha .rotulado}
+[Grelha de resposta]{.rotulo}
+
+| N.º | Utilização | 1 · Sim | 2 · Não |
+|---|---|:-:|:-:|
+| 1 | Espera dos doentes | ☐ | ☐ |
+| 2 | Consultas ou outro atendimento | ☐ | ☐ |
+| 3 | Internamento ou observação | ☐ | ☐ |
+| 96 | Outra (especificar): \_\_\_\_\_\_\_\_ | ☐ | ☐ |
 :::
 
 ## 5.2 Superfície coberta da unidade [ALTERADO]{.etiqueta .alterado}
@@ -100,7 +177,11 @@ A soma de 5.2 dá também a área coberta total da rede, por município e por pr
 ::: {.enunciado .rotulado}
 [Pergunta · ler ao respondente]{.rotulo}
 
-Qual é a superfície total coberta desses edifícios, em metros quadrados?
+Qual é a superfície total coberta dos edifícios desta unidade sanitária, em metros quadrados?
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Somar a área dos edifícios contados em 5.1. Não incluir tendas nem estruturas improvisadas.
 :::
 
 ::: {.respostas .rotulado}

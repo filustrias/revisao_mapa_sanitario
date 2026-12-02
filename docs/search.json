@@ -24,7 +24,7 @@
     "href": "apresentacao.html#o-que-é-este-documento",
     "title": "Nota de apresentação e orientações de leitura",
     "section": "",
-    "text": "a Ficha de Cadastramento de Unidades Sanitárias, versão 19_01, de Janeiro de 2019;\no respectivo Guião de Preenchimento, de Abril de 2019.\n\n\n\n\nO que mostra\nMostra, secção a secção e quesito a quesito:\n\no que será perguntado e por que palavras;\ncom que opções de resposta;\no que acontece a seguir a cada resposta.\n\nA sequência é a que o inquiridor vai percorrer. Os enunciados estão escritos para serem lidos em voz alta e os saltos estão assinalados no sítio onde acontecem.\n\n\nO que não mostra\nA justificação técnica de cada decisão de desenho não está aqui, mas na matriz de decisão da adaptação. É uma folha de cálculo com uma linha por quesito, que regista:\n\no item original e o item proposto;\no tipo de mudança;\na explicação da decisão e o seu estado.\n\nA matriz é a fonte, e este documento é a sua versão para leitura.\n\n\nA proposta em números\n\n\n\n\nNúmero\n\n\n\n\nSecções\n23\n\n\nQuesitos\n307\n\n\n— novos\n217\n\n\n— alterados\n66\n\n\n— iguais aos da Ficha 19_01\n20\n\n\n— a decidir (ver Pendências)\n5\n\n\nCampos de resposta (cada linha de grelha e cada verificação conta como um campo)\ncerca de 1 750\n\n\n— dos quais na lista de medicamentos (secção 14)\ncerca de 560\n\n\n\nAs secções estão organizadas por tema e pela ordem em que o inquiridor percorre a unidade. Os quesitos têm numeração sequencial.",
+    "text": "a Ficha de Cadastramento de Unidades Sanitárias, versão 19_01, de Janeiro de 2019;\no respectivo Guião de Preenchimento, de Abril de 2019.\n\n\n\n\nO que mostra\nMostra, secção a secção e quesito a quesito:\n\no que será perguntado e por que palavras;\ncom que opções de resposta;\no que acontece a seguir a cada resposta.\n\nA sequência é a que o inquiridor vai percorrer. Os enunciados estão escritos para serem lidos em voz alta e os saltos estão assinalados no sítio onde acontecem.\n\n\nO que não mostra\nA justificação técnica de cada decisão de desenho não está aqui, mas na matriz de decisão da adaptação. É uma folha de cálculo com uma linha por quesito, que regista:\n\no item original e o item proposto;\no tipo de mudança;\na explicação da decisão e o seu estado.\n\nA matriz é a fonte, e este documento é a sua versão para leitura.\n\n\nA proposta em números\n\n\n\n\nNúmero\n\n\n\n\nSecções\n23\n\n\nQuesitos\n309\n\n\n— novos\n219\n\n\n— alterados\n66\n\n\n— iguais aos da Ficha 19_01\n20\n\n\n— a decidir (ver Pendências)\n5\n\n\nCampos de resposta (cada linha de grelha e cada verificação conta como um campo)\ncerca de 1 750\n\n\n— dos quais na lista de medicamentos (secção 14)\ncerca de 560\n\n\n\nAs secções estão organizadas por tema e pela ordem em que o inquiridor percorre a unidade. Os quesitos têm numeração sequencial.",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Nota de apresentação e orientações de leitura</span>"
     ]
@@ -164,7 +164,7 @@
     "href": "formulario.html#tempo-de-aplicação",
     "title": "Novo formulário",
     "section": "",
-    "text": "Forma de recolha\nTodas as portas abertas\nTodas as portas fechadas\n\n\n\n\nCom visita (presencial, com inquiridor)\n425 (cerca de 7,1 horas)\n180 (cerca de 3,0 horas)\n\n\nAutorreferida\n253 (cerca de 4,2 horas)\n123 (cerca de 2,0 horas)",
+    "text": "Forma de recolha\nTodas as portas abertas\nTodas as portas fechadas\n\n\n\n\nCom visita (presencial, com inquiridor)\n427 (cerca de 7,1 horas)\n180 (cerca de 3,0 horas)\n\n\nAutorreferida\n254 (cerca de 4,2 horas)\n123 (cerca de 2,0 horas)",
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Novo formulário</span>"
     ]
@@ -634,7 +634,7 @@
     "href": "formulario/05-construcao-estado-fisico.html",
     "title": "Secção 5 — Construção e estado físico",
     "section": "",
-    "text": "5.1 Número de edifícios da unidade ALTERADO\nNúmero e área dos edifícios e das residências do pessoal, período de construção e material das paredes, e estado de conservação do edifício principal, no conjunto e elemento a elemento.\n19 campos.",
+    "text": "5.1 Número de edifícios da unidade ALTERADO\nNúmero e área dos edifícios e das residências do pessoal, uso de tendas ou estruturas improvisadas por falta de espaço, período de construção e material das paredes, e estado de conservação do edifício principal, no conjunto e elemento a elemento.\n24 campos.",
     "crumbs": [
       "<span class='chapter-number'>10</span>  <span class='chapter-title'>Secção 5 — Construção e estado físico</span>"
     ]
@@ -644,7 +644,27 @@
     "href": "formulario/05-construcao-estado-fisico.html#número-de-edifícios-da-unidade-alterado",
     "title": "Secção 5 — Construção e estado físico",
     "section": "",
-    "text": "O que este quesito permite medir\n\nIndicador. Número médio de edifícios por unidade sanitária.\n\nNumerador: soma de 5.1.\nDenominador: todas as unidades sanitárias inquiridas.\nDesagregação: categoria (2.6), província e município.\n\nA soma de 5.1 dá também o número total de edifícios da rede, por município e por província.\n\n\nFonte dos indicadores · catálogo do HHFA (OMS)\nFonte: medida própria do Mapa Sanitário — o catálogo do HHFA não tem indicador para este item.\n\n\nPergunta · ler ao respondente\nQuantos edifícios, no total, compõem esta unidade sanitária?\n\n\nInstrução ao inquiridor (não ler para o respondente) — Contar todos os edifícios dentro do recinto utilizados pela unidade, incluindo os de apoio — armazém, cozinha, lavandaria, morgue. Não contar residências dos trabalhadores, que são contadas em 5.3. Não contar edifícios em ruína ou sem qualquer utilização.\n\n\nOpções de resposta\n\n2 dígitos\n\n\n\nPorque mudou. Mantém-se a regra do Guião — «sem contar as Residências dos Trabalhadores» — e acrescenta-se a regra para dois casos frequentes no terreno: os edifícios de apoio contam, as ruínas não contam. Assim, duas unidades iguais dão o mesmo número.",
+    "text": "O que este quesito permite medir\n\nIndicador. Número médio de edifícios por unidade sanitária.\n\nNumerador: soma de 5.1.\nDenominador: todas as unidades sanitárias inquiridas.\nDesagregação: categoria (2.6), província e município.\n\nA soma de 5.1 dá também o número total de edifícios da rede, por município e por província.\n\n\nFonte dos indicadores · catálogo do HHFA (OMS)\nFonte: medida própria do Mapa Sanitário — o catálogo do HHFA não tem indicador para este item.\n\n\nPergunta · ler ao respondente\nQuantos edifícios, no total, compõem esta unidade sanitária?\n\n\nInstrução ao inquiridor (não ler para o respondente) — Contar todos os edifícios dentro do recinto utilizados pela unidade, incluindo os de apoio — armazém, cozinha, lavandaria, morgue. Não contar residências dos trabalhadores, que são contadas em 5.3. Não contar edifícios em ruína ou sem qualquer utilização. Não contar tendas nem estruturas improvisadas, que são registadas em 5.1.1.\n\n\nOpções de resposta\n\n2 dígitos\n\n\n\nPorque mudou. Mantém-se a regra do Guião — «sem contar as Residências dos Trabalhadores» — e acrescenta-se a regra para dois casos frequentes no terreno: os edifícios de apoio contam, as ruínas não contam. Assim, duas unidades iguais dão o mesmo número.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Secção 5 — Construção e estado físico</span>"
+    ]
+  },
+  {
+    "objectID": "formulario/05-construcao-estado-fisico.html#tendas-ou-estruturas-improvisadas-novo",
+    "href": "formulario/05-construcao-estado-fisico.html#tendas-ou-estruturas-improvisadas-novo",
+    "title": "Secção 5 — Construção e estado físico",
+    "section": "5.1.1 Tendas ou estruturas improvisadas NOVO",
+    "text": "5.1.1 Tendas ou estruturas improvisadas NOVO\n\n\nO que este quesito permite medir\n\nIndicador. Percentagem de unidades sanitárias que usam tendas ou outras estruturas improvisadas para atender ou acomodar doentes, por falta de espaço nos edifícios.\n\nNumerador: unidades com resposta 1 em 5.1.1.\nDenominador: todas as unidades sanitárias inquiridas.\nDesagregação: categoria (2.6), província e município.\n\n\n\nFonte dos indicadores · catálogo do HHFA (OMS)\nFonte: medida própria do Mapa Sanitário — o catálogo do HHFA não tem indicador para este item.\n\n\nPergunta · ler ao respondente\nEsta unidade sanitária usa actualmente tendas ou outras estruturas improvisadas, fora dos edifícios, para atender ou acomodar doentes porque o espaço dos edifícios não é suficiente?\n\n\nOpções de resposta\n\nSim\nNão\n\n\n\nInstrução ao inquiridor (não ler para o respondente) — Contar só as estruturas em uso por falta de espaço nos edifícios. Não contar as que foram montadas por outro motivo, como uma campanha de vacinação, um surto ou obras. Se a resposta for «Não», passar a 5.2.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Secção 5 — Construção e estado físico</span>"
+    ]
+  },
+  {
+    "objectID": "formulario/05-construcao-estado-fisico.html#utilização-das-tendas-ou-estruturas-improvisadas-novo",
+    "href": "formulario/05-construcao-estado-fisico.html#utilização-das-tendas-ou-estruturas-improvisadas-novo",
+    "title": "Secção 5 — Construção e estado físico",
+    "section": "5.1.2 Utilização das tendas ou estruturas improvisadas NOVO",
+    "text": "5.1.2 Utilização das tendas ou estruturas improvisadas NOVO\n\n\nO que este quesito permite medir\n\nIndicador. Para cada utilização: percentagem de unidades com tendas ou estruturas improvisadas que as usam para esse fim.\n\nNumerador: unidades com «Sim» na linha correspondente de 5.1.2.\nDenominador: unidades com resposta 1 em 5.1.1.\nDesagregação: categoria (2.6) e província.\n\n\n\nFonte dos indicadores · catálogo do HHFA (OMS)\nFonte: medida própria do Mapa Sanitário — o catálogo do HHFA não tem indicador para este item.\n\n\nPergunta · ler ao respondente\nPara que são usadas essas tendas ou estruturas?\n\n\nInstrução ao inquiridor (não ler para o respondente) — Perguntar só se 5.1.1 = 1. Ler cada linha e marcar uma resposta em cada uma.\n\n\nGrelha de resposta\n\n\n\nN.º\nUtilização\n1 · Sim\n2 · Não\n\n\n\n\n1\nEspera dos doentes\n☐\n☐\n\n\n2\nConsultas ou outro atendimento\n☐\n☐\n\n\n3\nInternamento ou observação\n☐\n☐\n\n\n96\nOutra (especificar): ________\n☐\n☐",
     "crumbs": [
       "<span class='chapter-number'>10</span>  <span class='chapter-title'>Secção 5 — Construção e estado físico</span>"
     ]
@@ -654,7 +674,7 @@
     "href": "formulario/05-construcao-estado-fisico.html#superfície-coberta-da-unidade-alterado",
     "title": "Secção 5 — Construção e estado físico",
     "section": "5.2 Superfície coberta da unidade ALTERADO",
-    "text": "5.2 Superfície coberta da unidade ALTERADO\n\n\nO que este quesito permite medir\n\nIndicador. Área coberta média por unidade sanitária, em metros quadrados.\n\nNumerador: soma de 5.2, sem o código 9998.\nDenominador: unidades com área registada em 5.2 (resposta diferente de 9998).\nDesagregação: categoria (2.6), província e município.\n\nA soma de 5.2 dá também a área coberta total da rede, por município e por província.\nFunção no formulário. Total de controlo de 5.9: a soma de 5.9.1 a 5.9.4 deve ser igual a 5.2.\n\n\nFonte dos indicadores · catálogo do HHFA (OMS)\nFonte: medida própria do Mapa Sanitário — o catálogo do HHFA não tem indicador para este item.\n\n\nPergunta · ler ao respondente\nQual é a superfície total coberta desses edifícios, em metros quadrados?\n\n\nOpções de resposta\n\n4 dígitos, 9998 Ninguém na unidade sabe responder",
+    "text": "5.2 Superfície coberta da unidade ALTERADO\n\n\nO que este quesito permite medir\n\nIndicador. Área coberta média por unidade sanitária, em metros quadrados.\n\nNumerador: soma de 5.2, sem o código 9998.\nDenominador: unidades com área registada em 5.2 (resposta diferente de 9998).\nDesagregação: categoria (2.6), província e município.\n\nA soma de 5.2 dá também a área coberta total da rede, por município e por província.\nFunção no formulário. Total de controlo de 5.9: a soma de 5.9.1 a 5.9.4 deve ser igual a 5.2.\n\n\nFonte dos indicadores · catálogo do HHFA (OMS)\nFonte: medida própria do Mapa Sanitário — o catálogo do HHFA não tem indicador para este item.\n\n\nPergunta · ler ao respondente\nQual é a superfície total coberta dos edifícios desta unidade sanitária, em metros quadrados?\n\n\nInstrução ao inquiridor (não ler para o respondente) — Somar a área dos edifícios contados em 5.1. Não incluir tendas nem estruturas improvisadas.\n\n\nOpções de resposta\n\n4 dígitos, 9998 Ninguém na unidade sabe responder",
     "crumbs": [
       "<span class='chapter-number'>10</span>  <span class='chapter-title'>Secção 5 — Construção e estado físico</span>"
     ]

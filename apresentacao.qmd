@@ -39,8 +39,8 @@ A matriz é a fonte, e este documento é a sua versão para leitura.
 | | Número |
 |---|--:|
 | Secções | 23 |
-| Quesitos | 307 |
-| — novos | 217 |
+| Quesitos | 309 |
+| — novos | 219 |
 | — alterados | 66 |
 | — iguais aos da Ficha 19_01 | 20 |
 | — a decidir (ver [Pendências](pendencias.qmd)) | 5 |
