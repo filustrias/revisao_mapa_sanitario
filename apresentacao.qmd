@@ -95,7 +95,7 @@ Todos os quesitos têm a mesma estrutura.
 |---|---|
 | **Código** | Identifica o quesito. É a referência para comentar. |
 | **Etiqueta** | Mostra, de relance, o estado do quesito (ver tabela abaixo). |
-| **Enunciado**, em caixa cinzenta | O que se lê ao respondente, palavra por palavra. |
+| **Pergunta**, em letra maior, com um traço cor de telha | O que se lê ao respondente, palavra por palavra. |
 | **Instruções ao inquiridor**, com o sinal ℹ | Orientações para o inquiridor, que não se lêem em voz alta. |
 | **Opções de resposta** | Numeradas, com os códigos que vão para o sistema. |
 | **Verificação**, a verde-azulado | A pergunta «só na recolha com visita». |

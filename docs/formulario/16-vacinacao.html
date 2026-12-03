@@ -64,15 +64,28 @@ ul.task-list li input[type="checkbox"] {
     "search-more-match-text": "mais correspondência neste documento",
     "search-more-matches-text": "mais correspondências neste documento",
     "search-clear-button-title": "Limpar",
-    "search-text-placeholder": "",
+    "search-text-placeholder": "Procurar no documento",
     "search-detached-cancel-button-title": "Cancelar",
     "search-submit-button-title": "Enviar",
     "search-label": "Procurar"
   }
 }</script>
+<script>
+// Aplica o tema, a letra e o tamanho guardados antes de a página aparecer
+(function () {
+  var a = {};
+  try { a = JSON.parse(localStorage.getItem("ms-aparencia")) || {}; } catch (e) {}
+  var h = document.documentElement;
+  var escuro = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches;
+  h.dataset.tema = a.tema === "auto" ? (escuro ? "escuro" : "claro") : (a.tema || "claro");
+  h.dataset.letra = a.letra || "plex";
+  h.style.setProperty("--escala", a.escala || 1);
+})();
+</script>
 
 
 <link rel="stylesheet" href="../estilos.css">
+<link rel="stylesheet" href="../aparencia.css">
 </head>
 
 <body class="nav-sidebar docked quarto-light">
@@ -2991,6 +3004,207 @@ O que este quesito permite medir
 
 </script>
 
+<!-- Barra do topo e painel de leitura (estilos em aparencia.css).
+     As escolhas ficam no navegador de cada leitor, em «ms-aparencia». -->
+<template id="ap-modelo">
+  <header class="ap-barra">
+    <button type="button" class="ap-botao ap-menu" aria-label="Abrir o menu das secções" aria-expanded="false">☰</button>
+    <a class="ap-marca" href="index.html">
+      <svg viewbox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 1.5c-6 0-10.8 4.7-10.8 10.6 0 7.6 9.2 17 10 17.8.4.4 1.1.4 1.6 0 .8-.8 10-10.2 10-17.8C26.800 6.200 22 1.500 16 1.500Z"></path><path fill="var(--folha)" d="M14.200 6.800h3.600v3.700h3.700v3.600h-3.700v3.700h-3.600v-3.700h-3.700v-3.600h3.700Z"></path></svg>
+      <span>Mapa Sanitário 2026<small>Proposta de revisão do formulário</small></span>
+    </a>
+    <span class="ap-onde" aria-hidden="true"></span>
+    <button type="button" class="ap-botao ap-procurar" aria-label="Procurar no documento"><svg viewbox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="8.500" cy="8.500" r="5.500"></circle><path d="m13 13 4.500 4.500"></path></svg></button>
+    <button type="button" class="ap-botao ap-abrir" aria-label="Opções de leitura" aria-expanded="false" aria-controls="ap-painel"><b aria-hidden="true">Aa</b><span>Leitura</span></button>
+    <span class="ap-progresso"></span>
+  </header>
+  <div class="ap-painel" id="ap-painel" role="dialog" aria-label="Opções de leitura" hidden="">
+    <fieldset>
+      <legend>Fundo</legend>
+      <div class="ap-grelha">
+        <label class="ap-op"><input type="radio" name="ap-tema" value="claro"><span><i style="background:#fff"></i>Claro</span></label>
+        <label class="ap-op"><input type="radio" name="ap-tema" value="sepia"><span><i style="background:#f0e6d4"></i>Sépia</span></label>
+        <label class="ap-op"><input type="radio" name="ap-tema" value="escuro"><span><i style="background:#17262a"></i>Escuro</span></label>
+        <label class="ap-op"><input type="radio" name="ap-tema" value="auto"><span><i style="background:linear-gradient(90deg,#fff 50%,#17262a 50%)"></i>Como o aparelho</span></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Letra</legend>
+      <div class="ap-grelha">
+        <label class="ap-op"><input type="radio" name="ap-letra" value="plex"><span style="font-family:'MS Plex'">Simples</span></label>
+        <label class="ap-op"><input type="radio" name="ap-letra" value="serif"><span style="font-family:'MS Serif'">De livro</span></label>
+        <label class="ap-op"><input type="radio" name="ap-letra" value="legivel"><span style="font-family:'MS Legivel'">Mais legível</span></label>
+        <label class="ap-op"><input type="radio" name="ap-letra" value="sistema"><span style="font-family:system-ui">Do aparelho</span></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Tamanho</legend>
+      <div class="ap-tamanho">
+        <button type="button" data-passo="-1" aria-label="Diminuir a letra" style="font-size:0.85rem">A</button>
+        <output aria-live="polite">100%</output>
+        <button type="button" data-passo="1" aria-label="Aumentar a letra" style="font-size:1.25rem">A</button>
+      </div>
+    </fieldset>
+    <button type="button" class="ap-repor">Voltar ao aspecto inicial</button>
+  </div>
+</template>
+
+<script>
+(function () {
+  const CHAVE = "ms-aparencia";
+  const INICIAL = { tema: "claro", letra: "plex", escala: 1 };
+  const ESCALAS = [0.85, 0.92, 1, 1.1, 1.2, 1.32, 1.45];
+  const raiz = document.documentElement;
+  const modelo = document.getElementById("ap-modelo").content.cloneNode(true);
+  const barra = modelo.querySelector(".ap-barra");
+  const painel = modelo.querySelector(".ap-painel");
+  const base = document.querySelector('meta[name="quarto:offset"]');
+  barra.querySelector(".ap-marca").href = (base ? base.content : "") + "index.html";
+  document.body.prepend(barra, painel);
+
+  // ------------------------------------------------ opções de leitura
+  let a = Object.assign({}, INICIAL);
+  try { a = Object.assign(a, JSON.parse(localStorage.getItem(CHAVE))); } catch (e) {}
+  const escuro = window.matchMedia("(prefers-color-scheme: dark)");
+
+  function aplicar(guardar) {
+    raiz.dataset.tema = a.tema === "auto" ? (escuro.matches ? "escuro" : "claro") : a.tema;
+    raiz.dataset.letra = a.letra;
+    raiz.style.setProperty("--escala", a.escala);
+    painel.querySelectorAll("[name=ap-tema]").forEach(function (r) { r.checked = r.value === a.tema; });
+    painel.querySelectorAll("[name=ap-letra]").forEach(function (r) { r.checked = r.value === a.letra; });
+    painel.querySelector("output").textContent = Math.round(a.escala * 100) + "%";
+    const i = ESCALAS.indexOf(a.escala);
+    painel.querySelector("[data-passo='-1']").disabled = i === 0;
+    painel.querySelector("[data-passo='1']").disabled = i === ESCALAS.length - 1;
+    if (guardar) { try { localStorage.setItem(CHAVE, JSON.stringify(a)); } catch (e) {} }
+  }
+  if (!ESCALAS.includes(a.escala)) a.escala = 1;
+  aplicar(false);
+  escuro.addEventListener("change", function () { aplicar(false); });
+
+  // Ao mudar a letra ou o tamanho, o leitor fica no mesmo ponto do texto
+  function mudar(fn) {
+    const alto = barra.offsetHeight + 4;
+    const ponto = Array.from(document.querySelectorAll("main section, main p, main tr, main li")).find(function (n) {
+      const r = n.getBoundingClientRect();
+      return r.top >= alto && r.height;
+    });
+    const antes = ponto ? ponto.getBoundingClientRect().top : 0;
+    fn();
+    aplicar(true);
+    if (ponto && window.scrollY > 0) window.scrollBy({ top: ponto.getBoundingClientRect().top - antes, behavior: "instant" });
+  }
+  painel.addEventListener("change", function (ev) {
+    if (ev.target.name === "ap-tema") mudar(function () { a.tema = ev.target.value; });
+    if (ev.target.name === "ap-letra") mudar(function () { a.letra = ev.target.value; });
+  });
+  painel.querySelectorAll("[data-passo]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      const i = ESCALAS.indexOf(a.escala) + Number(b.dataset.passo);
+      if (ESCALAS[i]) mudar(function () { a.escala = ESCALAS[i]; });
+    });
+  });
+  painel.querySelector(".ap-repor").addEventListener("click", function () { mudar(function () { a = Object.assign({}, INICIAL); }); });
+
+  const abrir = barra.querySelector(".ap-abrir");
+  function mostrar(sim) {
+    painel.hidden = !sim;
+    abrir.setAttribute("aria-expanded", String(sim));
+    if (sim) (painel.querySelector("input:checked") || painel).focus();
+  }
+  abrir.addEventListener("click", function () { mostrar(painel.hidden); });
+  document.addEventListener("click", function (ev) {
+    if (!painel.hidden && !painel.contains(ev.target) && !abrir.contains(ev.target)) mostrar(false);
+  });
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape" && !painel.hidden) { mostrar(false); abrir.focus(); }
+  });
+
+  barra.querySelector(".ap-procurar").addEventListener("click", function () { if (window.quartoOpenSearch) window.quartoOpenSearch(); });
+
+  // ------------------------------------------------ menu das secções
+  const menu = document.getElementById("quarto-sidebar");
+  const botaoMenu = barra.querySelector(".ap-menu");
+  if (menu) {
+    // «Secção 7 — Nome» passa a número e nome, com um título por grupo
+    let grupo = "";
+    menu.querySelectorAll("li.sidebar-item").forEach(function (li) {
+      const texto = li.querySelector(".sidebar-link .chapter-title, .menu-text");
+      if (!texto) return;
+      const m = texto.textContent.replace(/\s+/g, " ").trim().match(/^Secção (\d+) — (.+)$/);
+      const g = m ? "Formulário" : (grupo === "Formulário" ? "No fim" : "Antes de começar");
+      if (m) {
+        const n = document.createElement("span");
+        n.className = "ap-num";
+        n.textContent = m[1];
+        texto.textContent = m[2];
+        texto.before(n);
+      }
+      if (g !== grupo) {
+        const t = document.createElement("li");
+        t.className = "ap-grupo";
+        t.textContent = g;
+        li.before(t);
+        grupo = g;
+      }
+    });
+    const activo = menu.querySelector("a.active");
+    if (activo) menu.scrollTop = activo.getBoundingClientRect().top - menu.getBoundingClientRect().top - menu.clientHeight / 3;
+    // No telemóvel, o botão abre o menu do Quarto
+    botaoMenu.addEventListener("click", function () {
+      document.querySelectorAll(".quarto-sidebar-collapse-item").forEach(function (n) {
+        bootstrap.Collapse.getOrCreateInstance(n, { toggle: false }).toggle();
+      });
+    });
+    menu.addEventListener("shown.bs.collapse", function () { botaoMenu.setAttribute("aria-expanded", "true"); });
+    menu.addEventListener("hidden.bs.collapse", function () { botaoMenu.setAttribute("aria-expanded", "false"); });
+  } else {
+    botaoMenu.remove();
+  }
+
+  // ------------------------------------------------ títulos
+  const numero = document.querySelector(".seccao-numero");
+  if (numero) {
+    numero.setAttribute("aria-label", numero.textContent.replace(" — ", "").trim());
+    numero.textContent = numero.textContent.replace(/\D/g, "");
+  }
+  // O nome do quesito num elemento próprio, para ficar por baixo do código e da etiqueta
+  document.querySelectorAll(".pagina-seccao main section.level2 > h2").forEach(function (h) {
+    const c = h.querySelector(".codigo-quesito");
+    if (!c) return;
+    const nome = document.createElement("span");
+    nome.className = "ap-nome";
+    let n = c.nextSibling;
+    while (n && !(n.nodeType === 1 && n.matches(".etiqueta, .ms-comentar, .anchorjs-link"))) {
+      const s = n.nextSibling;
+      nome.appendChild(n);
+      n = s;
+    }
+    c.after(nome);
+  });
+  // No índice da página, os títulos de bloco ficam mais fortes
+  document.querySelectorAll("#TOC a.nav-link").forEach(function (l) {
+    const alvo = document.getElementById(decodeURIComponent((l.getAttribute("href") || "").slice(1)));
+    if (alvo && alvo.classList.contains("bloco")) l.parentElement.classList.add("ap-toc-bloco");
+  });
+
+  // ------------------------------------------------ progresso e onde estou
+  const barraProgresso = barra.querySelector(".ap-progresso");
+  const onde = barra.querySelector(".ap-onde");
+  const titulo = document.querySelector("main h1.title");
+  if (titulo) onde.textContent = (numero ? "Secção " + numero.textContent + " · " : "") + (document.querySelector(".seccao-nome") || titulo).textContent.trim();
+  let pedido = false;
+  function rolar() {
+    pedido = false;
+    const total = raiz.scrollHeight - raiz.clientHeight;
+    barraProgresso.style.transform = "scaleX(" + (total > 0 ? Math.min(1, window.scrollY / total) : 0) + ")";
+    onde.classList.toggle("ap-visivel", !!titulo && titulo.getBoundingClientRect().bottom < barra.offsetHeight);
+  }
+  window.addEventListener("scroll", function () { if (!pedido) { pedido = true; requestAnimationFrame(rolar); } }, { passive: true });
+  rolar();
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

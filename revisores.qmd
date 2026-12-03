@@ -58,6 +58,10 @@ Cada quesito tem ao lado um botão [💬 Comentar]{.rev-botao}, e cada secção,
 
 ::::
 
+::: {.callout-tip appearance="simple"}
+**Leitura mais confortável.** O botão «Aa», no canto superior direito, muda o fundo (claro, sépia ou escuro), o tipo de letra e o tamanho. A escolha fica guardada neste navegador.
+:::
+
 ## Que comentários ajudam mais
 
 Para que um comentário seja accionável, basta que diga **o que deve mudar e porquê**.

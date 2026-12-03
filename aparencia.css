@@ -586,3 +586,18 @@ body:not(.pagina-seccao) main p:has(> img) { max-width: none; }
   .ap-barra, .ap-painel, #quarto-sidebar, #quarto-margin-sidebar, .page-navigation { display: none !important; }
   #quarto-content.page-columns { display: block; }
 }
+
+/* Resultados da pesquisa e caixa de pesquisa sempre à vista */
+div.aa-Panel.aa-Panel, div.aa-Panel .aa-SourceHeader, div.aa-Panel .aa-SourceHeader .search-result-header-container { background: var(--folha) !important; color: var(--tinta-2) !important; }
+div.aa-Panel { border-radius: 10px; overflow: hidden; border: 1px solid var(--linha-2) !important; }
+div.aa-Panel .aa-Item, div.aa-Panel .aa-Item .search-item, div.aa-Panel .search-item * { color: var(--tinta) !important; }
+div.aa-Panel .aa-Item .search-item, div.aa-Panel .aa-Item { background: transparent !important; }
+div.aa-Panel .aa-Item[aria-selected="true"], div.aa-Panel .aa-Item[aria-selected="true"] .search-item { background: var(--marca-fundo) !important; }
+div.aa-Panel .search-item *:not(mark):not(.search-match), div.aa-Panel .aa-SourceHeader * { background: transparent !important; }
+.aa-DetachedOverlay .aa-DetachedContainer, .aa-DetachedOverlay .aa-DetachedFormContainer { background: var(--folha) !important; border-color: var(--linha) !important; }
+.aa-DetachedOverlay .aa-DetachedCancelButton { color: var(--tinta) !important; }
+div.aa-Panel .search-match, div.aa-Panel mark { background: color-mix(in srgb, var(--telha) 28%, transparent) !important; }
+@media (min-width: 992px) {
+  #quarto-sidebar.sidebar { padding-top: 0; }
+  #quarto-sidebar > div:has(> .sidebar-search) { position: sticky; top: 0; z-index: 2; margin: 0 !important; padding: 1.2rem 1em 0.6rem 0; background: var(--pag); }
+}

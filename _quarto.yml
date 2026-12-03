@@ -5,6 +5,7 @@ project:
     - .nojekyll
     - unidade_sanitaria_rural.jpeg
     - documentos/ficha-cadastramento-19_01.pdf
+    - fontes/*
 
 lang: pt
 
@@ -53,8 +54,11 @@ book:
 format:
   html:
     theme: cosmo
-    css: estilos.css
-    include-after-body: comentar.html
+    css: [estilos.css, aparencia.css]
+    include-in-header: aparencia-inicio.html
+    include-after-body: [comentar.html, aparencia.html]
+    language:
+      search-text-placeholder: "Procurar no documento"
     toc: true
     toc-depth: 3
     toc-title: "Nesta página"
