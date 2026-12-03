@@ -4,15 +4,15 @@ title: "Secção 16 — Vacinação"
 
 Vacinação de rotina: periodicidade, vacinas administradas, rupturas de stock, cadeia de frio, injecção segura e resíduos, registo da pessoa vacinada e procura activa de crianças com doses em atraso.
 
-[90 campos, contra 6 na Ficha 19_01.]{.campos}
+[94 campos, contra 6 na Ficha 19_01.]{.campos}
 
 ::: {.tempo-aplicacao}
 **Tempo estimado de aplicação, em minutos**
 
 | Forma de recolha | Todas as portas abertas | Todas as portas fechadas |
 |---|:-:|:-:|
-| Com visita (presencial, com inquiridor) | 21 | 1 |
-| Autorreferida | 10 | 1 |
+| Com visita (presencial, com inquiridor) | 22 | 1 |
+| Autorreferida | 11 | 1 |
 :::
 
 <details class="medir-seccao">
@@ -21,7 +21,7 @@ Vacinação de rotina: periodicidade, vacinas administradas, rupturas de stock, 
 | Quesito | O que se obtém |
 |---|---|
 | 16.1 a 16.3 | Unidades que vacinam, periodicidade e antigénios oferecidos [(30 indicadores do HHFA)]{.hhfa} |
-| 16.4 | Rupturas de stock nos últimos 3 meses e disponibilidade hoje, por antigénio [(22 indicadores do HHFA)]{.hhfa} |
+| 16.4 | Rupturas de stock nos últimos 3 meses e disponibilidade hoje, por antigénio [(23 indicadores do HHFA)]{.hhfa} |
 | 16.5.1 a 16.5.9 | Cadeia de frio: caixa térmica e porta-vacinas, frigorífico, monitorização e temperatura [(4 indicadores do HHFA)]{.hhfa} |
 | 16.6.1 a 16.6.3 | Injecção segura e destino dos resíduos no posto de vacinação [(medida própria do Mapa Sanitário)]{.hhfa} |
 | 16.7.1 a 16.7.4 | Conteúdo do registo individual e informação reportada ao nível superior [(medida própria do Mapa Sanitário)]{.hhfa} |
@@ -236,7 +236,7 @@ A **febre amarela** é acrescento próprio, por ser doença com transmissão em 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
-**Indicadores.** Para cada uma das 11 vacinas da grelha:
+**Indicadores.** Para cada uma das 13 vacinas da grelha:
 
 - Percentagem de unidades que vacinam que tiveram ruptura de stock dessa vacina em algum período dos últimos 3 meses.
   - **Numerador:** unidades com coluna A = 1 na linha da vacina.
@@ -244,6 +244,12 @@ A **febre amarela** é acrescento próprio, por ser doença com transmissão em 
 - Percentagem de unidades que vacinam com essa vacina disponível hoje, dentro do prazo e com o monitor do frasco válido.
   - **Numerador:** unidades com coluna B = 1 na linha da vacina.
   - **Denominador:** unidades com resposta 1 em 16.1 e recolha presencial com observação (1.4 = 1). As que não administram a vacina ficam no denominador e contam como não a tendo.
+
+E, para a vacina antitetânica:
+
+- Percentagem de unidades com consulta pré-natal que têm a vacina antitetânica disponível hoje.
+  - **Numerador:** unidades com coluna B = 1 na linha «Antitetânica» e resposta 1 ou 2 em 17.1.
+  - **Denominador:** unidades com resposta 1 ou 2 em 17.1 e recolha presencial com observação (1.4 = 1).
 
 <!-- -->
 
@@ -278,6 +284,9 @@ A **febre amarela** é acrescento próprio, por ser doença com transmissão em 
 | Linha Raiva · Coluna B = 1 | 3.2.1.2.25 | Unidades com serviços de imunização com vacina anti-rábica<br>*Percentage of facilities offering immunization services with rabies vaccine* | Q2117_10A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1) |
 | Linha COVID-19 · Coluna B = 1 | 3.2.1.2.24 | Unidades com serviços de imunização com vacina contra a COVID-19<br>*Percentage of facilities offering immunization services with COVID-19 vaccine* | Q2117_12A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1) |
 | Linha Hepatite B · Coluna B = 1 | 3.2.1.2.26 | Unidades com serviços de imunização com vacina contra a hepatite B<br>*Percentage of facilities offering immunization services with hepatitis B vaccine* | Q2117_13A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1) |
+| Linha Antitetânica · Coluna B = 1 | 3.1.2.2.21 | Unidades com consulta pré-natal com vacina antitetânica<br>*Percentage of facilities offering ANC services with tetanus toxoid vaccine* | Q2117_9A = 1; entre as unidades com consulta pré-natal (Q1810 = 1; aqui 17.1 = 1 ou 2) |
+| Linha Antitetânica · Coluna A = 1 | — (medida própria) | O catálogo não tem indicador de ruptura para esta vacina | Q2117_9B |
+| Linha Febre amarela · Colunas A e B | — (medida própria) | Sem indicador no HHFA | — |
 :::
 
 ::: {.instrucao .rotulado}
@@ -311,10 +320,12 @@ Nos últimos 3 meses, houve algum período em que esta vacina não estivesse dis
 | Raiva [HHFA 3.2.1.4.9 · 3.2.1.2.25]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 |
 | COVID-19 [HHFA 3.2.1.4.10 · 3.2.1.2.24]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 |
 | Hepatite B [HHFA 3.2.1.4.11 · 3.2.1.2.26]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 |
+| Antitetânica (TT ou Td) [HHFA 3.1.2.2.21]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 |
+| Febre amarela | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 |
 :::
 
 ::: {.nota .interno}
-**Incluída** por decisão de 2 de Dezembro de 2026, com as 11 vacinas que têm indicador no HHFA. A coluna A é declarada e não exige verificação física. A coluna B, acrescentada a 3 de Dezembro de 2026, é a coluna A de Q2117, com as mesmas cinco opções; no HHFA a ruptura só se pergunta se a vacina existe hoje, e aqui pergunta-se sempre. A lista ajusta-se quando se confirmar o calendário nacional com o PAV.
+**Incluída** por decisão de 2 de Dezembro de 2026, com as 11 vacinas que têm indicador de ruptura no HHFA. A antitetânica (Q2117_9) e a febre amarela (linha própria, como em 16.3.19) entraram a 3 de Dezembro de 2026. A coluna A é declarada e não exige verificação física. A coluna B, acrescentada a 3 de Dezembro de 2026, é a coluna A de Q2117, com as mesmas cinco opções; no HHFA a ruptura só se pergunta se a vacina existe hoje, e aqui pergunta-se sempre. A lista ajusta-se quando se confirmar o calendário nacional com o PAV.
 :::
 
 ## 16.5 · Cadeia de frio {.bloco}
