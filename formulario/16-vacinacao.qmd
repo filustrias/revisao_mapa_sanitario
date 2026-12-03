@@ -210,9 +210,9 @@ Considere os últimos 3 meses, e não uma falha pontual de stock.
 | 16.3.6 | Pentavalente DTP-Hib-HepB — lactente, menos de 1 ano [HHFA 3.2.1.1.14 · 3.2.1.1.3 · 1.3.2.2.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
 | 16.3.7 | Rotavírus — lactente, menos de 1 ano [HHFA 3.2.1.1.15 · 3.2.1.1.3 · 1.3.2.2.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
 | 16.3.8 | VPI — lactente, menos de 1 ano [HHFA 3.2.1.1.16 · 3.2.1.1.3 · 1.3.2.2.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 16.3.9 | Sarampo — lactente, menos de 1 ano [HHFA 3.2.1.1.17 · 3.2.1.1.3 · 1.3.2.2.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 16.3.9 | Sarampo ou sarampo e rubéola — lactente, menos de 1 ano [HHFA 3.2.1.1.17 · 3.2.1.1.3 · 1.3.2.2.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
 | 16.3.10 | Pneumocócica — lactente, menos de 1 ano [HHFA 3.2.1.1.18 · 3.2.1.1.3 · 1.3.2.2.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 16.3.11 | Reforços do calendário infantil — criança de 1 a 5 anos [HHFA 3.2.1.1.4 · 1.3.2.2.3]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 16.3.11 | Reforços do calendário infantil, como a 2.ª dose de sarampo e rubéola aos 15 meses — criança de 1 a 5 anos [HHFA 3.2.1.1.4 · 1.3.2.2.3]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
 | 16.3.12 | COVID-19 — criança de 1 a 5 anos [HHFA 3.2.1.1.19 · 3.2.1.1.4 · 1.3.2.2.3]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
 | 16.3.13 | HPV — adolescente ou adulto [HHFA 3.2.1.1.21 · 3.1.9.1.4 · 3.2.1.1.5 · 1.3.2.2.4]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
 | 16.3.14 | Antitetânica — adolescente ou adulto [HHFA 3.2.1.1.20 · 3.2.1.1.5 · 1.3.2.2.4]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
@@ -228,7 +228,7 @@ Considere os últimos 3 meses, e não uma falha pontual de stock.
 
 A **febre amarela** é acrescento próprio, por ser doença com transmissão em Angola e não constar da lista internacional.
 
-**Pendência a abrir com o PAV:** confirmar estas dezanove linhas contra o calendário nacional de vacinação em vigor, retirando os antigénios que Angola não utiliza e acrescentando os que faltem. Retirar uma linha custa apenas o indicador correspondente e não afecta nenhum dos outros.
+**Conferido com o calendário nacional.** O «Manual do Mobilizador Social» da Direcção Nacional de Saúde Pública (MINSA, com a UNICEF, ficheiro de 2018) traz o resumo do calendário: ao nascer, pólio oral, BCG e hepatite B; aos 2, 4 e 6 meses, pólio oral, pentavalente, pneumocócica, rotavírus (2 e 4 meses) e pólio inactivada (4 meses); aos 9 meses, sarampo e rubéola e febre amarela; aos 15 meses, segunda dose de sarampo e rubéola; e a antitetânica nas mulheres em idade fértil. Estão todas nas dezanove linhas. O HPV começou em campanha em Outubro de 2025, com entrada anunciada na rotina. As linhas que o calendário não traz (COVID-19, gripe, pneumocócica e hepatite B do adulto) ficam porque são do HHFA: se a unidade não as administra, a resposta é «Não».
 :::
 
 ## 16.4 · Rupturas de stock e disponibilidade hoje, por antigénio [NOVO]{.etiqueta .novo}
@@ -313,7 +313,7 @@ Nos últimos 3 meses, houve algum período em que esta vacina não estivesse dis
 | VOP [HHFA 3.2.1.4.2 · 3.2.1.2.17]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 |
 | VPI [HHFA 3.2.1.4.3 · 3.2.1.2.21]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 |
 | Pentavalente DTP-Hib-HepB [HHFA 3.2.1.4.4 · 3.2.1.2.16]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 |
-| Sarampo [HHFA 3.2.1.4.5 · 3.2.1.2.15]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 |
+| Sarampo ou sarampo e rubéola [HHFA 3.2.1.4.5 · 3.2.1.2.15]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 |
 | Rotavírus [HHFA 3.2.1.4.6 · 3.2.1.2.20]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 |
 | Pneumocócica [HHFA 3.2.1.4.7 · 3.2.1.2.19]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 |
 | HPV [HHFA 3.2.1.4.8 · 3.2.1.2.22]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 |
@@ -325,7 +325,7 @@ Nos últimos 3 meses, houve algum período em que esta vacina não estivesse dis
 :::
 
 ::: {.nota .interno}
-**Incluída** por decisão de 2 de Dezembro de 2026, com as 11 vacinas que têm indicador de ruptura no HHFA. A antitetânica (Q2117_9) e a febre amarela (linha própria, como em 16.3.19) entraram a 3 de Dezembro de 2026. A coluna A é declarada e não exige verificação física. A coluna B, acrescentada a 3 de Dezembro de 2026, é a coluna A de Q2117, com as mesmas cinco opções; no HHFA a ruptura só se pergunta se a vacina existe hoje, e aqui pergunta-se sempre. A lista ajusta-se quando se confirmar o calendário nacional com o PAV.
+**Incluída** por decisão de 2 de Dezembro de 2026, com as 11 vacinas que têm indicador de ruptura no HHFA. A antitetânica (Q2117_9) e a febre amarela (linha própria, como em 16.3.19) entraram a 3 de Dezembro de 2026. A coluna A é declarada e não exige verificação física. A coluna B, acrescentada a 3 de Dezembro de 2026, é a coluna A de Q2117, com as mesmas cinco opções; no HHFA a ruptura só se pergunta se a vacina existe hoje, e aqui pergunta-se sempre.
 :::
 
 ## 16.5 · Cadeia de frio {.bloco}

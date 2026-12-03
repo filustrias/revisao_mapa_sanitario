@@ -49,7 +49,6 @@ book:
     - formulario/22-manutencao.qmd
     - formulario/23-prevencao-infeccoes.qmd
     - formulario/24-ensino-investigacao.qmd
-    - pendencias.qmd
 
 format:
   html:

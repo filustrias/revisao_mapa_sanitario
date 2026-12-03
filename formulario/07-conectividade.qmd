@@ -744,7 +744,7 @@ Que programa informático se usa para o processo clínico electrónico nesta uni
 | N.º | Programa | A · Internamento | B · Ambulatório |
 |---|---|:-:|:-:|
 | 1 | DHIS2 Tracker | \_\_ | \_\_ |
-| 2 | Programa nacional do MINSA para o processo clínico [nome a confirmar] | \_\_ | \_\_ |
+| 2 | Programa nacional do MINSA para o processo clínico | \_\_ | \_\_ |
 | 3 | Programa de um parceiro ou de um programa de saúde (por exemplo, para o TARV) | \_\_ | \_\_ |
 | 4 | Programa próprio da unidade ou programa comercial | \_\_ | \_\_ |
 | 5 | Folha de cálculo (Excel ou equivalente) | \_\_ | \_\_ |
@@ -752,7 +752,7 @@ Que programa informático se usa para o processo clínico electrónico nesta uni
 :::
 
 ::: {.nota .interno}
-**A validar.** A lista tem de ser confirmada com o GEPE e com os programas: que programas de processo clínico electrónico estão instalados em Angola, e com que nome os profissionais os conhecem. Deve ser coerente com as opções de 7.6.2, que pergunta pela plataforma de reporte.
+**Lista aberta.** Os nomes pedem-se aos revisores no aviso do início do quesito, e a opção 96 recolhe os que faltarem. Deve ser coerente com as opções de 7.6.2, que pergunta pela plataforma de reporte.
 :::
 
 ## 7.3.10 Livro de registo dos atendimentos [NOVO]{.etiqueta .novo}
@@ -2702,7 +2702,7 @@ Há nesta unidade alguém autorizado a determinar a causa de morte? Se sim: algu
 **Formação:** 1 Sim, nos últimos 2 anos · 2 Sim, há mais de 2 anos · 3 Não · 98 Ninguém na unidade sabe responder
 :::
 
-## 7.11.5 Certificado de óbito [NOVO]{.etiqueta .novo} [A DECIDIR]{.etiqueta .decidir}
+## 7.11.5 Certificado de óbito [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
@@ -2742,7 +2742,7 @@ Há nesta unidade alguém autorizado a determinar a causa de morte? Se sim: algu
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se a unidade tiver internamento (9.1). Fazer a segunda pergunta só se a primeira for 2 ou 3. Se 1.4 = 1, pedir para ver um certificado em branco.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se a unidade tiver internamento (9.1). Fazer a segunda pergunta só se a primeira for 2 ou 3. Se 1.4 = 1, pedir para ver um certificado em branco. O modelo internacional reconhece-se por ter duas partes: a Parte I, com várias linhas para a sequência de causas que levou à morte, e a Parte II, para outras doenças que contribuíram. Se o impresso oficial do MINSA tiver estas duas partes, conta como modelo internacional e regista-se na primeira pergunta; a segunda é só para os impressos que não as têm.
 :::
 
 ::: {.respostas .rotulado}
@@ -2756,7 +2756,7 @@ Há nesta unidade alguém autorizado a determinar a causa de morte? Se sim: algu
 :::
 
 ::: {.nota .interno}
-**A decidir.** Confirmar se o certificado de óbito oficial em Angola segue o modelo internacional da OMS. Se seguir, a resposta 2 da segunda pergunta e a resposta 1 da primeira descrevem o mesmo impresso e a primeira pergunta pode passar a «usa-se o certificado oficial do MINSA».
+**Fechado a 3 de Dezembro de 2026.** Não foi preciso saber de antemão se o impresso oficial segue o modelo da OMS: a instrução ensina a reconhecê-lo pelas duas partes, e a resposta vem do terreno.
 :::
 
 ## 7.11.6 Codificação das causas de morte [NOVO]{.etiqueta .novo}

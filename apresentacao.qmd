@@ -43,7 +43,6 @@ A matriz é a fonte, e este documento é a sua versão para leitura.
 | — novos | 270 |
 | — alterados | 66 |
 | — iguais aos da Ficha 19_01 | 20 |
-| — dos novos, ainda a decidir (ver [Pendências](pendencias.qmd)) | 1 |
 | Campos de resposta (cada linha de grelha e cada verificação conta como um campo) | cerca de 1 850 |
 | — dos quais na lista de medicamentos (secção 14) | cerca de 560 |
 
@@ -100,7 +99,6 @@ Todos os quesitos têm a mesma estrutura.
 | **Opções de resposta** | Numeradas, com os códigos que vão para o sistema. |
 | **Verificação**, a verde-azulado | A pergunta «só na recolha com visita». |
 | **O que este quesito permite medir**, em caixa azul | Abre-se com um clique e diz o que se obtém com as respostas. |
-| **Nota de pendência**, em caixa amarela | O que ainda está por resolver. |
 
 ### Os códigos
 
@@ -118,7 +116,6 @@ Ao comentar, cite o código. Um comentário sobre «17.1.1.14» é inequívoco, 
 | [NOVO]{.etiqueta .novo} | Não existe na Ficha 19_01 |
 | [ALTERADO]{.etiqueta .alterado} | Existe, mas o enunciado, as opções ou ambos mudam |
 | [MANTÉM-SE]{.etiqueta .mantem} | Existe e não se propõe alteração |
-| [A DECIDIR]{.etiqueta .decidir} | Está escrito, mas a inclusão depende desta revisão |
 
 ## Tempo de aplicação
 
@@ -227,16 +224,14 @@ A proposta revê o instrumento e não o substitui. Em concreto:
   - a quantidade de ADECOS;
   - a classificação da consulta pré-natal como «completa, incompleta ou não é realizada».
 
-## Normas a pedir ao MINSA
+## Documentos que pedimos aos revisores
 
-A proposta invoca cinco normas nacionais que não estão em nosso poder. Cada uma melhora a leitura do dado sem alterar a lista de perguntas. Por isso a proposta foi escrita sem esperar por elas, mas convém pedi-las desde já.
+O formulário está completo e não depende destes documentos. Mas, se tiver algum deles, pedimos que o envie ao GEPE: ajuda a ler os resultados, sem mudar a lista de perguntas.
 
-| Norma | Para quê |
+| Documento | Para quê |
 |---|---|
 | Definição do INSP dos **Laboratórios tipo I e tipo II**, a que o Guião se refere na folha 13 | Passar de uma leitura descritiva do laboratório («esta unidade realiza 14 dos 82 exames») para uma leitura de cumprimento («este centro de saúde realiza 11 dos 20 exames exigidos a um Laboratório tipo I») |
 | **Lista Nacional de Medicamentos Essenciais**, com o exigido a cada nível da rede | Definir que medicamentos verificar em cada nível da rede |
-| **Calendário nacional de vacinação** em vigor | Confirmar as 19 linhas de antigénios: retirar os que Angola não usa e acrescentar os que faltem |
 | **Populações-chave definidas pelo PNLS** para a profilaxia pré-exposição ao VIH (PrEP) | Fixar a grelha de 18.2 |
 | **Norma nacional sobre atendimento a sobreviventes de violência sexual**, se existir | Dar base normativa ao enunciado do bloco 11.30 |
 
-As decisões que esta revisão deve tomar estão na página [Pendências](pendencias.qmd).
