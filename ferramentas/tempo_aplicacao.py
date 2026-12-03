@@ -55,6 +55,9 @@ def campos(b, verif_bloco):
     cods = set(re.findall(r'\*\*(\d+(?:\.\d+)+)\*\*', corpo))
     resp = caixa(b, 'respostas')
     num_resp = bool(resp and re.search(r'Número|número|dígitos|Texto|texto|Minutos|Quilómetros|Ano, 4|hh:mm|01 a', resp[0]))
+    # uma lista de opções com a palavra «números» é uma escolha, não um campo de número
+    if resp and len(re.findall(r'^[1-9]\. ', resp[0], flags=re.M)) >= 3 and not re.search(r'^Número|dígitos', resp[0], flags=re.M):
+        num_resp = False
     grelhas = caixa(b, 'grelha')
     linhas_tab = [l for g in grelhas for l in g.split('\n') if l.startswith('|')]
     observa = bool(OBSERVA.search(' '.join(caixa(b, 'enunciado') + caixa(b, 'instrucao'))))

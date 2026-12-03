@@ -39,8 +39,8 @@ A matriz é a fonte, e este documento é a sua versão para leitura.
 | | Número |
 |---|--:|
 | Secções | 24 |
-| Quesitos | 340 |
-| — novos | 254 |
+| Quesitos | 352 |
+| — novos | 266 |
 | — alterados | 66 |
 | — iguais aos da Ficha 19_01 | 20 |
 | — dos novos, ainda a decidir (ver [Pendências](pendencias.qmd)) | 1 |
@@ -170,7 +170,7 @@ Numa recolha com visita, com as portas fechadas o formulário passa de cerca de 
 | Porta | Portas abertas → fechadas |
 |---|---|
 | **Lista de medicamentos** (14.4 e as portas dos antimaláricos, antituberculosos, antirretrovirais, planeamento familiar e suplementos nutricionais) | Com visita: de cerca de 1 h 55 min para 2 min. Autorreferida: de 43 min para 1 min. |
-| **Gestão da informação** (secção 7): bases de dados electrónicas, relatórios, arquivo dos processos e codificação das causas de morte | De 42 para 22 min |
+| **Registo, reporte e uso da informação** (secção 7): processos dos utentes e seu arquivo, relatórios e retorno, bases de dados electrónicas e codificação | De 47 para 21 min |
 | **Especialidades clínicas** (11.1 a 11.29): nas que a unidade não oferece, salta-se o resto da linha | De 29 para 5 min |
 | **Doenças crónicas não transmissíveis** (12.1): se a unidade não as acompanha, a secção 12 fecha-se quase inteira | De 23 min para 1 min |
 | **Laboratório e imagiologia** (13.2 e 13.7): ficam só os testes rápidos, que são exactamente o que um centro de saúde faz | De 20 para 6 min |

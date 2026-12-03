@@ -8,7 +8,7 @@ Decisões ainda em aberto no novo formulário, reunidas numa só página. Cada u
 
 É a principal questão em aberto, e a que mais precisa do parecer dos revisores. No texto está assinalada com a etiqueta [A DECIDIR]{.etiqueta .decidir}.
 
-### Certificado de óbito ([7.7.5](formulario/07-conectividade.qmd))
+### Certificado de óbito ([7.11.5](formulario/07-conectividade.qmd))
 
 Confirmar se o certificado de óbito oficial em Angola segue o modelo internacional da OMS. Se seguir, as duas primeiras perguntas juntam-se numa só.
 
@@ -16,7 +16,7 @@ Confirmar se o certificado de óbito oficial em Angola segue o modelo internacio
 
 | Quesito ou secção | O que falta decidir |
 |---|---|
-| [7.5.6](formulario/07-conectividade.qmd) · Programa informático do processo clínico electrónico | Confirmar com o GEPE e com os programas de saúde que sistemas estão instalados em Angola e com que nome os profissionais os conhecem. A lista deve ser coerente com a da plataforma de reporte (7.3.6). |
+| [7.3.9](formulario/07-conectividade.qmd) · Programa informático do processo clínico electrónico | Confirmar com o GEPE e com os programas de saúde que sistemas estão instalados em Angola e com que nome os profissionais os conhecem. A lista deve ser coerente com a da plataforma de reporte (7.6.2). |
 | [16.3](formulario/16-vacinacao.qmd) · Antigénios | Confirmar as 19 linhas contra o calendário nacional de vacinação em vigor. |
 
 ## Normas a pedir ao MINSA

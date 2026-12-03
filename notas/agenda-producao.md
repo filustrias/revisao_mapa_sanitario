@@ -30,5 +30,7 @@ Trabalha-se um ponto de cada vez: cada ponto é feito, publicado e revisto antes
 
 ## Em espera (3 de Dezembro de 2026)
 
-- **Secção 7.** Vai ser revista por inteiro no final, pelo responsável do projecto. Até lá, não mexer no conteúdo.
+- **Supervisão externa, para a secção 20:** não há quesito. O HHFA tem Q610 a Q613, com seis indicadores (4.3.1.4.1 a 4.3.1.4.6). A parte dos dados está em 7.7.3.
+- **Conteúdo do registo da consulta, para a revisão das linhas de cuidado, uma a uma.** Escala acordada para cada marco, medida ou parâmetro: 1 Não é aferido · 2 É aferido, mas não é registado · 3 Sim, e registado em texto livre · 4 Sim, e registado em lista de verificação ou campo próprio. Não aplicar agora.
+- **Secção 7, fora por decisão:** aprofundamento da codificação (versão da CID, nível de detalhe, causas múltiplas; reabre-se se a CID-11 entrar na agenda); estatísticas de serviço (§16 do HHFA: o instrumento mede a capacidade que produz os números, não os números); registos de admissão e alta (Q3800 a Q3812), pessoal a tempo inteiro na informação (Q4002), partilha das bases de dados (Q3706) e reporte de cancro (Q4110 a Q4112).
 - **Secção 16, ideias a não escrever sem aprovação:** normas nacionais de vacinação na unidade (Q9115); formação do pessoal em vacinação nos últimos 2 anos (Q9116); horário do serviço e categoria de quem vacina; eventos adversos pós-vacinação; microplano de vacinação da área.
