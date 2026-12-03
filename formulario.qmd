@@ -4,7 +4,7 @@ title: "Novo formulário"
 
 {{< include _legenda.qmd >}}
 
-O formulário está dividido em 23 secções, pela ordem em que o inquiridor o percorre. Cada secção pode ser lida e discutida por si, numa sessão de revisão.
+O formulário está dividido em 24 secções, pela ordem em que o inquiridor o percorre. Cada secção pode ser lida e discutida por si, numa sessão de revisão.
 
 Cada quesito tem ao lado um botão **💬 Comentar**, que abre um formulário curto já com o código do quesito preenchido. As [Orientações aos revisores](revisores.qmd) explicam como comentar.
 
@@ -34,6 +34,7 @@ Cada quesito tem ao lado um botão **💬 Comentar**, que abre um formulário cu
 | [Secção 21](formulario/21-servicos-gerais.qmd) | Serviços gerais. Serviços de apoio, como cozinha, lavandaria, morgue, limpeza e segurança. |
 | [Secção 22](formulario/22-manutencao.qmd) | Manutenção da infraestrutura e do equipamento. Serviço de manutenção, manutenção dos sistemas de infraestrutura e do equipamento médico, de esterilização e de laboratório, e quem a faz. |
 | [Secção 23](formulario/23-prevencao-infeccoes.qmd) | Prevenção e controlo de infecções. Avaliação da prevenção e controlo de infecções e da higiene das mãos, normas, pessoal e formação, limpeza, equipamento de esterilização e artigos de protecção. |
+| [Secção 24](formulario/24-ensino-investigacao.qmd) | Ensino, formação e investigação. Unidade-escola, estudantes e profissionais em formação, investigação e campo de pesquisa. |
 :::
 
 ## Tempo de aplicação
@@ -43,8 +44,8 @@ Estimativa do tempo de aplicação do formulário inteiro, em minutos. Cada sec�
 ::: {.tempo-aplicacao}
 | Forma de recolha | Todas as portas abertas | Todas as portas fechadas |
 |---|:-:|:-:|
-| Com visita (presencial, com inquiridor) | 443 (cerca de 7,4 horas) | 179 (cerca de 3,0 horas) |
-| Autorreferida | 263 (cerca de 4,4 horas) | 122 (cerca de 2,0 horas) |
+| Com visita (presencial, com inquiridor) | 448 (cerca de 7,5 horas) | 181 (cerca de 3,0 horas) |
+| Autorreferida | 265 (cerca de 4,4 horas) | 123 (cerca de 2,0 horas) |
 :::
 
 **Como se calcula.** Contam-se os campos de cada secção e aplica-se um tempo por tipo de campo. Na recolha com visita: 20 segundos por pergunta de escolha, 10 por linha ou caixa de grelha, 20 por número ou texto, 45 por pergunta de verificação e 15 por caixa de verificação numa grelha, mais 30 segundos de abertura por secção. Na recolha autorreferida: 10, 8 e 15 segundos, sem verificação. «Portas abertas» é a unidade que responde «Sim» a todas as perguntas que abrem outras; «portas fechadas», a que responde «Não» a todas e salta tudo o que delas depende. Uma unidade real fica entre os dois valores. Não se conta o tempo de deslocação entre serviços nem o de procurar registos.

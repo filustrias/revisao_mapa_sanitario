@@ -416,6 +416,20 @@ Sem renumerar os quesitos existentes. Os quesitos 20.1.4 a 20.1.8 traduzem as pe
 | 20.1.6.1 | Peso de cada fonte | Q922 |
 | 20.1.7 | Taxas cobradas aos utentes (porta) | Q926 |
 | 20.1.7.1 | Taxas no ambulatório e no internamento | Q927, Q929 |
-| 20.1.7.2 | Serviços pelos quais se cobram taxas | Q933 (sem a linha 11) |
+| 20.1.7.2 | Serviços pelos quais se cobram taxas | Q933 |
 | 20.1.7.3 e 20.1.7.3.1 | Isenções e descontos, e verificação | Q931 |
 | 20.1.8 e 20.1.8.1 | Auditoria financeira externa, e verificação | Q935 |
+
+## Interrupção da gravidez e ensino (3 de Dezembro de 2026)
+
+| Antes | Agora | Quesito |
+|---|---|---|
+| 11.30.3.7 e 11.30.3.8 | 11.30.3.7 | Aconselhamento e serviços de interrupção da gravidez (Q1714_7 e Q1714_8 numa só linha) |
+| — | 20.1.7.2, linha 11 | Taxas: interrupção da gravidez (Q933_11) |
+| 20.1.7.2, linhas 11 a 14 | 20.1.7.2, linhas 12 a 15 | Taxas: medicamentos |
+| — | 24.1 | Unidade-escola |
+| — | 24.2 e 24.2.1 | Formação de profissionais na unidade (porta) e quem a unidade recebe |
+| — | 24.3 | Realização de investigação |
+| — | 24.4 | Campo de pesquisa |
+
+Secção 24: medida própria, pedida pela equipa; o HHFA não tem este tema. 20.2.8, 20.2.9 e 20.2.15 ficam como estão.

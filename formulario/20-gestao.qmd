@@ -4,14 +4,14 @@ title: "Secção 20 — Gestão"
 
 Propriedade e entidade gestora da unidade, orçamento próprio e financiamento, serviços e órgãos de gestão, revisão de óbitos, prevenção e controlo de infecções, garantia de qualidade e opinião dos utentes.
 
-[92 campos, contra 23 na Ficha 19_01, incluindo a propriedade e a entidade gestora (20.1.1 e 20.1.2) e o orçamento próprio e o financiamento (20.1.3 a 20.1.8).]{.campos}
+[93 campos, contra 23 na Ficha 19_01, incluindo a propriedade e a entidade gestora (20.1.1 e 20.1.2) e o orçamento próprio e o financiamento (20.1.3 a 20.1.8).]{.campos}
 
 ::: {.tempo-aplicacao}
 **Tempo estimado de aplicação, em minutos**
 
 | Forma de recolha | Todas as portas abertas | Todas as portas fechadas |
 |---|:-:|:-:|
-| Com visita (presencial, com inquiridor) | 24 | 11 |
+| Com visita (presencial, com inquiridor) | 25 | 11 |
 | Autorreferida | 16 | 7 |
 :::
 
@@ -26,7 +26,7 @@ Propriedade e entidade gestora da unidade, orçamento próprio e financiamento, 
 | 20.1.4 a 20.1.4.2 | Autonomia de gestão: fundos geridos pela unidade, conta bancária própria e fins em que decide os gastos [(11 indicadores do HHFA)]{.hhfa} |
 | 20.1.5 | Linhas orçamentais para manutenção, medicamentos e melhoria da qualidade [(6 indicadores do HHFA)]{.hhfa} |
 | 20.1.6 e 20.1.6.1 | Fontes de financiamento e peso de cada uma [(10 indicadores do HHFA)]{.hhfa} |
-| 20.1.7 a 20.1.7.3 | Taxas cobradas aos utentes, por que serviços, e isenções [(17 indicadores do HHFA)]{.hhfa} |
+| 20.1.7 a 20.1.7.3 | Taxas cobradas aos utentes, por que serviços, e isenções [(18 indicadores do HHFA)]{.hhfa} |
 | 20.1.8 | Unidades com auditoria financeira externa anual [(1 indicador do HHFA)]{.hhfa} |
 | 20.2.1 a 20.2.17 e 20.2.19 | Existência e funcionamento de 18 serviços e órgãos de gestão [(4 indicadores do HHFA)]{.hhfa} |
 | 20.2.14.1 a 20.2.14.4 | Revisão de óbitos, por tipo de óbito, nas unidades com internamento [(5 indicadores do HHFA)]{.hhfa} |
@@ -559,7 +559,7 @@ Esta unidade sanitária cobra taxas aos utentes por algum serviço de cada um de
 **Indicadores.** Para cada linha da grelha: percentagem de unidades sanitárias que cobram taxas por esse serviço.
 
 - **Numerador:** unidades com resposta 1 na linha.
-- **Denominador:** nas linhas 1 a 7, 11 e 12, unidades com ambulatório; nas linhas 8 a 10, 13 e 14, unidades com internamento. Entram também as unidades que não cobram taxas (20.1.7 = 2).
+- **Denominador:** nas linhas 1 a 7, 12 e 13, unidades com ambulatório; nas linhas 8 a 11, 14 e 15, unidades com internamento. Entram também as unidades que não cobram taxas (20.1.7 = 2).
 - **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1.1), entidade gestora (20.1.2) e província.
 
 </details>
@@ -579,12 +579,11 @@ Esta unidade sanitária cobra taxas aos utentes por algum serviço de cada um de
 | Linha 8 · Resposta 1 (Sim) | 4.2.2.4.3 | Unidades com internamento que cobram taxas: parto<br>*Percentage of facilities offering inpatient services with user fees for delivery/childbirth services* | Q933_8 = 1; unidades com internamento |
 | Linha 9 · Resposta 1 (Sim) | 4.2.2.4.4 | Unidades com internamento que cobram taxas: cesariana<br>*Percentage of facilities offering inpatient services with user fees for caesarean section* | Q933_9 = 1; unidades com internamento |
 | Linha 10 · Resposta 1 (Sim) | 4.2.2.4.5 | Unidades com internamento que cobram taxas: tratamento do aborto incompleto<br>*Percentage of facilities offering inpatient services with user fees for management of incomplete abortion* | Q933_10 = 1; unidades com internamento |
-| Linha 11 · Resposta 1 (Sim) | 4.2.2.5.10 | Unidades com ambulatório que cobram taxas: todos os medicamentos do ambulatório<br>*Percentage of facilities offering outpatient services with user fees for all outpatient medicines* | Q933_12 = 1; unidades com ambulatório |
-| Linha 12 · Resposta 1 (Sim) | 4.2.2.5.11 | Unidades com ambulatório que cobram taxas: alguns medicamentos do ambulatório<br>*Percentage of facilities offering outpatient services with user fees for some outpatient medicines* | Q933_13 = 1; unidades com ambulatório |
-| Linha 13 · Resposta 1 (Sim) | 4.2.2.4.7 | Unidades com internamento que cobram taxas: todos os medicamentos do internamento<br>*Percentage of facilities offering inpatient services with user fees for all inpatient medicines* | Q933_14 = 1; unidades com internamento |
-| Linha 14 · Resposta 1 (Sim) | 4.2.2.4.8 | Unidades com internamento que cobram taxas: alguns medicamentos do internamento<br>*Percentage of facilities offering inpatient services with user fees for some inpatient medicines* | Q933_15 = 1; unidades com internamento |
-
-Não entra a linha Q933_11 (interrupção da gravidez, 4.2.2.4.6), à espera da decisão sobre 11.30.3.7 e 11.30.3.8.
+| Linha 11 · Resposta 1 (Sim) | 4.2.2.4.6 | Unidades com internamento que cobram taxas: interrupção da gravidez<br>*Percentage of facilities offering inpatient services with user fees for induced abortion services* | Q933_11 = 1; unidades com internamento |
+| Linha 12 · Resposta 1 (Sim) | 4.2.2.5.10 | Unidades com ambulatório que cobram taxas: todos os medicamentos do ambulatório<br>*Percentage of facilities offering outpatient services with user fees for all outpatient medicines* | Q933_12 = 1; unidades com ambulatório |
+| Linha 13 · Resposta 1 (Sim) | 4.2.2.5.11 | Unidades com ambulatório que cobram taxas: alguns medicamentos do ambulatório<br>*Percentage of facilities offering outpatient services with user fees for some outpatient medicines* | Q933_13 = 1; unidades com ambulatório |
+| Linha 14 · Resposta 1 (Sim) | 4.2.2.4.7 | Unidades com internamento que cobram taxas: todos os medicamentos do internamento<br>*Percentage of facilities offering inpatient services with user fees for all inpatient medicines* | Q933_14 = 1; unidades com internamento |
+| Linha 15 · Resposta 1 (Sim) | 4.2.2.4.8 | Unidades com internamento que cobram taxas: alguns medicamentos do internamento<br>*Percentage of facilities offering inpatient services with user fees for some inpatient medicines* | Q933_15 = 1; unidades com internamento |
 :::
 
 ::: {.enunciado .rotulado}
@@ -612,10 +611,11 @@ Esta unidade sanitária cobra taxas aos utentes por algum dos seguintes serviço
 | 8 | Parto [HHFA 4.2.2.4.3]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
 | 9 | Cesariana [HHFA 4.2.2.4.4]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
 | 10 | Tratamento do aborto incompleto [HHFA 4.2.2.4.5]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 11 | Todos os medicamentos do ambulatório [HHFA 4.2.2.5.10]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 12 | Alguns medicamentos do ambulatório [HHFA 4.2.2.5.11]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 13 | Todos os medicamentos do internamento [HHFA 4.2.2.4.7]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 14 | Alguns medicamentos do internamento [HHFA 4.2.2.4.8]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 11 | Interrupção da gravidez [HHFA 4.2.2.4.6]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 12 | Todos os medicamentos do ambulatório [HHFA 4.2.2.5.10]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 13 | Alguns medicamentos do ambulatório [HHFA 4.2.2.5.11]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 14 | Todos os medicamentos do internamento [HHFA 4.2.2.4.7]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 15 | Alguns medicamentos do internamento [HHFA 4.2.2.4.8]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
 :::
 
 ## 20.1.7.3 Isenções e descontos nas taxas [NOVO]{.etiqueta .novo}
@@ -757,7 +757,7 @@ Posso ver o relatório da auditoria?
 - **Denominador:** todas as unidades sanitárias inquiridas; para a proporção dos que funcionaram, unidades com resposta 1 ou 2 na linha.
 - **Desagregação:** categoria da unidade (2.6), sobretudo para as comissões, que se esperam nos hospitais.
 
-**Função no formulário.** As linhas 20.2.13 (comissão de infecções) e 20.2.14 (comissão de óbitos) lêem-se com os blocos de actividade correspondentes, 20.2.13.1–20.2.13.2 e 20.2.14.1–20.2.14.4: a actividade pode existir sem o órgão constituído, e o órgão sem actividade. A linha 20.2.19 (gabinete do utente) lê-se com 20.2.19.1 e 20.2.19.2, que medem se a opinião dos utentes é de facto recolhida e analisada.
+**Função no formulário.** As linhas 20.2.13 (comissão de infecções) e 20.2.14 (comissão de óbitos) lêem-se com os blocos de actividade correspondentes, 20.2.13.1–20.2.13.2 e 20.2.14.1–20.2.14.4: a actividade pode existir sem o órgão constituído, e o órgão sem actividade. A linha 20.2.19 (gabinete do utente) lê-se com 20.2.19.1 e 20.2.19.2, que medem se a opinião dos utentes é de facto recolhida e analisada. As linhas 20.2.8, 20.2.9.1 e 20.2.9.2 (escola de formação e núcleo de formação permanente) lêem-se com a secção 24, que mede se a unidade é unidade-escola e se recebe pessoas em formação.
 
 A diferença entre «existe» e «funcionou» mostra onde o órgão existe no papel sem actividade.
 
@@ -774,9 +774,8 @@ A diferença entre «existe» e «funcionou» mostra onde o órgão existe no pa
 | Linha 20.2.11 · Assistência social, opções 1 e 2 | 4.1.1.2.3 | Unidades com serviço de apoio de assistência social<br>*Percentage of facilities with support services for social services* | Q520_3 = 1, 2 ou 3; todas as unidades. No HHFA contam os códigos 1, 2 e 3; aqui contam as opções 1 e 2 (existe) |
 | Linha 20.2.13 · Comissão de infecções hospitalares | — (medida própria) | A comissão e as reuniões de prevenção e controlo de infecções medem-se em 20.2.13.1 e 20.2.13.2 | — |
 | Linha 20.2.14 · Comissão de óbitos hospitalares | — (medida própria) | A revisão de óbitos mede-se em 20.2.14.1 a 20.2.14.4 | — |
-| Linha 20.2.15 · Comissão de medicamentos | — (medida própria) | Pendente: ver «Pendências desta secção» | — |
 | Linha 20.2.19 · Gabinete do utente | — (medida própria) | A recolha e a análise da opinião dos utentes medem-se em 20.2.19.1 e 20.2.19.2 | — |
-| Linhas 20.2.1 a 20.2.4, 20.2.6, 20.2.8, 20.2.9.1, 20.2.9.2, 20.2.10, 20.2.12, 20.2.16 e 20.2.17 | — (medida própria) |  | — |
+| Linhas 20.2.1 a 20.2.4, 20.2.6, 20.2.8, 20.2.9.1, 20.2.9.2, 20.2.10, 20.2.12, 20.2.15, 20.2.16 e 20.2.17 | — (medida própria) |  | — |
 :::
 
 ::: {.enunciado .rotulado}
@@ -1390,12 +1389,4 @@ Com que frequência é analisada a opinião dos utentes?
 <!-- -->
 
 98. Ninguém na unidade sabe responder
-:::
-
-## Pendências desta secção
-
-::: {.nota}
-**20.2.8 e 20.2.9 — estatuto de unidade de ensino.** Propõe-se um quesito que registe se esta unidade sanitária acolhe formação de estudantes, internos, médicos em especialização ou técnicos de saúde em formação. Complementa as caixas dos órgãos que a Ficha já tem (escola de formação, núcleo de formação permanente) com a pergunta sobre o estatuto.
-
-**20.2.15 — Comissão de Medicamentos.** A rever em conjunto com a lista de medicamentos (secção 14). A verificar se corresponde a uma comissão de aquisições de medicamentos, produtos e equipamento; se corresponder, a caixa que já existe passa a medir também essa função, sem qualquer alteração.
 :::

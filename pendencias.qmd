@@ -4,19 +4,11 @@ title: "Pendências"
 
 Decisões ainda em aberto no novo formulário, reunidas numa só página. Cada uma remete para a secção onde a questão está escrita.
 
-## Decisões que esta revisão deve tomar
+## Decisão que esta revisão deve tomar
 
-Estas são as principais questões em aberto, e são elas que mais precisam do parecer dos revisores. No texto estão assinaladas com a etiqueta [A DECIDIR]{.etiqueta .decidir} ou com uma nota de pendência.
+É a principal questão em aberto, e a que mais precisa do parecer dos revisores. No texto está assinalada com a etiqueta [A DECIDIR]{.etiqueta .decidir}.
 
-### 1. Interrupção da gravidez ([11.30.3.7 e 11.30.3.8](formulario/11-clinicos-cirurgicos.qmd))
-
-As duas linhas devem ser confirmadas contra o quadro legal angolano antes de irem a terreno. Se a prestação não for legalmente possível, saem.
-
-### 2. Unidades de ensino ([20.2.8 e 20.2.9](formulario/20-gestao.qmd))
-
-Acrescentar ou não um quesito sobre se a unidade acolhe formação de estudantes, internos, médicos em especialização ou técnicos de saúde.
-
-### 3. Certificado de óbito ([7.7.5](formulario/07-conectividade.qmd))
+### Certificado de óbito ([7.7.5](formulario/07-conectividade.qmd))
 
 Confirmar se o certificado de óbito oficial em Angola segue o modelo internacional da OMS. Se seguir, as duas primeiras perguntas juntam-se numa só.
 
@@ -28,7 +20,6 @@ Confirmar se o certificado de óbito oficial em Angola segue o modelo internacio
 | [7.5.6](formulario/07-conectividade.qmd) · Programa informático do processo clínico electrónico | Confirmar com o GEPE e com os programas de saúde que sistemas estão instalados em Angola e com que nome os profissionais os conhecem. A lista deve ser coerente com a da plataforma de reporte (7.3.6). |
 | [13.3 a 13.6](formulario/13-diagnostico-apoio.qmd) · Blocos de exames | Agrupar os exames pelos Laboratórios tipo I e tipo II do INSP, quando houver o texto da norma. |
 | [16.1.2](formulario/16-vacinacao.qmd) · Antigénios | Confirmar as 19 linhas contra o calendário nacional de vacinação em vigor. |
-| [20.2.15](formulario/20-gestao.qmd) · Comissão de medicamentos | A rever em conjunto com a lista de medicamentos (secção 14). Verificar se corresponde a uma comissão de aquisições de medicamentos, produtos e equipamento. Se corresponder, a caixa passa a medir também essa função. |
 
 ## Normas a pedir ao MINSA
 
