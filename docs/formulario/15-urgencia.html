@@ -967,19 +967,17 @@ O que este quesito permite medir
 </main> <!-- /main -->
 <!-- Botão «Comentar» ao lado de cada quesito.
 
-     Abre o Google Forms com o quesito, o nome, o email e a instituição já preenchidos.
+     Na primeira vez pede a identificação e guarda-a no navegador; depois mostra só o tipo
 
-     FORMULARIO é o link pré-preenchido do Google Forms, com os valores
+     de comentário e o comentário. O envio vai para o Google Forms, com todos os campos.
 
-     QUESITO, NOME, EMAIL e INSTITUICAO nos quatro campos; o script substitui-os.
+     CAMPOS liga cada campo ao número entry.* da pergunta no Forms: se uma pergunta for
 
-     Os números entry.* identificam esses campos: se forem apagados e recriados
+     apagada e recriada no Forms, o número muda e tem de ser actualizado aqui.
 
-     no Forms, os números mudam.
+     As opções de instituição e de tipo têm de ser escritas exactamente como no Forms,
 
-     As opções de instituição têm de ser escritas exactamente como no Forms,
-
-     senão a escolha não chega preenchida. -->
+     senão o Google recusa a resposta sem avisar. -->
 
 <dialog id="ms-identificacao">
 
@@ -987,7 +985,7 @@ O que este quesito permite medir
 
     <p><strong>Identificação de quem comenta</strong></p>
 
-    <p class="ms-dialogo-ajuda">Pedidos uma só vez: ficam guardados neste navegador e são preenchidos em cada comentário.</p>
+    <p class="ms-dialogo-ajuda">Pedida uma só vez: fica guardada neste navegador e acompanha cada comentário.</p>
 
     <label>Nome e apelido<input name="nome" required="" autocomplete="name"></label>
 
@@ -998,6 +996,8 @@ O que este quesito permite medir
       <select name="instituicao" required="">
 
         <option value="">Escolher…</option>
+
+        <option>MINSA</option>
 
         <option>GEPE</option>
 
@@ -1013,9 +1013,17 @@ O que este quesito permite medir
 
         <option>Nações Unidas (WHO, UNICEF, UNFPA, UNDP, UNOPS)</option>
 
+        <option value="outra">Outra</option>
+
       </select>
 
     </label>
+
+    <label class="ms-outra" hidden="">Qual?<input name="outra"></label>
+
+    <label>Província<input name="provincia" required=""></label>
+
+    <label>Município <span class="ms-opcional">(se se aplicar)</span><input name="municipio"></label>
 
     <div class="ms-dialogo-botoes">
 
@@ -1031,25 +1039,53 @@ O que este quesito permite medir
 
 
 
-<!-- O Google Forms abre aqui, por cima do documento, e a janela fecha-se sozinha depois do envio -->
-
 <dialog id="ms-formulario">
 
   <div class="ms-formulario-topo">
 
     <span class="ms-formulario-titulo"></span>
 
-    <a class="ms-formulario-separador" target="_blank" rel="noopener">abrir num separador ↗</a>
-
     <button type="button" class="ms-formulario-fechar" aria-label="Fechar">✕</button>
 
   </div>
 
-  <div class="ms-formulario-carregar">A carregar o formulário…</div>
+  <form>
 
-  <iframe title="Formulário de comentário"></iframe>
+    <fieldset>
 
-  <div class="ms-formulario-feito" hidden="">✓ Comentário registado</div>
+      <legend>Tipo de comentário</legend>
+
+      <label><input type="radio" name="tipo" required="" value="Proponho alterar o quesito">Proponho alterar o quesito</label>
+
+      <label><input type="radio" name="tipo" value="Proponho retirar o quesito">Proponho retirar o quesito</label>
+
+      <label><input type="radio" name="tipo" value="Proponho acrescentar uma pergunta ou opção">Proponho acrescentar uma pergunta ou opção</label>
+
+      <label><input type="radio" name="tipo" value="Tenho uma dúvida aqui">Tenho uma dúvida aqui</label>
+
+      <label><input type="radio" name="tipo" value="Assinalo um erro (código, salto, indicador)">Assinalo um erro (código, salto, indicador)</label>
+
+      <label><input type="radio" name="tipo" value="Este quesito deve ser transformado em um inquérito separado.">Este quesito deve ser transformado em um inquérito separado</label>
+
+      <label><input type="radio" name="tipo" value="Apenas observação, sem pedido de alteração">Apenas observação, sem pedido de alteração</label>
+
+    </fieldset>
+
+    <label class="ms-comentario">Comentário<textarea name="comentario" rows="6" required=""></textarea></label>
+
+    <p class="ms-formulario-erro" role="alert" hidden="">Não foi possível enviar. Verifique a ligação à internet e tente de novo; o texto não se perdeu.</p>
+
+    <div class="ms-dialogo-botoes">
+
+      <button type="button" class="ms-cancelar">Cancelar</button>
+
+      <button type="submit" class="ms-primario">Enviar</button>
+
+    </div>
+
+  </form>
+
+  <div class="ms-formulario-feito" role="status" hidden="">✓ Comentário enviado</div>
 
 </dialog>
 
@@ -1097,11 +1133,27 @@ O que este quesito permite medir
 
 (function () {
 
-  const FORMULARIO = "https://docs.google.com/forms/d/e/1FAIpQLSfDjFs-JRnTNzo1DE_NoSEvp5mqZXCytSXS4VRUtO22RGqAlA/viewform?usp=pp_url"
+  const ENVIO = "https://docs.google.com/forms/d/e/1FAIpQLSfDjFs-JRnTNzo1DE_NoSEvp5mqZXCytSXS4VRUtO22RGqAlA/formResponse";
 
-    + "&entry.419732026=QUESITO&entry.1840941699=NOME&entry.145179400=EMAIL&entry.519699642=INSTITUICAO";
+  const CAMPOS = {
 
-  if (!FORMULARIO.startsWith("https://")) return;
+    quesito: "entry.419732026",
+
+    nome: "entry.1840941699",
+
+    email: "entry.145179400",
+
+    instituicao: "entry.519699642",
+
+    provincia: "entry.1155519210",
+
+    municipio: "entry.725191906",
+
+    tipo: "entry.1446056156",
+
+    comentario: "entry.177831169"
+
+  };
 
 
 
@@ -1147,29 +1199,45 @@ O que este quesito permite medir
 
 
 
-  // Identificação guardada antes de existir o campo da instituição conta como incompleta
+  // Identificação guardada antes de existir um dos campos obrigatórios conta como incompleta
 
   function completo(quem) {
 
-    return quem && quem.nome && quem.email && quem.instituicao;
+    return quem && quem.nome && quem.email && quem.instituicao && quem.provincia
+
+      && (quem.instituicao !== "outra" || quem.outra);
 
   }
 
 
 
-  // Janela do formulário. O iframe carrega uma vez ao abrir; a carga seguinte é a página
-
-  // de confirmação do Google (o formulário tem uma só página e valida sem recarregar)
+  // Janela do comentário
 
   const janela = document.getElementById("ms-formulario");
 
-  const moldura = janela.querySelector("iframe");
+  const folha = janela.querySelector("form");
 
   const feito = janela.querySelector(".ms-formulario-feito");
 
-  let cargas = 0;
+  const erro = janela.querySelector(".ms-formulario-erro");
+
+  const enviar = folha.querySelector("[type=submit]");
+
+  const rascunhos = {};
 
   let botaoActual = null;
+
+  let actual = null;
+
+
+
+  function tipoMarcado() {
+
+    const r = folha.querySelector("[name=tipo]:checked");
+
+    return r ? r.value : "";
+
+  }
 
 
 
@@ -1181,65 +1249,139 @@ O que este quesito permite medir
 
 
 
+  // O que ficou escrito e não foi enviado volta a aparecer ao reabrir o mesmo quesito
+
   janela.addEventListener("close", function () {
 
-    cargas = -1;
+    if (!actual) return;
 
-    moldura.src = "about:blank";
+    if (feito.hidden) rascunhos[actual.quesito] = { tipo: tipoMarcado(), comentario: folha.comentario.value };
+
+    else delete rascunhos[actual.quesito];
+
+    actual = null;
 
   });
 
   janela.querySelector(".ms-formulario-fechar").addEventListener("click", fecharJanela);
 
-
-
-  moldura.addEventListener("load", function () {
-
-    if (!janela.open || cargas < 0) return;
-
-    cargas += 1;
-
-    janela.classList.add("ms-carregado");
-
-    if (cargas < 2) return;
-
-    feito.hidden = false;
-
-    if (botaoActual) botaoActual.classList.add("ms-comentado");
-
-    setTimeout(fecharJanela, 1600);
-
-  });
+  janela.querySelector(".ms-cancelar").addEventListener("click", fecharJanela);
 
 
 
   function abrir(quesito, quem) {
 
-    const url = FORMULARIO
+    const antes = rascunhos[quesito] || { tipo: "", comentario: "" };
 
-      .replace("QUESITO", encodeURIComponent(quesito))
-
-      .replace("NOME", encodeURIComponent(quem.nome))
-
-      .replace("EMAIL", encodeURIComponent(quem.email))
-
-      .replace("INSTITUICAO", encodeURIComponent(quem.instituicao));
+    actual = { quesito: quesito, quem: quem };
 
     janela.querySelector(".ms-formulario-titulo").textContent = quesito;
 
-    janela.querySelector(".ms-formulario-separador").href = url;
+    folha.querySelectorAll("[name=tipo]").forEach(function (r) { r.checked = r.value === antes.tipo; });
+
+    folha.comentario.value = antes.comentario;
 
     feito.hidden = true;
 
-    janela.classList.remove("ms-carregado");
+    erro.hidden = true;
 
-    cargas = 0;
+    enviar.disabled = false;
 
-    moldura.src = url + "&embedded=true";
+    enviar.textContent = "Enviar";
 
     janela.showModal();
 
   }
+
+
+
+  // O Google não deixa ler a resposta ao envio a partir de outro site (no-cors):
+
+  // só se sabe se o pedido chegou, não se foi aceite
+
+  folha.addEventListener("submit", function (ev) {
+
+    ev.preventDefault();
+
+    if (!folha.comentario.value.trim()) { folha.comentario.value = ""; folha.reportValidity(); return; }
+
+    const envio = actual;
+
+    const quem = envio.quem;
+
+    const dados = new URLSearchParams();
+
+    dados.set(CAMPOS.quesito, envio.quesito);
+
+    dados.set(CAMPOS.nome, quem.nome);
+
+    dados.set(CAMPOS.email, quem.email);
+
+    if (quem.instituicao === "outra") {
+
+      dados.set(CAMPOS.instituicao, "__other_option__");
+
+      dados.set(CAMPOS.instituicao + ".other_option_response", quem.outra);
+
+    } else {
+
+      dados.set(CAMPOS.instituicao, quem.instituicao);
+
+    }
+
+    dados.set(CAMPOS.provincia, quem.provincia);
+
+    dados.set(CAMPOS.municipio, quem.municipio || "");
+
+    dados.set(CAMPOS.tipo, tipoMarcado());
+
+    dados.set(CAMPOS.comentario, folha.comentario.value.trim());
+
+    erro.hidden = true;
+
+    enviar.disabled = true;
+
+    enviar.textContent = "A enviar…";
+
+    const botaoDoEnvio = botaoActual;
+
+    fetch(ENVIO, { method: "POST", mode: "no-cors", body: dados }).then(function () {
+
+      if (botaoDoEnvio) botaoDoEnvio.classList.add("ms-comentado");
+
+      if (actual !== envio) { delete rascunhos[envio.quesito]; return; }
+
+      feito.hidden = false;
+
+      setTimeout(function () { if (actual === envio) fecharJanela(); }, 1400);
+
+    }).catch(function () {
+
+      if (actual !== envio) return;
+
+      erro.hidden = false;
+
+      enviar.disabled = false;
+
+      enviar.textContent = "Enviar";
+
+    });
+
+  });
+
+
+
+  function mostrarOutra() {
+
+    const sim = campo("instituicao").value === "outra";
+
+    dialogo.querySelector(".ms-outra").hidden = !sim;
+
+    campo("outra").required = sim;
+
+  }
+
+  campo("instituicao").addEventListener("change", mostrarOutra);
 
 
 
@@ -1249,11 +1391,9 @@ O que este quesito permite medir
 
     pendente = quesito;
 
-    campo("nome").value = quem.nome || "";
+    ["nome", "email", "instituicao", "outra", "provincia", "municipio"].forEach(function (n) { campo(n).value = quem[n] || ""; });
 
-    campo("email").value = quem.email || "";
-
-    campo("instituicao").value = quem.instituicao || "";
+    mostrarOutra();
 
     dialogo.showModal();
 
@@ -1261,7 +1401,7 @@ O que este quesito permite medir
 
 
 
-  // A janela do formulário só se abre depois de a de identificação fechar
+  // A janela do comentário só se abre depois de a de identificação fechar
 
   // (duas janelas modais não podem estar abertas ao mesmo tempo)
 
@@ -1271,9 +1411,11 @@ O que este quesito permite medir
 
     if (!ev.submitter || ev.submitter.value !== "ok") return;
 
-    const quem = { nome: campo("nome").value.trim(), email: campo("email").value.trim(),
+    const quem = {};
 
-                   instituicao: campo("instituicao").value };
+    ["nome", "email", "instituicao", "outra", "provincia", "municipio"].forEach(function (n) { quem[n] = campo(n).value.trim(); });
+
+    if (!completo(quem)) { ev.preventDefault(); return; }
 
     try { localStorage.setItem(CHAVE, JSON.stringify(quem)); } catch (e) {}
 
@@ -1287,7 +1429,7 @@ O que este quesito permite medir
 
     pendente = null;
 
-    if (aAbrir) { abrir(aAbrir[0], aAbrir[1]); aAbrir = null; }
+    if (aAbrir) { const x = aAbrir; aAbrir = null; abrir(x[0], x[1]); }
 
   });
 
@@ -1371,7 +1513,7 @@ O que este quesito permite medir
 
     const quem = revisor();
 
-    mudar.textContent = completo(quem) ? "a comentar como " + quem.nome + " (" + quem.instituicao + ") · mudar" : "";
+    mudar.textContent = completo(quem) ? "a comentar como " + quem.nome + " (" + (quem.instituicao === "outra" ? quem.outra : quem.instituicao) + ", " + quem.provincia + ") · mudar" : "";
 
   };
 
