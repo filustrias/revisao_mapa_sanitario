@@ -2,17 +2,17 @@
 title: "Secção 20 — Gestão"
 ---
 
-Propriedade e entidade gestora da unidade, orçamento próprio e financiamento, serviços e órgãos de gestão, revisão de óbitos, prevenção e controlo de infecções, garantia de qualidade e opinião dos utentes.
+Propriedade e entidade gestora da unidade, orçamento próprio e financiamento, serviços e órgãos de gestão, revisão de óbitos, prevenção e controlo de infecções, garantia de qualidade, opinião dos utentes e supervisão externa.
 
-[92 campos, contra 23 na Ficha 19_01, incluindo a propriedade e a entidade gestora (20.1 e 20.2) e o orçamento próprio e o financiamento (20.3 a 20.8).]{.campos}
+[99 campos, contra 23 na Ficha 19_01, incluindo a propriedade e a entidade gestora (20.1 e 20.2) e o orçamento próprio e o financiamento (20.3 a 20.8).]{.campos}
 
 ::: {.tempo-aplicacao}
 **Tempo estimado de aplicação, em minutos**
 
 | Forma de recolha | Todas as portas abertas | Todas as portas fechadas |
 |---|:-:|:-:|
-| Com visita (presencial, com inquiridor) | 25 | 8 |
-| Autorreferida | 16 | 5 |
+| Com visita (presencial, com inquiridor) | 27 | 8 |
+| Autorreferida | 17 | 5 |
 :::
 
 <details class="medir-seccao">
@@ -33,6 +33,7 @@ Propriedade e entidade gestora da unidade, orçamento próprio e financiamento, 
 | 20.11.1 e 20.11.2 | Prevenção e controlo de infecções: comissão, reuniões multidisciplinares e reunião mais recente [(3 indicadores do HHFA)]{.hhfa} |
 | 20.12.1 a 20.12.9 | Garantia e melhoria da qualidade [(7 indicadores do HHFA)]{.hhfa} |
 | 20.13.1 e 20.13.2 | Recolha e análise da opinião dos utentes [(2 indicadores do HHFA)]{.hhfa} |
+| 20.14 a 20.14.3 | Supervisão externa: última visita, o que se fez nas visitas e retorno escrito [(6 indicadores do HHFA)]{.hhfa} |
 
 </details>
 
@@ -1388,4 +1389,207 @@ Com que frequência é analisada a opinião dos utentes?
 <!-- -->
 
 98. Ninguém na unidade sabe responder
+:::
+
+## 20.14 · Supervisão externa — porta [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicador.** Percentagem de unidades sanitárias que recebem supervisão externa.
+
+- **Numerador:** unidades com resposta 1 em 20.14.
+- **Denominador:** todas as unidades sanitárias inquiridas.
+- **Desagregação:** categoria da unidade (2.6), província e município (2.1 a 2.5).
+
+**Função no formulário.** É a porta de 20.14.1 a 20.14.3. Lê-se com 7.7.3, que pergunta se a supervisão analisa os dados com a equipa: uma unidade com resposta 2 aqui não pode ter em 7.7.3 as respostas 1, 2 ou 3.
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+| Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
+|---|---|---|---|
+| Resposta 1 (Sim) | — | Porta de 4.3.1.4.1 a 4.3.1.4.6 (ver 20.14.1 a 20.14.3) | Q610 |
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+Esta unidade sanitária recebe supervisão externa, por exemplo do município, da província ou do nível central?
+:::
+
+::: {.respostas .rotulado}
+[Opções de resposta]{.rotulo}
+
+1. Sim
+2. Não
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Se a resposta for «Não», terminar a secção.
+:::
+
+## 20.14.1 · Última visita de supervisão [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicadores.**
+
+- Percentagem de unidades sanitárias com visita de supervisão externa nos últimos 3 meses.
+  - **Numerador:** unidades com resposta 1 ou 2 em 20.14.1.
+- Percentagem de unidades sanitárias com visita de supervisão externa nos últimos 12 meses.
+  - **Numerador:** unidades com resposta 1, 2 ou 3 em 20.14.1.
+
+<!-- -->
+
+- **Denominador (dos dois):** todas as unidades sanitárias inquiridas; as que não recebem supervisão externa (20.14 = 2) e as respostas 98 ficam no denominador e fora do numerador.
+- **Desagregação:** categoria da unidade (2.6), província e município (2.1 a 2.5).
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+| Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
+|---|---|---|---|
+| Respostas 1 e 2 | 4.3.1.4.1 | Unidades com visita de supervisão externa nos últimos 3 meses<br>*Percentage of facilities with external supervision visit in last 3 months* | Q610 = 1 e Q611 = 1 ou 2; todas as unidades |
+| Respostas 1, 2 e 3 | 4.3.1.4.2 | Unidades com visita de supervisão externa nos últimos 12 meses<br>*Percentage of facilities with external supervision visit in last 12 months* | Q610 = 1 e Q611 = 1, 2 ou 3; todas as unidades |
+
+O código 8 (não sabe) do HHFA é aqui 98.
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+Quando foi a última vez que um supervisor de fora desta unidade veio cá em visita de supervisão?
+:::
+
+::: {.respostas .rotulado}
+[Opções de resposta]{.rotulo}
+
+1. No último mês
+2. Há 2 a 3 meses
+3. Há 4 a 12 meses
+4. Há mais de 12 meses
+
+<!-- -->
+
+98. Ninguém na unidade sabe responder
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 20.14 = 1. Não contar as visitas para acompanhar convidados nem as que serviram só para entregar material. Se a resposta for 4 ou 98, terminar a secção.
+:::
+
+## 20.14.2 · O que se fez nas visitas de supervisão [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicadores.** Para cada linha da grelha: percentagem de unidades sanitárias em que o supervisor externo o fez nos últimos 12 meses.
+
+- **Numerador:** unidades com resposta 1 ou 2 na linha; a resposta 1 (sempre) apresenta-se também à parte.
+- **Denominador:** todas as unidades sanitárias inquiridas; as que não recebem supervisão externa (20.14 = 2) ou não receberam visita nos últimos 12 meses contam como não tendo. Apresenta-se também entre as unidades com visita nos últimos 12 meses (20.14.1 = 1, 2 ou 3).
+- **Desagregação:** categoria da unidade (2.6), província e município (2.1 a 2.5).
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+| Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
+|---|---|---|---|
+| Linha 1 · Respostas 1 e 2 | 4.3.1.4.3 | Unidades em que o supervisor externo usou uma lista de verificação nos últimos 12 meses<br>*Percentage of facilities with external supervisor in last 12 months who used a checklist* | Q612_1 = 1 ou 2; todas as unidades |
+| Linha 2 · Respostas 1 e 2 | 4.3.1.4.4 | Unidades em que o supervisor externo se reuniu com o pessoal para discutir o seu trabalho nos últimos 12 meses<br>*Percentage of facilities with external supervisor in last 12 months who met with staff to discuss their work* | Q612_2 = 1 ou 2; todas as unidades |
+| Linha 3 · Respostas 1 e 2 | 4.3.1.4.5 | Unidades em que o supervisor externo observou consultas externas nos últimos 12 meses<br>*Percentage of facilities with external supervisor in last 12 months who observed outpatient consultations* | Q612_3 = 1 ou 2; todas as unidades |
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+Nas visitas de supervisão dos últimos 12 meses, os supervisores fizeram alguma das seguintes coisas?
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 20.14.1 = 1, 2 ou 3. Ler cada linha e marcar uma resposta em cada uma.
+:::
+
+::: {.grelha .rotulado}
+[Grelha de resposta]{.rotulo}
+
+| N.º | Actividade | 1 · Sim, sempre | 2 · Sim, às vezes | 3 · Não | 98 · Ninguém na unidade sabe responder |
+|---|---|:-:|:-:|:-:|:-:|
+| 1 | Usar uma lista de verificação [HHFA 4.3.1.4.3]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ | ☐ |
+| 2 | Reunir-se com os profissionais de saúde para discutir o seu trabalho [HHFA 4.3.1.4.4]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ | ☐ |
+| 3 | Observar consultas externas [HHFA 4.3.1.4.5]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ | ☐ |
+:::
+
+## 20.14.3 · Retorno escrito da supervisão [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicadores.**
+
+- Percentagem de unidades sanitárias com retorno escrito da supervisão externa nos últimos 12 meses, segundo o respondente.
+  - **Numerador:** unidades com resposta 1 em 20.14.3.
+  - **Denominador:** todas as unidades sanitárias inquiridas; as que não recebem supervisão externa (20.14 = 2) ou não receberam visita nos últimos 12 meses contam como não tendo.
+- Percentagem de unidades sanitárias com retorno escrito da supervisão externa nos últimos 12 meses, com o documento observado.
+  - **Numerador:** unidades com resposta 1 em 20.14.3.1.
+  - **Denominador:** unidades com recolha presencial e observação (1.4 = 1); as que não receberam visita ou responderam 2 em 20.14.3 contam como não tendo.
+
+**Desagregação:** categoria da unidade (2.6), província e município (2.1 a 2.5).
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+| Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
+|---|---|---|---|
+| 20.14.3.1 · Resposta 1 (Observado) | 4.3.1.4.6 | Unidades com retorno documentado do supervisor externo nos últimos 12 meses<br>*Percentage of facilities with documented feedback from external supervisor in last 12 months* | Q613 = 1 (observado); todas as unidades. Aqui: unidades visitadas |
+| 20.14.3 · Resposta 1 (Sim) | — (medida própria) | Retorno escrito declarado | — |
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+Há nesta unidade algum documento com o retorno das visitas de supervisão externa dos últimos 12 meses, por exemplo um relatório, uma acta ou recomendações escritas?
+:::
+
+::: {.respostas .rotulado}
+[Opções de resposta]{.rotulo}
+
+1. Sim
+2. Não
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 20.14.1 = 1, 2 ou 3.
+:::
+
+### 20.14.3.1 Verificação do retorno escrito da supervisão (só na recolha com visita)
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Só na recolha presencial com observação (1.4 = 1) e se 20.14.3 = 1. Nas outras formas de recolha, e se 20.14.3 = 2, deixar em branco.
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta de verificação · ler ao respondente · só na recolha com visita]{.rotulo}
+
+Posso ver esse documento?
+:::
+
+::: {.respostas .rotulado}
+[Opções de resposta]{.rotulo}
+
+1. Observado
+2. Não foi possível ver
+:::
+
+::: {.nota .interno}
+**De onde vem.** Tradução das perguntas 610 a 613 do questionário do HHFA de Junho de 2023. Na 613, a declaração e a observação separam-se em dois quesitos, como no resto do formulário. A parte da supervisão que trata dos dados está em 7.7.3.
 :::

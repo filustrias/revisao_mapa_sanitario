@@ -526,3 +526,12 @@ Os códigos 7.1.1 a 7.1.5 e 7.2.1 a 7.2.6 não mudam. As tabelas anteriores dest
 | 7.7.7 | 7.11.7 |
 
 Quesitos novos: 7.3.3, 7.3.4, 7.3.7, 7.5.1 a 7.5.4, 7.6.6 e 7.7.1 a 7.7.4.
+
+## Supervisão externa (3 de Dezembro de 2026)
+
+| Código | Quesito | HHFA |
+|---|---|---|
+| 20.14 | Supervisão externa (porta) | Q610 |
+| 20.14.1 | Última visita de supervisão | Q611 |
+| 20.14.2 | O que se fez nas visitas | Q612 |
+| 20.14.3 e 20.14.3.1 | Retorno escrito da supervisão, e verificação | Q613 |
