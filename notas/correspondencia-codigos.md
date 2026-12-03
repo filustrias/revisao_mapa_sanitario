@@ -466,7 +466,7 @@ As tabelas anteriores deste ficheiro usam os códigos antigos.
 |---|---|---|
 | 16.1.1 | 16.2 | Periodicidade da vacinação de rotina |
 | 16.1.2 (linhas 16.1.2.1 a 16.1.2.19) | 16.3 (16.3.1 a 16.3.19) | Antigénios oferecidos |
-| 16.1.3 | 16.4 | Rupturas de stock por antigénio |
+| 16.1.3 | 16.4 | Rupturas de stock e disponibilidade hoje, por antigénio (Q2117, colunas B e A) |
 | 16.1.4.1 a 16.1.4.9 | 16.5.1 a 16.5.9 | Cadeia de frio |
 | — | 16.6.1 a 16.6.3 | Injecção segura e resíduos da vacinação |
 | — | 16.7.1 a 16.7.4 | Registo da pessoa vacinada |

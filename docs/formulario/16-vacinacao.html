@@ -274,7 +274,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#vacinação-de-rotina-porta-do-pav-alterado" id="toc-vacinação-de-rotina-porta-do-pav-alterado" class="nav-link active" data-scroll-target="#vacinação-de-rotina-porta-do-pav-alterado">16.1 · Vacinação de rotina — porta do PAV <span class="etiqueta alterado">ALTERADO</span></a></li>
   <li><a href="#periodicidade-da-vacinação-de-rotina-novo" id="toc-periodicidade-da-vacinação-de-rotina-novo" class="nav-link" data-scroll-target="#periodicidade-da-vacinação-de-rotina-novo">16.2 · Periodicidade da vacinação de rotina <span class="etiqueta novo">NOVO</span></a></li>
   <li><a href="#antigénios-oferecidos-novo" id="toc-antigénios-oferecidos-novo" class="nav-link" data-scroll-target="#antigénios-oferecidos-novo">16.3 · Antigénios oferecidos <span class="etiqueta novo">NOVO</span></a></li>
-  <li><a href="#rupturas-de-stock-por-antigénio-novo" id="toc-rupturas-de-stock-por-antigénio-novo" class="nav-link" data-scroll-target="#rupturas-de-stock-por-antigénio-novo">16.4 · Rupturas de stock por antigénio <span class="etiqueta novo">NOVO</span></a></li>
+  <li><a href="#rupturas-de-stock-e-disponibilidade-hoje-por-antigénio-novo" id="toc-rupturas-de-stock-e-disponibilidade-hoje-por-antigénio-novo" class="nav-link" data-scroll-target="#rupturas-de-stock-e-disponibilidade-hoje-por-antigénio-novo">16.4 · Rupturas de stock e disponibilidade hoje, por antigénio <span class="etiqueta novo">NOVO</span></a></li>
   <li><a href="#cadeia-de-frio" id="toc-cadeia-de-frio" class="nav-link" data-scroll-target="#cadeia-de-frio">16.5 · Cadeia de frio</a></li>
   <li><a href="#e-16.5.2-caixa-térmica-e-porta-vacinas-novo" id="toc-e-16.5.2-caixa-térmica-e-porta-vacinas-novo" class="nav-link" data-scroll-target="#e-16.5.2-caixa-térmica-e-porta-vacinas-novo">16.5.1 e 16.5.2 · Caixa térmica e porta-vacinas <span class="etiqueta novo">NOVO</span></a></li>
   <li><a href="#frigorífico-para-vacinas-novo" id="toc-frigorífico-para-vacinas-novo" class="nav-link" data-scroll-target="#frigorífico-para-vacinas-novo">16.5.3 · Frigorífico para vacinas <span class="etiqueta novo">NOVO</span></a></li>
@@ -321,7 +321,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p>Vacinação de rotina: periodicidade, vacinas administradas, rupturas de stock, cadeia de frio, injecção segura e resíduos, registo da pessoa vacinada e procura activa de crianças com doses em atraso.</p>
-<p><span class="campos">79 campos, contra 6 na Ficha 19_01.</span></p>
+<p><span class="campos">90 campos, contra 6 na Ficha 19_01.</span></p>
 <div class="tempo-aplicacao">
 <p><strong>Tempo estimado de aplicação, em minutos</strong></p>
 <table class="caption-top table">
@@ -340,7 +340,7 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Com visita (presencial, com inquiridor)</td>
-<td style="text-align: center;">18</td>
+<td style="text-align: center;">21</td>
 <td style="text-align: center;">1</td>
 </tr>
 <tr class="even">
@@ -373,7 +373,7 @@ O que esta secção permite medir
 </tr>
 <tr class="even">
 <td>16.4</td>
-<td>Rupturas de stock por antigénio nos últimos 3 meses <span class="hhfa">(11 indicadores do HHFA)</span></td>
+<td>Rupturas de stock nos últimos 3 meses e disponibilidade hoje, por antigénio <span class="hhfa">(22 indicadores do HHFA)</span></td>
 </tr>
 <tr class="odd">
 <td>16.5.1 a 16.5.9</td>
@@ -930,16 +930,27 @@ O que este quesito permite medir
 <p><strong>Pendência a abrir com o PAV:</strong> confirmar estas dezanove linhas contra o calendário nacional de vacinação em vigor, retirando os antigénios que Angola não utiliza e acrescentando os que faltem. Retirar uma linha custa apenas o indicador correspondente e não afecta nenhum dos outros.</p>
 </div>
 </section>
-<section id="rupturas-de-stock-por-antigénio-novo" class="level2">
-<h2 class="anchored" data-anchor-id="rupturas-de-stock-por-antigénio-novo">16.4 · Rupturas de stock por antigénio <span class="etiqueta novo">NOVO</span></h2>
+<section id="rupturas-de-stock-e-disponibilidade-hoje-por-antigénio-novo" class="level2">
+<h2 class="anchored" data-anchor-id="rupturas-de-stock-e-disponibilidade-hoje-por-antigénio-novo">16.4 · Rupturas de stock e disponibilidade hoje, por antigénio <span class="etiqueta novo">NOVO</span></h2>
 <details class="medir">
 <summary>
 O que este quesito permite medir
 </summary>
-<p><strong>Indicadores.</strong> Para cada uma das 11 vacinas da grelha: percentagem de unidades que vacinam que tiveram ruptura de stock dessa vacina em algum período dos últimos 3 meses.</p>
+<p><strong>Indicadores.</strong> Para cada uma das 11 vacinas da grelha:</p>
 <ul>
-<li><strong>Numerador:</strong> unidades com resposta 1 na linha da vacina.</li>
+<li>Percentagem de unidades que vacinam que tiveram ruptura de stock dessa vacina em algum período dos últimos 3 meses.
+<ul>
+<li><strong>Numerador:</strong> unidades com coluna A = 1 na linha da vacina.</li>
 <li><strong>Denominador:</strong> unidades com resposta 1 em 16.1. A resposta 98 fica no denominador e fora do numerador.</li>
+</ul></li>
+<li>Percentagem de unidades que vacinam com essa vacina disponível hoje, dentro do prazo e com o monitor do frasco válido.
+<ul>
+<li><strong>Numerador:</strong> unidades com coluna B = 1 na linha da vacina.</li>
+<li><strong>Denominador:</strong> unidades com resposta 1 em 16.1 e recolha presencial com observação (1.4 = 1). As que não administram a vacina ficam no denominador e contam como não a tendo.</li>
+</ul></li>
+</ul>
+<!-- -->
+<ul>
 <li><strong>Desagregação:</strong> província e município, para localizar as falhas de abastecimento.</li>
 </ul>
 </details>
@@ -962,170 +973,228 @@ O que este quesito permite medir
 </thead>
 <tbody>
 <tr class="odd">
-<td>Linha BCG · Resposta 1 (Sim)</td>
+<td>Linha BCG · Coluna A = 1</td>
 <td>3.2.1.4.1</td>
 <td>Unidades com serviços de imunização que tiveram ruptura de stock nos últimos 3 meses: vacina BCG<br><em>Percentage of facilities offering immunization services with stock-out in last 3 months : BCG vaccine</em></td>
 <td>Q2117_4B = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1)</td>
 </tr>
 <tr class="even">
-<td>Linha VOP · Resposta 1 (Sim)</td>
+<td>Linha VOP · Coluna A = 1</td>
 <td>3.2.1.4.2</td>
 <td>Idem: vacina oral da poliomielite (VOP)<br><em>Percentage of facilities offering immunization services with stock-out in last 3 months : oral polio vaccine (OPV)</em></td>
 <td>Q2117_3B = 1; entre as unidades que vacinam (Q2100 = 1)</td>
 </tr>
 <tr class="odd">
-<td>Linha VPI · Resposta 1 (Sim)</td>
+<td>Linha VPI · Coluna A = 1</td>
 <td>3.2.1.4.3</td>
 <td>Idem: vacina inactivada da poliomielite (VPI)<br><em>Percentage of facilities offering immunization services with stock-out in last 3 months : nactivated polio vaccine (IPV)</em></td>
 <td>Q2117_7B = 1; entre as unidades que vacinam (Q2100 = 1)</td>
 </tr>
 <tr class="even">
-<td>Linha Pentavalente · Resposta 1 (Sim)</td>
+<td>Linha Pentavalente · Coluna A = 1</td>
 <td>3.2.1.4.4</td>
 <td>Idem: vacina DTP+Hib+HepB / pentavalente<br><em>Percentage of facilities offering immunization services with stock-out in last 3 months : DPT+Hib+HepB / pentavalent vaccine</em></td>
 <td>Q2117_2B = 1; entre as unidades que vacinam (Q2100 = 1)</td>
 </tr>
 <tr class="odd">
-<td>Linha Sarampo · Resposta 1 (Sim)</td>
+<td>Linha Sarampo · Coluna A = 1</td>
 <td>3.2.1.4.5</td>
 <td>Idem: vacina contra o sarampo<br><em>Percentage of facilities offering immunization services with stock-out in last 3 months : measles vaccine</em></td>
 <td>Q2117_1B = 1; entre as unidades que vacinam (Q2100 = 1)</td>
 </tr>
 <tr class="even">
-<td>Linha Rotavírus · Resposta 1 (Sim)</td>
+<td>Linha Rotavírus · Coluna A = 1</td>
 <td>3.2.1.4.6</td>
 <td>Idem: vacina contra o rotavírus<br><em>Percentage of facilities offering immunization services with stock-out in last 3 months : rotavirus vaccine</em></td>
 <td>Q2117_5B = 1; entre as unidades que vacinam (Q2100 = 1)</td>
 </tr>
 <tr class="odd">
-<td>Linha Pneumocócica · Resposta 1 (Sim)</td>
+<td>Linha Pneumocócica · Coluna A = 1</td>
 <td>3.2.1.4.7</td>
 <td>Idem: vacina pneumocócica<br><em>Percentage of facilities offering immunization services with stock-out in last 3 months : pneumococcal vaccine</em></td>
 <td>Q2117_6B = 1; entre as unidades que vacinam (Q2100 = 1)</td>
 </tr>
 <tr class="even">
-<td>Linha HPV · Resposta 1 (Sim)</td>
+<td>Linha HPV · Coluna A = 1</td>
 <td>3.2.1.4.8</td>
 <td>Idem: vacina contra o HPV<br><em>Percentage of facilities offering immunization services with stock-out in last 3 months : human papilloma virus (HPV) vaccine</em></td>
 <td>Q2117_8B = 1; entre as unidades que vacinam (Q2100 = 1)</td>
 </tr>
 <tr class="odd">
-<td>Linha Raiva · Resposta 1 (Sim)</td>
+<td>Linha Raiva · Coluna A = 1</td>
 <td>3.2.1.4.9</td>
 <td>Idem: vacina anti-rábica<br><em>Percentage of facilities offering immunization services with stock-out in last 3 months : rabies vaccine</em></td>
 <td>Q2117_10B = 1; entre as unidades que vacinam (Q2100 = 1)</td>
 </tr>
 <tr class="even">
-<td>Linha COVID-19 · Resposta 1 (Sim)</td>
+<td>Linha COVID-19 · Coluna A = 1</td>
 <td>3.2.1.4.10</td>
 <td>Idem: vacina contra a COVID-19<br><em>Percentage of facilities offering immunization services with stock-out in last 3 months : COVID-19 vaccine</em></td>
 <td>Q2117_12B = 1; entre as unidades que vacinam (Q2100 = 1)</td>
 </tr>
 <tr class="odd">
-<td>Linha Hepatite B · Resposta 1 (Sim)</td>
+<td>Linha Hepatite B · Coluna A = 1</td>
 <td>3.2.1.4.11</td>
 <td>Idem: vacina contra a hepatite B<br><em>Percentage of facilities offering immunization services with stock-out in last 3 months : hepatitis B vaccine</em></td>
 <td>Q2117_13B = 1; entre as unidades que vacinam (Q2100 = 1)</td>
+</tr>
+<tr class="even">
+<td>Linha BCG · Coluna B = 1</td>
+<td>3.2.1.2.18</td>
+<td>Unidades com serviços de imunização com vacina BCG<br><em>Percentage of facilities offering immunization services with BCG vaccine</em></td>
+<td>Q2117_4A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1)</td>
+</tr>
+<tr class="odd">
+<td>Linha VOP · Coluna B = 1</td>
+<td>3.2.1.2.17</td>
+<td>Unidades com serviços de imunização com vacina oral da poliomielite (VOP)<br><em>Percentage of facilities offering immunization services with oral polio vaccine (OPV)</em></td>
+<td>Q2117_3A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1)</td>
+</tr>
+<tr class="even">
+<td>Linha VPI · Coluna B = 1</td>
+<td>3.2.1.2.21</td>
+<td>Unidades com serviços de imunização com vacina inactivada da poliomielite (VPI)<br><em>Percentage of facilities offering immunization services with inactivated poliovirus vaccine (IPV)</em></td>
+<td>Q2117_7A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1)</td>
+</tr>
+<tr class="odd">
+<td>Linha Pentavalente · Coluna B = 1</td>
+<td>3.2.1.2.16</td>
+<td>Unidades com serviços de imunização com vacina DTP-Hib-HepB (pentavalente)<br><em>Percentage of facilities offering immunization services with DPT-HIB-HepB (pentavalent) vaccine</em></td>
+<td>Q2117_2A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1)</td>
+</tr>
+<tr class="even">
+<td>Linha Sarampo · Coluna B = 1</td>
+<td>3.2.1.2.15</td>
+<td>Unidades com serviços de imunização com vacina contra o sarampo<br><em>Percentage of facilities offering immunization services with measles vaccine</em></td>
+<td>Q2117_1A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1)</td>
+</tr>
+<tr class="odd">
+<td>Linha Rotavírus · Coluna B = 1</td>
+<td>3.2.1.2.20</td>
+<td>Unidades com serviços de imunização com vacina contra o rotavírus<br><em>Percentage of facilities offering immunization services with rotavirus vaccine</em></td>
+<td>Q2117_5A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1)</td>
+</tr>
+<tr class="even">
+<td>Linha Pneumocócica · Coluna B = 1</td>
+<td>3.2.1.2.19</td>
+<td>Unidades com serviços de imunização com vacina pneumocócica<br><em>Percentage of facilities offering immunization services with pneumococcal vaccine</em></td>
+<td>Q2117_6A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1)</td>
+</tr>
+<tr class="odd">
+<td>Linha HPV · Coluna B = 1</td>
+<td>3.2.1.2.22</td>
+<td>Unidades com serviços de imunização com vacina contra o HPV<br><em>Percentage of facilities offering immunization services with human papilloma virus vaccine (HPV)</em></td>
+<td>Q2117_8A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1)</td>
+</tr>
+<tr class="even">
+<td>Linha Raiva · Coluna B = 1</td>
+<td>3.2.1.2.25</td>
+<td>Unidades com serviços de imunização com vacina anti-rábica<br><em>Percentage of facilities offering immunization services with rabies vaccine</em></td>
+<td>Q2117_10A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1)</td>
+</tr>
+<tr class="odd">
+<td>Linha COVID-19 · Coluna B = 1</td>
+<td>3.2.1.2.24</td>
+<td>Unidades com serviços de imunização com vacina contra a COVID-19<br><em>Percentage of facilities offering immunization services with COVID-19 vaccine</em></td>
+<td>Q2117_12A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1)</td>
+</tr>
+<tr class="even">
+<td>Linha Hepatite B · Coluna B = 1</td>
+<td>3.2.1.2.26</td>
+<td>Unidades com serviços de imunização com vacina contra a hepatite B<br><em>Percentage of facilities offering immunization services with hepatitis B vaccine</em></td>
+<td>Q2117_13A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1)</td>
 </tr>
 </tbody>
 </table>
 </div>
 <div class="instrucao rotulado">
-<p><span class="rotulo em-linha">Instrução ao inquiridor (não ler para o respondente)</span> — Fazer a pergunta para cada uma das 11 vacinas da grelha que a unidade administra (16.3). Deixar em branco as que a unidade não administra.</p>
+<p><span class="rotulo em-linha">Instrução ao inquiridor (não ler para o respondente)</span> — Percorrer a grelha só para as vacinas que a unidade administra (16.3) e deixar em branco as outras. A vacina contra a raiva não está em 16.3: perguntar primeiro se a unidade a administra. A coluna B preenche-se só na recolha com visita (1.4 = 1): ver pelo menos um frasco de cada vacina, o prazo de validade e, se o frasco tiver monitor, a cor. O monitor está válido quando o quadrado central é mais claro do que o círculo à volta.</p>
 </div>
 <div class="enunciado rotulado">
 <p><span class="rotulo">Pergunta · ler ao respondente</span></p>
 <p>Nos últimos 3 meses, houve algum período em que esta vacina não estivesse disponível nesta unidade sanitária?</p>
+<p><strong>Só na recolha com visita:</strong> Posso ver pelo menos um frasco desta vacina, dentro do prazo de validade?</p>
 </div>
 <div class="grelha rotulado">
 <p><span class="rotulo">Grelha de resposta</span></p>
+<ul>
+<li><strong>A · Ruptura de stock nos últimos 3 meses:</strong> 1 Sim · 2 Não · 98 Ninguém na unidade sabe responder</li>
+<li><strong>B · Verificação, só na recolha com visita:</strong> 1 Observado, pelo menos um frasco dentro do prazo e com o monitor válido · 2 Observado, mas fora do prazo ou com o monitor alterado · 3 Referido, não visto · 4 Não disponível hoje · 5 Nunca disponível</li>
+</ul>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
 </colgroup>
 <thead>
 <tr class="header">
 <th>Vacina</th>
-<th style="text-align: center;">1 · Sim</th>
-<th style="text-align: center;">2 · Não</th>
-<th style="text-align: center;">98 · Ninguém na unidade sabe responder</th>
+<th style="text-align: center;">A · Ruptura nos últimos 3 meses</th>
+<th style="text-align: center;">B · Verificação: disponível hoje</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>BCG <span class="hhfa cod-hhfa">HHFA 3.2.1.4.1</span></td>
-<td style="text-align: center;">☐</td>
-<td style="text-align: center;">☐</td>
-<td style="text-align: center;">☐</td>
+<td>BCG <span class="hhfa cod-hhfa">HHFA 3.2.1.4.1 · 3.2.1.2.18</span></td>
+<td style="text-align: center;">☐ 1 ☐ 2 ☐ 98</td>
+<td style="text-align: center;">☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5</td>
 </tr>
 <tr class="even">
-<td>VOP <span class="hhfa cod-hhfa">HHFA 3.2.1.4.2</span></td>
-<td style="text-align: center;">☐</td>
-<td style="text-align: center;">☐</td>
-<td style="text-align: center;">☐</td>
+<td>VOP <span class="hhfa cod-hhfa">HHFA 3.2.1.4.2 · 3.2.1.2.17</span></td>
+<td style="text-align: center;">☐ 1 ☐ 2 ☐ 98</td>
+<td style="text-align: center;">☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5</td>
 </tr>
 <tr class="odd">
-<td>VPI <span class="hhfa cod-hhfa">HHFA 3.2.1.4.3</span></td>
-<td style="text-align: center;">☐</td>
-<td style="text-align: center;">☐</td>
-<td style="text-align: center;">☐</td>
+<td>VPI <span class="hhfa cod-hhfa">HHFA 3.2.1.4.3 · 3.2.1.2.21</span></td>
+<td style="text-align: center;">☐ 1 ☐ 2 ☐ 98</td>
+<td style="text-align: center;">☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5</td>
 </tr>
 <tr class="even">
-<td>Pentavalente DTP-Hib-HepB <span class="hhfa cod-hhfa">HHFA 3.2.1.4.4</span></td>
-<td style="text-align: center;">☐</td>
-<td style="text-align: center;">☐</td>
-<td style="text-align: center;">☐</td>
+<td>Pentavalente DTP-Hib-HepB <span class="hhfa cod-hhfa">HHFA 3.2.1.4.4 · 3.2.1.2.16</span></td>
+<td style="text-align: center;">☐ 1 ☐ 2 ☐ 98</td>
+<td style="text-align: center;">☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5</td>
 </tr>
 <tr class="odd">
-<td>Sarampo <span class="hhfa cod-hhfa">HHFA 3.2.1.4.5</span></td>
-<td style="text-align: center;">☐</td>
-<td style="text-align: center;">☐</td>
-<td style="text-align: center;">☐</td>
+<td>Sarampo <span class="hhfa cod-hhfa">HHFA 3.2.1.4.5 · 3.2.1.2.15</span></td>
+<td style="text-align: center;">☐ 1 ☐ 2 ☐ 98</td>
+<td style="text-align: center;">☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5</td>
 </tr>
 <tr class="even">
-<td>Rotavírus <span class="hhfa cod-hhfa">HHFA 3.2.1.4.6</span></td>
-<td style="text-align: center;">☐</td>
-<td style="text-align: center;">☐</td>
-<td style="text-align: center;">☐</td>
+<td>Rotavírus <span class="hhfa cod-hhfa">HHFA 3.2.1.4.6 · 3.2.1.2.20</span></td>
+<td style="text-align: center;">☐ 1 ☐ 2 ☐ 98</td>
+<td style="text-align: center;">☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5</td>
 </tr>
 <tr class="odd">
-<td>Pneumocócica <span class="hhfa cod-hhfa">HHFA 3.2.1.4.7</span></td>
-<td style="text-align: center;">☐</td>
-<td style="text-align: center;">☐</td>
-<td style="text-align: center;">☐</td>
+<td>Pneumocócica <span class="hhfa cod-hhfa">HHFA 3.2.1.4.7 · 3.2.1.2.19</span></td>
+<td style="text-align: center;">☐ 1 ☐ 2 ☐ 98</td>
+<td style="text-align: center;">☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5</td>
 </tr>
 <tr class="even">
-<td>HPV <span class="hhfa cod-hhfa">HHFA 3.2.1.4.8</span></td>
-<td style="text-align: center;">☐</td>
-<td style="text-align: center;">☐</td>
-<td style="text-align: center;">☐</td>
+<td>HPV <span class="hhfa cod-hhfa">HHFA 3.2.1.4.8 · 3.2.1.2.22</span></td>
+<td style="text-align: center;">☐ 1 ☐ 2 ☐ 98</td>
+<td style="text-align: center;">☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5</td>
 </tr>
 <tr class="odd">
-<td>Raiva <span class="hhfa cod-hhfa">HHFA 3.2.1.4.9</span></td>
-<td style="text-align: center;">☐</td>
-<td style="text-align: center;">☐</td>
-<td style="text-align: center;">☐</td>
+<td>Raiva <span class="hhfa cod-hhfa">HHFA 3.2.1.4.9 · 3.2.1.2.25</span></td>
+<td style="text-align: center;">☐ 1 ☐ 2 ☐ 98</td>
+<td style="text-align: center;">☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5</td>
 </tr>
 <tr class="even">
-<td>COVID-19 <span class="hhfa cod-hhfa">HHFA 3.2.1.4.10</span></td>
-<td style="text-align: center;">☐</td>
-<td style="text-align: center;">☐</td>
-<td style="text-align: center;">☐</td>
+<td>COVID-19 <span class="hhfa cod-hhfa">HHFA 3.2.1.4.10 · 3.2.1.2.24</span></td>
+<td style="text-align: center;">☐ 1 ☐ 2 ☐ 98</td>
+<td style="text-align: center;">☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5</td>
 </tr>
 <tr class="odd">
-<td>Hepatite B <span class="hhfa cod-hhfa">HHFA 3.2.1.4.11</span></td>
-<td style="text-align: center;">☐</td>
-<td style="text-align: center;">☐</td>
-<td style="text-align: center;">☐</td>
+<td>Hepatite B <span class="hhfa cod-hhfa">HHFA 3.2.1.4.11 · 3.2.1.2.26</span></td>
+<td style="text-align: center;">☐ 1 ☐ 2 ☐ 98</td>
+<td style="text-align: center;">☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5</td>
 </tr>
 </tbody>
 </table>
 </div>
 <div class="nota interno">
-<p><strong>Incluída</strong> por decisão de 2 de Dezembro de 2026, com as 11 vacinas que têm indicador no HHFA. São 11 campos declarados: a ruptura de stock é dita de memória e não exige verificação física. A lista ajusta-se quando se confirmar o calendário nacional com o PAV.</p>
+<p><strong>Incluída</strong> por decisão de 2 de Dezembro de 2026, com as 11 vacinas que têm indicador no HHFA. A coluna A é declarada e não exige verificação física. A coluna B, acrescentada a 3 de Dezembro de 2026, é a coluna A de Q2117, com as mesmas cinco opções; no HHFA a ruptura só se pergunta se a vacina existe hoje, e aqui pergunta-se sempre. A lista ajusta-se quando se confirmar o calendário nacional com o PAV.</p>
 </div>
 </section>
 <section id="cadeia-de-frio" class="level2 bloco">

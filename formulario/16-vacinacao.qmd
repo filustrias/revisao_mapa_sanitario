@@ -4,14 +4,14 @@ title: "Secção 16 — Vacinação"
 
 Vacinação de rotina: periodicidade, vacinas administradas, rupturas de stock, cadeia de frio, injecção segura e resíduos, registo da pessoa vacinada e procura activa de crianças com doses em atraso.
 
-[79 campos, contra 6 na Ficha 19_01.]{.campos}
+[90 campos, contra 6 na Ficha 19_01.]{.campos}
 
 ::: {.tempo-aplicacao}
 **Tempo estimado de aplicação, em minutos**
 
 | Forma de recolha | Todas as portas abertas | Todas as portas fechadas |
 |---|:-:|:-:|
-| Com visita (presencial, com inquiridor) | 18 | 1 |
+| Com visita (presencial, com inquiridor) | 21 | 1 |
 | Autorreferida | 10 | 1 |
 :::
 
@@ -21,7 +21,7 @@ Vacinação de rotina: periodicidade, vacinas administradas, rupturas de stock, 
 | Quesito | O que se obtém |
 |---|---|
 | 16.1 a 16.3 | Unidades que vacinam, periodicidade e antigénios oferecidos [(30 indicadores do HHFA)]{.hhfa} |
-| 16.4 | Rupturas de stock por antigénio nos últimos 3 meses [(11 indicadores do HHFA)]{.hhfa} |
+| 16.4 | Rupturas de stock nos últimos 3 meses e disponibilidade hoje, por antigénio [(22 indicadores do HHFA)]{.hhfa} |
 | 16.5.1 a 16.5.9 | Cadeia de frio: caixa térmica e porta-vacinas, frigorífico, monitorização e temperatura [(4 indicadores do HHFA)]{.hhfa} |
 | 16.6.1 a 16.6.3 | Injecção segura e destino dos resíduos no posto de vacinação [(medida própria do Mapa Sanitário)]{.hhfa} |
 | 16.7.1 a 16.7.4 | Conteúdo do registo individual e informação reportada ao nível superior [(medida própria do Mapa Sanitário)]{.hhfa} |
@@ -231,15 +231,22 @@ A **febre amarela** é acrescento próprio, por ser doença com transmissão em 
 **Pendência a abrir com o PAV:** confirmar estas dezanove linhas contra o calendário nacional de vacinação em vigor, retirando os antigénios que Angola não utiliza e acrescentando os que faltem. Retirar uma linha custa apenas o indicador correspondente e não afecta nenhum dos outros.
 :::
 
-## 16.4 · Rupturas de stock por antigénio [NOVO]{.etiqueta .novo}
+## 16.4 · Rupturas de stock e disponibilidade hoje, por antigénio [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
-**Indicadores.** Para cada uma das 11 vacinas da grelha: percentagem de unidades que vacinam que tiveram ruptura de stock dessa vacina em algum período dos últimos 3 meses.
+**Indicadores.** Para cada uma das 11 vacinas da grelha:
 
-- **Numerador:** unidades com resposta 1 na linha da vacina.
-- **Denominador:** unidades com resposta 1 em 16.1. A resposta 98 fica no denominador e fora do numerador.
+- Percentagem de unidades que vacinam que tiveram ruptura de stock dessa vacina em algum período dos últimos 3 meses.
+  - **Numerador:** unidades com coluna A = 1 na linha da vacina.
+  - **Denominador:** unidades com resposta 1 em 16.1. A resposta 98 fica no denominador e fora do numerador.
+- Percentagem de unidades que vacinam com essa vacina disponível hoje, dentro do prazo e com o monitor do frasco válido.
+  - **Numerador:** unidades com coluna B = 1 na linha da vacina.
+  - **Denominador:** unidades com resposta 1 em 16.1 e recolha presencial com observação (1.4 = 1). As que não administram a vacina ficam no denominador e contam como não a tendo.
+
+<!-- -->
+
 - **Desagregação:** província e município, para localizar as falhas de abastecimento.
 
 </details>
@@ -249,49 +256,65 @@ A **febre amarela** é acrescento próprio, por ser doença com transmissão em 
 
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|
-| Linha BCG · Resposta 1 (Sim) | 3.2.1.4.1 | Unidades com serviços de imunização que tiveram ruptura de stock nos últimos 3 meses: vacina BCG<br>*Percentage of facilities offering immunization services with stock-out in last 3 months : BCG vaccine* | Q2117_4B = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1) |
-| Linha VOP · Resposta 1 (Sim) | 3.2.1.4.2 | Idem: vacina oral da poliomielite (VOP)<br>*Percentage of facilities offering immunization services with stock-out in last 3 months : oral polio vaccine (OPV)* | Q2117_3B = 1; entre as unidades que vacinam (Q2100 = 1) |
-| Linha VPI · Resposta 1 (Sim) | 3.2.1.4.3 | Idem: vacina inactivada da poliomielite (VPI)<br>*Percentage of facilities offering immunization services with stock-out in last 3 months : nactivated polio vaccine (IPV)* | Q2117_7B = 1; entre as unidades que vacinam (Q2100 = 1) |
-| Linha Pentavalente · Resposta 1 (Sim) | 3.2.1.4.4 | Idem: vacina DTP+Hib+HepB / pentavalente<br>*Percentage of facilities offering immunization services with stock-out in last 3 months : DPT+Hib+HepB / pentavalent vaccine* | Q2117_2B = 1; entre as unidades que vacinam (Q2100 = 1) |
-| Linha Sarampo · Resposta 1 (Sim) | 3.2.1.4.5 | Idem: vacina contra o sarampo<br>*Percentage of facilities offering immunization services with stock-out in last 3 months : measles vaccine* | Q2117_1B = 1; entre as unidades que vacinam (Q2100 = 1) |
-| Linha Rotavírus · Resposta 1 (Sim) | 3.2.1.4.6 | Idem: vacina contra o rotavírus<br>*Percentage of facilities offering immunization services with stock-out in last 3 months : rotavirus vaccine* | Q2117_5B = 1; entre as unidades que vacinam (Q2100 = 1) |
-| Linha Pneumocócica · Resposta 1 (Sim) | 3.2.1.4.7 | Idem: vacina pneumocócica<br>*Percentage of facilities offering immunization services with stock-out in last 3 months : pneumococcal vaccine* | Q2117_6B = 1; entre as unidades que vacinam (Q2100 = 1) |
-| Linha HPV · Resposta 1 (Sim) | 3.2.1.4.8 | Idem: vacina contra o HPV<br>*Percentage of facilities offering immunization services with stock-out in last 3 months : human papilloma virus  (HPV) vaccine* | Q2117_8B = 1; entre as unidades que vacinam (Q2100 = 1) |
-| Linha Raiva · Resposta 1 (Sim) | 3.2.1.4.9 | Idem: vacina anti-rábica<br>*Percentage of facilities offering immunization services with stock-out in last 3 months : rabies vaccine* | Q2117_10B = 1; entre as unidades que vacinam (Q2100 = 1) |
-| Linha COVID-19 · Resposta 1 (Sim) | 3.2.1.4.10 | Idem: vacina contra a COVID-19<br>*Percentage of facilities offering immunization services with stock-out in last 3 months : COVID-19 vaccine* | Q2117_12B = 1; entre as unidades que vacinam (Q2100 = 1) |
-| Linha Hepatite B · Resposta 1 (Sim) | 3.2.1.4.11 | Idem: vacina contra a hepatite B<br>*Percentage of facilities offering immunization services with stock-out in last 3 months : hepatitis B vaccine* | Q2117_13B = 1; entre as unidades que vacinam (Q2100 = 1) |
+| Linha BCG · Coluna A = 1 | 3.2.1.4.1 | Unidades com serviços de imunização que tiveram ruptura de stock nos últimos 3 meses: vacina BCG<br>*Percentage of facilities offering immunization services with stock-out in last 3 months : BCG vaccine* | Q2117_4B = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1) |
+| Linha VOP · Coluna A = 1 | 3.2.1.4.2 | Idem: vacina oral da poliomielite (VOP)<br>*Percentage of facilities offering immunization services with stock-out in last 3 months : oral polio vaccine (OPV)* | Q2117_3B = 1; entre as unidades que vacinam (Q2100 = 1) |
+| Linha VPI · Coluna A = 1 | 3.2.1.4.3 | Idem: vacina inactivada da poliomielite (VPI)<br>*Percentage of facilities offering immunization services with stock-out in last 3 months : nactivated polio vaccine (IPV)* | Q2117_7B = 1; entre as unidades que vacinam (Q2100 = 1) |
+| Linha Pentavalente · Coluna A = 1 | 3.2.1.4.4 | Idem: vacina DTP+Hib+HepB / pentavalente<br>*Percentage of facilities offering immunization services with stock-out in last 3 months : DPT+Hib+HepB / pentavalent vaccine* | Q2117_2B = 1; entre as unidades que vacinam (Q2100 = 1) |
+| Linha Sarampo · Coluna A = 1 | 3.2.1.4.5 | Idem: vacina contra o sarampo<br>*Percentage of facilities offering immunization services with stock-out in last 3 months : measles vaccine* | Q2117_1B = 1; entre as unidades que vacinam (Q2100 = 1) |
+| Linha Rotavírus · Coluna A = 1 | 3.2.1.4.6 | Idem: vacina contra o rotavírus<br>*Percentage of facilities offering immunization services with stock-out in last 3 months : rotavirus vaccine* | Q2117_5B = 1; entre as unidades que vacinam (Q2100 = 1) |
+| Linha Pneumocócica · Coluna A = 1 | 3.2.1.4.7 | Idem: vacina pneumocócica<br>*Percentage of facilities offering immunization services with stock-out in last 3 months : pneumococcal vaccine* | Q2117_6B = 1; entre as unidades que vacinam (Q2100 = 1) |
+| Linha HPV · Coluna A = 1 | 3.2.1.4.8 | Idem: vacina contra o HPV<br>*Percentage of facilities offering immunization services with stock-out in last 3 months : human papilloma virus  (HPV) vaccine* | Q2117_8B = 1; entre as unidades que vacinam (Q2100 = 1) |
+| Linha Raiva · Coluna A = 1 | 3.2.1.4.9 | Idem: vacina anti-rábica<br>*Percentage of facilities offering immunization services with stock-out in last 3 months : rabies vaccine* | Q2117_10B = 1; entre as unidades que vacinam (Q2100 = 1) |
+| Linha COVID-19 · Coluna A = 1 | 3.2.1.4.10 | Idem: vacina contra a COVID-19<br>*Percentage of facilities offering immunization services with stock-out in last 3 months : COVID-19 vaccine* | Q2117_12B = 1; entre as unidades que vacinam (Q2100 = 1) |
+| Linha Hepatite B · Coluna A = 1 | 3.2.1.4.11 | Idem: vacina contra a hepatite B<br>*Percentage of facilities offering immunization services with stock-out in last 3 months : hepatitis B vaccine* | Q2117_13B = 1; entre as unidades que vacinam (Q2100 = 1) |
+| Linha BCG · Coluna B = 1 | 3.2.1.2.18 | Unidades com serviços de imunização com vacina BCG<br>*Percentage of facilities offering immunization services with BCG vaccine* | Q2117_4A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1) |
+| Linha VOP · Coluna B = 1 | 3.2.1.2.17 | Unidades com serviços de imunização com vacina oral da poliomielite (VOP)<br>*Percentage of facilities offering immunization services with oral polio vaccine (OPV)* | Q2117_3A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1) |
+| Linha VPI · Coluna B = 1 | 3.2.1.2.21 | Unidades com serviços de imunização com vacina inactivada da poliomielite (VPI)<br>*Percentage of facilities offering immunization services with inactivated poliovirus vaccine (IPV)* | Q2117_7A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1) |
+| Linha Pentavalente · Coluna B = 1 | 3.2.1.2.16 | Unidades com serviços de imunização com vacina DTP-Hib-HepB (pentavalente)<br>*Percentage of facilities offering immunization services with DPT-HIB-HepB (pentavalent) vaccine* | Q2117_2A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1) |
+| Linha Sarampo · Coluna B = 1 | 3.2.1.2.15 | Unidades com serviços de imunização com vacina contra o sarampo<br>*Percentage of facilities offering immunization services with measles vaccine* | Q2117_1A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1) |
+| Linha Rotavírus · Coluna B = 1 | 3.2.1.2.20 | Unidades com serviços de imunização com vacina contra o rotavírus<br>*Percentage of facilities offering immunization services with rotavirus vaccine* | Q2117_5A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1) |
+| Linha Pneumocócica · Coluna B = 1 | 3.2.1.2.19 | Unidades com serviços de imunização com vacina pneumocócica<br>*Percentage of facilities offering immunization services with pneumococcal vaccine* | Q2117_6A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1) |
+| Linha HPV · Coluna B = 1 | 3.2.1.2.22 | Unidades com serviços de imunização com vacina contra o HPV<br>*Percentage of facilities offering immunization services with human papilloma virus vaccine (HPV)* | Q2117_8A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1) |
+| Linha Raiva · Coluna B = 1 | 3.2.1.2.25 | Unidades com serviços de imunização com vacina anti-rábica<br>*Percentage of facilities offering immunization services with rabies vaccine* | Q2117_10A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1) |
+| Linha COVID-19 · Coluna B = 1 | 3.2.1.2.24 | Unidades com serviços de imunização com vacina contra a COVID-19<br>*Percentage of facilities offering immunization services with COVID-19 vaccine* | Q2117_12A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1) |
+| Linha Hepatite B · Coluna B = 1 | 3.2.1.2.26 | Unidades com serviços de imunização com vacina contra a hepatite B<br>*Percentage of facilities offering immunization services with hepatitis B vaccine* | Q2117_13A = 1; entre as unidades que vacinam (Q2100 = 1; aqui 16.1 = 1) |
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Fazer a pergunta para cada uma das 11 vacinas da grelha que a unidade administra (16.3). Deixar em branco as que a unidade não administra.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Percorrer a grelha só para as vacinas que a unidade administra (16.3) e deixar em branco as outras. A vacina contra a raiva não está em 16.3: perguntar primeiro se a unidade a administra. A coluna B preenche-se só na recolha com visita (1.4 = 1): ver pelo menos um frasco de cada vacina, o prazo de validade e, se o frasco tiver monitor, a cor. O monitor está válido quando o quadrado central é mais claro do que o círculo à volta.
 :::
 
 ::: {.enunciado .rotulado}
 [Pergunta · ler ao respondente]{.rotulo}
 
 Nos últimos 3 meses, houve algum período em que esta vacina não estivesse disponível nesta unidade sanitária?
+
+**Só na recolha com visita:** Posso ver pelo menos um frasco desta vacina, dentro do prazo de validade?
 :::
 
 ::: {.grelha .rotulado}
 [Grelha de resposta]{.rotulo}
 
-| Vacina | 1 · Sim | 2 · Não | 98 · Ninguém na unidade sabe responder |
-|---|:-:|:-:|:-:|
-| BCG [HHFA 3.2.1.4.1]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| VOP [HHFA 3.2.1.4.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| VPI [HHFA 3.2.1.4.3]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| Pentavalente DTP-Hib-HepB [HHFA 3.2.1.4.4]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| Sarampo [HHFA 3.2.1.4.5]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| Rotavírus [HHFA 3.2.1.4.6]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| Pneumocócica [HHFA 3.2.1.4.7]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| HPV [HHFA 3.2.1.4.8]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| Raiva [HHFA 3.2.1.4.9]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| COVID-19 [HHFA 3.2.1.4.10]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| Hepatite B [HHFA 3.2.1.4.11]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+- **A · Ruptura de stock nos últimos 3 meses:** 1 Sim · 2 Não · 98 Ninguém na unidade sabe responder
+- **B · Verificação, só na recolha com visita:** 1 Observado, pelo menos um frasco dentro do prazo e com o monitor válido · 2 Observado, mas fora do prazo ou com o monitor alterado · 3 Referido, não visto · 4 Não disponível hoje · 5 Nunca disponível
+
+| Vacina | A · Ruptura nos últimos 3 meses | B · Verificação: disponível hoje |
+|---|:-:|:-:|
+| BCG [HHFA 3.2.1.4.1 · 3.2.1.2.18]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 |
+| VOP [HHFA 3.2.1.4.2 · 3.2.1.2.17]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 |
+| VPI [HHFA 3.2.1.4.3 · 3.2.1.2.21]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 |
+| Pentavalente DTP-Hib-HepB [HHFA 3.2.1.4.4 · 3.2.1.2.16]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 |
+| Sarampo [HHFA 3.2.1.4.5 · 3.2.1.2.15]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 |
+| Rotavírus [HHFA 3.2.1.4.6 · 3.2.1.2.20]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 |
+| Pneumocócica [HHFA 3.2.1.4.7 · 3.2.1.2.19]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 |
+| HPV [HHFA 3.2.1.4.8 · 3.2.1.2.22]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 |
+| Raiva [HHFA 3.2.1.4.9 · 3.2.1.2.25]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 |
+| COVID-19 [HHFA 3.2.1.4.10 · 3.2.1.2.24]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 |
+| Hepatite B [HHFA 3.2.1.4.11 · 3.2.1.2.26]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 |
 :::
 
 ::: {.nota .interno}
-**Incluída** por decisão de 2 de Dezembro de 2026, com as 11 vacinas que têm indicador no HHFA. São 11 campos declarados: a ruptura de stock é dita de memória e não exige verificação física. A lista ajusta-se quando se confirmar o calendário nacional com o PAV.
+**Incluída** por decisão de 2 de Dezembro de 2026, com as 11 vacinas que têm indicador no HHFA. A coluna A é declarada e não exige verificação física. A coluna B, acrescentada a 3 de Dezembro de 2026, é a coluna A de Q2117, com as mesmas cinco opções; no HHFA a ruptura só se pergunta se a vacina existe hoje, e aqui pergunta-se sempre. A lista ajusta-se quando se confirmar o calendário nacional com o PAV.
 :::
 
 ## 16.5 · Cadeia de frio {.bloco}

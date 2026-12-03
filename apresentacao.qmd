@@ -139,7 +139,7 @@ Cada secção mostra no cabeçalho o **tempo estimado de aplicação**, em minut
 ::: {.tempo-aplicacao}
 | Forma de coleta | Todas as portas abertas | Todas as portas fechadas |
 |---|:-:|:-:|
-| Com visita (presencial, com inquiridor) | cerca de 7 h 35 min | cerca de 3 h |
+| Com visita (presencial, com inquiridor) | cerca de 7 h 40 min | cerca de 3 h |
 | Autorreferida | cerca de 4 h 30 min | cerca de 2 h |
 :::
 
@@ -172,7 +172,7 @@ Numa recolha com visita, com as portas fechadas o formulário passa de cerca de 
 | **Gestão da informação** (secção 7): bases de dados electrónicas, relatórios, arquivo dos processos e codificação das causas de morte | De 53 para 27 min |
 | **Doenças crónicas não transmissíveis** (12.1): se a unidade não as acompanha, a secção 12 fecha-se quase inteira | De 23 min para 1 min |
 | **Laboratório e imagiologia** (13.2 e 13.7): ficam só os testes rápidos, que são exactamente o que um centro de saúde faz | De 20 para 6 min |
-| **Partos, vacinação, VIH e tuberculose** (17.2, 16.1, 18.4 e 18.7) | Vacinação: de 18 para 1 min. As outras, poucos minutos cada, mas que, somados, fazem a diferença num posto de saúde |
+| **Partos, vacinação, VIH e tuberculose** (17.2, 16.1, 18.4 e 18.7) | Vacinação: de 21 para 1 min. As outras, poucos minutos cada, mas que, somados, fazem a diferença num posto de saúde |
 | **Cirurgia** (11.31) e **internamento** (9.1) | Fecham os procedimentos cirúrgicos, as salas de operações e os grupos de internamento da grelha de camas |
 
 **Como avaliar o tamanho.** Na revisão, **avalie o volume por tipo de unidade, e não o volume total.** A pergunta útil não é «são muitas perguntas?». É «quantas destas perguntas chegam de facto a um posto de saúde do Cuanza Sul, e são as certas?».
