@@ -1,0 +1,13 @@
+# Ensaio do visual novo, sem tocar no site publicado:  quarto render --profile ensaio
+project:
+  output-dir: ensaio
+  resources:
+    - fontes/*
+
+format:
+  html:
+    css: [estilos.css, aparencia.css]
+    include-in-header: aparencia-inicio.html
+    include-after-body: [comentar.html, aparencia.html]
+    language:
+      search-text-placeholder: "Procurar no documento"

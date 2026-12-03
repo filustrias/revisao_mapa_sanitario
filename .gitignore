@@ -2,8 +2,12 @@
 /_book/
 /*.html
 !/comentar.html
+!/aparencia.html
+!/aparencia-inicio.html
 .DS_Store
 Thumbs.db
 ~$*
 
 **/*.quarto_ipynb
+
+/ensaio/

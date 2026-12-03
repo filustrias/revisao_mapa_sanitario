@@ -1,0 +1,12 @@
+<script>
+// Aplica o tema, a letra e o tamanho guardados antes de a página aparecer
+(function () {
+  var a = {};
+  try { a = JSON.parse(localStorage.getItem("ms-aparencia")) || {}; } catch (e) {}
+  var h = document.documentElement;
+  var escuro = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches;
+  h.dataset.tema = a.tema === "auto" ? (escuro ? "escuro" : "claro") : (a.tema || "claro");
+  h.dataset.letra = a.letra || "plex";
+  h.style.setProperty("--escala", a.escala || 1);
+})();
+</script>
