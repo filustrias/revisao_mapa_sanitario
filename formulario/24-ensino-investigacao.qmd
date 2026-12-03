@@ -2,17 +2,17 @@
 title: "Secção 24 — Ensino, formação e investigação"
 ---
 
-Estatuto de unidade-escola, acolhimento de estudantes e profissionais em formação, investigação em saúde, vínculo académico e financiamento para investigação.
+Estatuto de unidade-escola, acolhimento de estudantes e profissionais em formação, investigação em saúde, vínculo académico, financiamento e publicações.
 
-[11 campos. Os órgãos de formação da unidade — escola de formação de técnicos de saúde e núcleo de formação permanente — estão em 20.9.8 e 20.9.9.]{.campos}
+[13 campos. Os órgãos de formação da unidade — escola de formação de técnicos de saúde e núcleo de formação permanente — estão em 20.9.8 e 20.9.9.]{.campos}
 
 ::: {.tempo-aplicacao}
 **Tempo estimado de aplicação, em minutos**
 
 | Forma de recolha | Todas as portas abertas | Todas as portas fechadas |
 |---|:-:|:-:|
-| Com visita (presencial, com inquiridor) | 4 | 3 |
-| Autorreferida | 3 | 1 |
+| Com visita (presencial, com inquiridor) | 5 | 4 |
+| Autorreferida | 3 | 2 |
 :::
 
 <details class="medir-seccao">
@@ -26,6 +26,8 @@ Estatuto de unidade-escola, acolhimento de estudantes e profissionais em formaç
 | 24.4 | Unidades que são campo de pesquisa de outras instituições [(medida própria do Mapa Sanitário)]{.hhfa} |
 | 24.5 | Unidades com vínculo académico com instituições de ensino e investigação, em Angola e fora de Angola [(medida própria do Mapa Sanitário)]{.hhfa} |
 | 24.6 | Unidades que receberam financiamento para investigação [(medida própria do Mapa Sanitário)]{.hhfa} |
+| 24.7 | Unidades que realizaram investigação em saúde [(medida própria do Mapa Sanitário)]{.hhfa} |
+| 24.8 | Unidades com publicações científicas [(medida própria do Mapa Sanitário)]{.hhfa} |
 
 </details>
 
@@ -316,4 +318,88 @@ Nos últimos 12 meses, esta unidade sanitária recebeu algum tipo de financiamen
 <!-- -->
 
 98. Ninguém na unidade sabe responder
+:::
+
+## 24.7 Realização de investigação [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicador.** Percentagem de unidades sanitárias que realizaram investigação em saúde nos últimos 12 meses.
+
+- **Numerador:** unidades com resposta 1 em 24.7.
+- **Denominador:** todas as unidades sanitárias inquiridas. A resposta 98 fica no denominador e não conta no numerador.
+- **Desagregação:** categoria da unidade (2.6), província e município (2.1 a 2.5).
+
+**Leitura.** Lê-se com 24.3: uma unidade pode realizar investigação sem ter um núcleo.
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+**Fonte:** medida própria do Mapa Sanitário — o catálogo do HHFA não tem indicador para este item.
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+Nos últimos 12 meses, os profissionais desta unidade sanitária realizaram algum projecto de investigação em saúde, sozinhos ou com outras instituições?
+:::
+
+::: {.respostas .rotulado}
+[Opções de resposta]{.rotulo}
+
+1. Sim
+2. Não
+
+<!-- -->
+
+98. Ninguém na unidade sabe responder
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Não contar os relatórios de rotina, a notificação de doenças nem os inquéritos de supervisão.
+:::
+
+## 24.8 Publicações [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicador.** Percentagem de unidades sanitárias com publicações científicas nos últimos 12 meses.
+
+- **Numerador:** unidades com resposta 1 em 24.8.
+- **Denominador:** todas as unidades sanitárias inquiridas. A resposta 98 fica no denominador e não conta no numerador.
+- **Desagregação:** categoria da unidade (2.6), província e município (2.1 a 2.5).
+
+**Leitura.** Lê-se com 24.7: mostra que parte da investigação chega a ser publicada. A publicação pode resultar de investigação feita em anos anteriores.
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+**Fonte:** medida própria do Mapa Sanitário — o catálogo do HHFA não tem indicador para este item.
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+Nos últimos 12 meses, os profissionais desta unidade sanitária publicaram algum trabalho científico sobre investigação realizada nesta unidade, como autores ou co-autores?
+:::
+
+::: {.respostas .rotulado}
+[Opções de resposta]{.rotulo}
+
+1. Sim
+2. Não
+
+<!-- -->
+
+98. Ninguém na unidade sabe responder
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Contar artigos em revistas científicas, livros ou capítulos de livros e resumos publicados em actas de congressos. Não contar relatórios internos.
 :::

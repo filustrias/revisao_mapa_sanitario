@@ -27,3 +27,8 @@ Trabalha-se um ponto de cada vez: cada ponto é feito, publicado e revisto antes
 
 - Comparar o resto do livro com o questionário do HHFA e listar as diferenças, sem alterar nada.
 - Nota interna de 18 sobre a PEP: diz que o bloco de medicamentos está parqueado, mas ele já é a secção 14.
+
+## Em espera (3 de Dezembro de 2026)
+
+- **Secção 7.** Vai ser revista por inteiro no final, pelo responsável do projecto. Até lá, não mexer no conteúdo.
+- **Secção 16, ideias a não escrever sem aprovação:** disponibilidade da vacina hoje, com frasco, validade e monitor (coluna A de Q2117; indicadores 3.2.1.2.15 a 3.2.1.2.22); normas nacionais de vacinação na unidade (Q9115); formação do pessoal em vacinação nos últimos 2 anos (Q9116); horário do serviço e categoria de quem vacina; eventos adversos pós-vacinação; microplano de vacinação da área.

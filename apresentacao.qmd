@@ -39,12 +39,12 @@ A matriz é a fonte, e este documento é a sua versão para leitura.
 | | Número |
 |---|--:|
 | Secções | 24 |
-| Quesitos | 330 |
-| — novos | 244 |
+| Quesitos | 340 |
+| — novos | 254 |
 | — alterados | 66 |
 | — iguais aos da Ficha 19_01 | 20 |
 | — dos novos, ainda a decidir (ver [Pendências](pendencias.qmd)) | 1 |
-| Campos de resposta (cada linha de grelha e cada verificação conta como um campo) | cerca de 1 800 |
+| Campos de resposta (cada linha de grelha e cada verificação conta como um campo) | cerca de 1 850 |
 | — dos quais na lista de medicamentos (secção 14) | cerca de 560 |
 
 As secções estão organizadas por tema e pela ordem em que o inquiridor percorre a unidade. Os quesitos têm numeração sequencial.
@@ -106,8 +106,8 @@ Todos os quesitos têm a mesma estrutura.
 
 Os quesitos estão numerados de forma sequencial dentro de cada secção. O código de um quesito que depende de outro começa pelo código desse quesito. Por exemplo:
 
-- **16.1.2** é a grelha dos antigénios, que depende da porta da vacinação, **16.1**;
-- **13.3** é o primeiro bloco de exames, que depende da porta do laboratório, **13.2**.
+- **20.4.1** é a conta bancária própria, que depende da porta da gestão de fundos, **20.4**;
+- **24.2.1** é a grelha de quem a unidade recebe em formação, que depende da porta da formação, **24.2**.
 
 Ao comentar, cite o código. Um comentário sobre «17.1.1.14» é inequívoco, mas um sobre «aquela pergunta da mutilação genital» obriga a procurar.
 
@@ -139,8 +139,8 @@ Cada secção mostra no cabeçalho o **tempo estimado de aplicação**, em minut
 ::: {.tempo-aplicacao}
 | Forma de coleta | Todas as portas abertas | Todas as portas fechadas |
 |---|:-:|:-:|
-| Com visita (presencial, com inquiridor) | cerca de 7 h 30 min | cerca de 3 h |
-| Autorreferida | cerca de 4 h 25 min | cerca de 2 h |
+| Com visita (presencial, com inquiridor) | cerca de 7 h 35 min | cerca de 3 h |
+| Autorreferida | cerca de 4 h 30 min | cerca de 2 h |
 :::
 
 Os dois extremos são referências, e uma unidade real fica sempre entre eles:
@@ -172,7 +172,7 @@ Numa recolha com visita, com as portas fechadas o formulário passa de cerca de 
 | **Gestão da informação** (secção 7): bases de dados electrónicas, relatórios, arquivo dos processos e codificação das causas de morte | De 53 para 27 min |
 | **Doenças crónicas não transmissíveis** (12.1): se a unidade não as acompanha, a secção 12 fecha-se quase inteira | De 23 min para 1 min |
 | **Laboratório e imagiologia** (13.2 e 13.7): ficam só os testes rápidos, que são exactamente o que um centro de saúde faz | De 20 para 6 min |
-| **Partos, vacinação, VIH e tuberculose** (17.2, 16.1, 18.4 e 18.7) | Poucos minutos cada, mas que, somados, fazem a diferença num posto de saúde |
+| **Partos, vacinação, VIH e tuberculose** (17.2, 16.1, 18.4 e 18.7) | Vacinação: de 18 para 1 min. As outras, poucos minutos cada, mas que, somados, fazem a diferença num posto de saúde |
 | **Cirurgia** (11.31) e **internamento** (9.1) | Fecham os procedimentos cirúrgicos, as salas de operações e os grupos de internamento da grelha de camas |
 
 **Como avaliar o tamanho.** Na revisão, **avalie o volume por tipo de unidade, e não o volume total.** A pergunta útil não é «são muitas perguntas?». É «quantas destas perguntas chegam de facto a um posto de saúde do Cuanza Sul, e são as certas?».

@@ -708,6 +708,24 @@ img.capa-foto { width: 100%; border-radius: 6px; margin: 0.4rem 0 1.2rem; }
 .pagina-seccao main section.level2.sem-codigo { background: var(--ms-fundo-nota); border-color: #e6d9a8; }
 .pagina-seccao main section.level2.sem-codigo > h2 { background: transparent; border-bottom-color: #e6d9a8; }
 
+/* Título de bloco com código (16.5, 16.6…): faixa sem cartão, acima dos seus quesitos */
+.pagina-seccao main section.level2.bloco:not(.sem-codigo) {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+  margin: 2.8rem 0 1rem;
+}
+.pagina-seccao main section.level2.bloco:not(.sem-codigo) > h2 {
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid var(--ms-borda-enunciado);
+  border-radius: 0;
+  margin: 0;
+  padding: 0 0 0.5rem;
+  font-size: 1.4rem;
+}
+
 /* Sub-quesitos (verificações, 7.5.1.1…): dentro do cartão do quesito, recuados */
 .pagina-seccao main section.level2 section.level3 {
   border-left: 3px solid #9aa8b6;

@@ -360,7 +360,7 @@ Existe um plano de inspecção, teste ou manutenção preventiva para algum equi
 - **Denominador:** todas as unidades sanitárias inquiridas. As unidades com resposta 2 em 22.6 contam no denominador e não no numerador. A resposta 5 (a unidade não tem o equipamento) também conta no denominador e não no numerador; para a percentagem entre as unidades que têm o equipamento, tira-se do denominador.
 - **Desagregação:** categoria da unidade (2.6) e província.
 
-**Leitura.** Lida com a contagem de aparelhos (secção 10) e com a cadeia de frio (16.1.4), mostra onde o equipamento existe mas não tem manutenção de rotina.
+**Leitura.** Lida com a contagem de aparelhos (secção 10) e com a cadeia de frio (16.5), mostra onde o equipamento existe mas não tem manutenção de rotina.
 
 </details>
 

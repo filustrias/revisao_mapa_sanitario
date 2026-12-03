@@ -2,17 +2,17 @@
 title: "Secção 16 — Vacinação"
 ---
 
-Vacinação de rotina: periodicidade, vacinas administradas, rupturas de stock, cadeia de frio e procura activa de crianças com doses em atraso.
+Vacinação de rotina: periodicidade, vacinas administradas, rupturas de stock, cadeia de frio, injecção segura e resíduos, registo da pessoa vacinada e procura activa de crianças com doses em atraso.
 
-[39 campos, contra 6 na Ficha 19_01.]{.campos}
+[79 campos, contra 6 na Ficha 19_01.]{.campos}
 
 ::: {.tempo-aplicacao}
 **Tempo estimado de aplicação, em minutos**
 
 | Forma de recolha | Todas as portas abertas | Todas as portas fechadas |
 |---|:-:|:-:|
-| Com visita (presencial, com inquiridor) | 10 | 1 |
-| Autorreferida | 7 | 1 |
+| Com visita (presencial, com inquiridor) | 18 | 1 |
+| Autorreferida | 10 | 1 |
 :::
 
 <details class="medir-seccao">
@@ -20,14 +20,16 @@ Vacinação de rotina: periodicidade, vacinas administradas, rupturas de stock, 
 
 | Quesito | O que se obtém |
 |---|---|
-| 16.1 a 16.1.2 | Unidades que vacinam, periodicidade e antigénios oferecidos [(30 indicadores do HHFA)]{.hhfa} |
-| 16.1.3 | Rupturas de stock por antigénio nos últimos 3 meses [(11 indicadores do HHFA)]{.hhfa} |
-| 16.1.4.1 a 16.1.4.9 | Cadeia de frio: caixa térmica e porta-vacinas, frigorífico, monitorização e temperatura [(4 indicadores do HHFA)]{.hhfa} |
-| 16.1.5 | Procura activa de crianças com doses de vacina em atraso [(medida própria do Mapa Sanitário)]{.hhfa} |
+| 16.1 a 16.3 | Unidades que vacinam, periodicidade e antigénios oferecidos [(30 indicadores do HHFA)]{.hhfa} |
+| 16.4 | Rupturas de stock por antigénio nos últimos 3 meses [(11 indicadores do HHFA)]{.hhfa} |
+| 16.5.1 a 16.5.9 | Cadeia de frio: caixa térmica e porta-vacinas, frigorífico, monitorização e temperatura [(4 indicadores do HHFA)]{.hhfa} |
+| 16.6.1 a 16.6.3 | Injecção segura e destino dos resíduos no posto de vacinação [(medida própria do Mapa Sanitário)]{.hhfa} |
+| 16.7.1 a 16.7.4 | Conteúdo do registo individual e informação reportada ao nível superior [(medida própria do Mapa Sanitário)]{.hhfa} |
+| 16.8.1 e 16.8.2 | Registo nominal de faltosos e procura activa de crianças com doses de vacina em atraso [(medida própria do Mapa Sanitário)]{.hhfa} |
 
 </details>
 
-## 16.1 · Vacinação — porta do PAV [ALTERADO]{.etiqueta .alterado}
+## 16.1 · Vacinação de rotina — porta do PAV [ALTERADO]{.etiqueta .alterado}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
@@ -43,7 +45,7 @@ Vacinação de rotina: periodicidade, vacinas administradas, rupturas de stock, 
 
 **Desagregação:** categoria da unidade (2.6), província, município e zona (2.11).
 
-**Função no formulário.** É a porta do bloco da vacinação. As unidades com resposta 1 formam o denominador dos indicadores de 16.1.1, 16.1.2, 16.1.3 e 16.1.5. As unidades com resposta 1 ou 2 formam o denominador da cadeia de frio (16.1.4.1 a 16.1.4.9). As unidades com resposta 3 saltam para a secção 17 e não entram em nenhum destes denominadores.
+**Função no formulário.** É a porta do bloco da vacinação. As unidades com resposta 1 formam o denominador dos indicadores de 16.2, 16.3, 16.4, 16.7 e 16.8. As unidades com resposta 1 ou 2 formam o denominador da cadeia de frio (16.5) e da injecção segura (16.6). As unidades com resposta 3 saltam para a secção 17 e não entram em nenhum destes denominadores.
 
 </details>
 
@@ -72,23 +74,23 @@ Esta unidade sanitária realiza vacinação de rotina, com periodicidade fixa, m
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Se a resposta for «Não, apenas em campanhas», passar a 16.1.4.1. Se for «Não», saltar para a secção 17.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Se a resposta for «Não, apenas em campanhas», passar a 16.5.1. Se for «Não», saltar para a secção 17.
 :::
 
 ::: {.nota .interno}
-**Porque mudou.** A definição do Guião (folha 12) reúne três critérios: «a menores de 5 anos, com todos os antigénios (= Posto Fixo de Vacinação); será considerado afirmativo se são realizadas vacinações de rotina na US com periodicidade fixa, mesmo que não seja diária» — grupo de idade, completude dos antigénios e periodicidade. A proposta aproveita-a e dá a cada critério o seu quesito: a periodicidade em 16.1.1, a completude em 16.1.2, e o grupo de idade resolve-se na própria grelha.
+**Porque mudou.** A definição do Guião (folha 12) reúne três critérios: «a menores de 5 anos, com todos os antigénios (= Posto Fixo de Vacinação); será considerado afirmativo se são realizadas vacinações de rotina na US com periodicidade fixa, mesmo que não seja diária» — grupo de idade, completude dos antigénios e periodicidade. A proposta aproveita-a e dá a cada critério o seu quesito: a periodicidade em 16.2, a completude em 16.3, e o grupo de idade resolve-se na própria grelha.
 
 **A opção 2 é nova** e serve a leitura que o Guião já implica: uma unidade que só vacina em campanhas não é um posto fixo de vacinação, mas também não é uma unidade onde nada acontece.
 :::
 
-## 16.1.1 · Periodicidade da vacinação de rotina [NOVO]{.etiqueta .novo}
+## 16.2 · Periodicidade da vacinação de rotina [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicadores.** Três indicadores, mutuamente exclusivos, a partir de uma só pergunta:
 
-- Percentagem de unidades que vacinam que fazem vacinação infantil de rotina todos os dias de funcionamento — **numerador:** opção 1 em 16.1.1.
+- Percentagem de unidades que vacinam que fazem vacinação infantil de rotina todos os dias de funcionamento — **numerador:** opção 1 em 16.2.
 - Percentagem de unidades que vacinam que a fazem semanalmente — **numerador:** opção 2.
 - Percentagem de unidades que vacinam que a fazem mensal ou trimestralmente — **numerador:** opção 3 ou 4.
 - **Denominador (comum):** unidades com resposta 1 em 16.1. As opções 5 e 98 ficam no denominador e fora dos três numeradores.
@@ -135,14 +137,14 @@ Uma caixa, três indicadores. Aproveita a instrução do Guião, que já manda a
 **É provavelmente o dado mais útil de todo o bloco do PAV** para a rede de cuidados primários: a distância entre vacinar todos os dias e vacinar uma vez por mês é a distância entre uma mãe que leva a criança quando pode e uma mãe que tem de acertar com o dia certo — e explica oportunidades perdidas de vacinação sem que nada falte na unidade.
 :::
 
-## 16.1.2 · Antigénios oferecidos [NOVO]{.etiqueta .novo}
+## 16.3 · Antigénios oferecidos [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicadores.**
 
-- Para cada vacina da grelha (linhas 16.1.2.1 a 16.1.2.19): percentagem de unidades que vacinam que administram habitualmente essa vacina.
+- Para cada vacina da grelha (linhas 16.3.1 a 16.3.19): percentagem de unidades que vacinam que administram habitualmente essa vacina.
   - **Numerador:** unidades com coluna 1 na linha.
 - Por momento do calendário: percentagem de unidades que vacinam que administram pelo menos uma vacina do grupo — dose ao nascer (linhas 1 a 3), lactente (linhas 4 a 10), criança de 1 a 5 anos (linhas 11 e 12), adolescente ou adulto (linhas 13 a 18).
   - **Numerador:** unidades com coluna 1 em pelo menos uma das linhas do grupo.
@@ -158,33 +160,33 @@ A linha 19 (febre amarela) tem indicador próprio e não entra nos agregados por
 
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|
-| Linha 16.1.2.1 · Hepatite B, dose ao nascer | 3.2.1.1.9 | Unidades que oferecem vacinação contra a hepatite B: dose ao nascer<br>*Percentage of facilities offering hepatitis B vaccination: birth dose* | Q2104_1 = 1, 2 ou 3; todas as unidades |
-| Linha 16.1.2.2 · BCG, dose ao nascer | 3.2.1.1.10 | Unidades que oferecem vacinação BCG: dose ao nascer<br>*Percentage of facilities offering BCG vaccination: birth dose* | Q2104_2 = 1, 2 ou 3; todas as unidades |
-| Linha 16.1.2.3 · VOP dose zero | 3.2.1.1.11 | Unidades que oferecem vacina oral da poliomielite (VOP): dose ao nascer<br>*Percentage of facilities offering oral polio vaccination (OPV): birth dose* | Q2104_3 = 1, 2 ou 3; todas as unidades |
-| Linha 16.1.2.4 · BCG, lactente | 3.2.1.1.12 | Unidades que oferecem vacinação BCG: lactente<br>*Percentage of facilities offering BCG vaccination: infant* | Q2104_4 = 1, 2 ou 3; todas as unidades |
-| Linha 16.1.2.5 · VOP, lactente | 3.2.1.1.13 | Unidades que oferecem VOP: lactente<br>*Percentage of facilities offering oral polio vaccination (OPV): infant* | Q2104_5 = 1, 2 ou 3; todas as unidades |
-| Linha 16.1.2.6 · Pentavalente, lactente | 3.2.1.1.14 | Unidades que oferecem vacinação DTP: lactente<br>*Percentage of facilities offering DPT vaccination: infant* | Q2104_6 = 1, 2 ou 3; todas as unidades. O HHFA diz DTP; a nossa linha diz pentavalente DTP-Hib-HepB |
-| Linha 16.1.2.7 · Rotavírus, lactente | 3.2.1.1.15 | Unidades que oferecem vacinação contra o rotavírus: lactente<br>*Percentage of facilities offering rotavirus vaccination: infant* | Q2104_7 = 1, 2 ou 3; todas as unidades |
-| Linha 16.1.2.8 · VPI, lactente | 3.2.1.1.16 | Unidades que oferecem vacina inactivada da poliomielite (VPI): lactente<br>*Percentage of facilities offering inactivated polio vaccination (IPV): infant* | Q2104_8 = 1, 2 ou 3; todas as unidades |
-| Linha 16.1.2.9 · Sarampo, lactente | 3.2.1.1.17 | Unidades que oferecem vacinação contra o sarampo: lactente ou criança<br>*Percentage of facilities offering measles vaccination: infant/child* | Q2104_9 = 1, 2 ou 3; todas as unidades |
-| Linha 16.1.2.10 · Pneumocócica, lactente | 3.2.1.1.18 | Unidades que oferecem vacinação pneumocócica: lactente ou criança<br>*Percentage of facilities offering pneumococcal vaccination: infant/child* | Q2104_10 = 1, 2 ou 3; todas as unidades |
-| Linha 16.1.2.11 · Reforços do calendário infantil | — (medida própria) | Sem indicador próprio; entra no agregado 3.2.1.1.4 | Corresponde, pela posição, a Q2104_11 |
-| Linha 16.1.2.12 · COVID-19, criança | 3.2.1.1.19 | Unidades que oferecem vacinação contra a COVID-19: criança<br>*Percentage of facilities offering COVID-19 vaccination: child* | Q2104_12 = 1, 2 ou 3; todas as unidades |
-| Linha 16.1.2.13 · HPV | 3.2.1.1.21 | Unidades que oferecem vacinação contra o vírus do papiloma humano (HPV): adolescente ou adulto<br>*Percentage of facilities offering human papilloma virus (HPV) vaccination: adolescent/adult* | Q2104_13 = 1, 2 ou 3; todas as unidades |
-| Linha 16.1.2.13 · HPV | 3.1.9.1.4 | Unidades que oferecem vacinação contra o HPV para adolescentes<br>*Percentage of facilities offering HPV vaccination for adolescents* | Q2104_13 = 1, 2 ou 3; todas as unidades (tabela da saúde do adolescente) |
-| Linha 16.1.2.14 · Antitetânica | 3.2.1.1.20 | Unidades que oferecem vacinação antitetânica: adolescente ou adulto<br>*Percentage of facilities offering tetanus vaccination: adolescent/adult* | Q2104_14 = 1, 2 ou 3; todas as unidades |
-| Linha 16.1.2.15 · Gripe | 3.2.1.1.22 | Unidades que oferecem vacinação contra a gripe: adolescente ou adulto<br>*Percentage of facilities offering influenza vaccination: adolescent/adult* | Q2104_15 = 1, 2 ou 3; todas as unidades |
-| Linha 16.1.2.16 · COVID-19, adolescente ou adulto | 3.2.1.1.23 | Unidades que oferecem vacinação contra a COVID-19: adolescente ou adulto<br>*Percentage of facilities offering COVID-19 vaccination: adolescent/adult* | Q2104_16 = 1, 2 ou 3; todas as unidades |
-| Linha 16.1.2.17 · Pneumocócica, adolescente ou adulto | 3.2.1.1.24 | Unidades que oferecem vacinação pneumocócica: adolescente ou adulto<br>*Percentage of facilities offering pneumococcal vaccination: adolescent/adult* | Q2104_17 = 1, 2 ou 3; todas as unidades |
-| Linha 16.1.2.18 · Hepatite B, adolescente ou adulto | 3.2.1.1.25 | Unidades que oferecem vacinação contra a hepatite B: adolescente ou adulto<br>*Percentage of facilities offering hepatitis B vaccination: adolescent/adult* | Q2104_18 = 1 (no catálogo, só o valor 1, ao contrário das outras linhas); todas as unidades |
-| Linha 16.1.2.19 · Febre amarela | — (medida própria) | Sem indicador no HHFA | — |
-| Calculado com as linhas 16.1.2.1 a 16.1.2.3 | 3.2.1.1.2 | Unidades que oferecem qualquer dose ao nascer<br>*Percentage of facilities offering any birth doses* | Q2104_1, _2 ou _3 = 1, 2 ou 3; todas as unidades |
-| Calculado com as linhas 16.1.2.4 a 16.1.2.10 | 3.2.1.1.3 | Unidades que oferecem qualquer vacina do lactente<br>*Percentage of facilities offering any infant immunizations* | Q2104_4 a Q2104_10, alguma = 1, 2 ou 3; todas as unidades |
-| Calculado com as linhas 16.1.2.11 e 16.1.2.12 | 3.2.1.1.4 | Unidades que oferecem qualquer vacina da criança<br>*Percentage of facilities offering any child immunizations* | Q2104_11 ou Q2104_12 = 1, 2 ou 3; todas as unidades |
-| Calculado com as linhas 16.1.2.13 a 16.1.2.18 | 3.2.1.1.5 | Unidades que oferecem qualquer vacina de adolescente ou adulto<br>*Percentage of facilities offering any adolescent/adult immunizations* | Q2104_13 a Q2104_18, alguma = 1, 2 ou 3; todas as unidades |
-| Calculado com as linhas 16.1.2.4 a 16.1.2.10 | 1.3.2.2.2 | Unidades que oferecem imunização do lactente (menos de 1 ano) (lista geral de serviços)<br>*Percentage of facilities offering infant (<1 year) immunizations* | Q204_15 = 1, 2 ou 3 (lista geral de serviços disponíveis); todas as unidades. Aqui obtido da grelha |
-| Calculado com as linhas 16.1.2.11 e 16.1.2.12 | 1.3.2.2.3 | Unidades que oferecem imunização da criança (1 a 5 anos) (lista geral de serviços)<br>*Percentage of facilities offering child (1-5 year) immunizations* | Q204_16 = 1, 2 ou 3 (lista geral de serviços disponíveis); todas as unidades. Aqui obtido da grelha |
-| Calculado com as linhas 16.1.2.13 a 16.1.2.18 | 1.3.2.2.4 | Unidades que oferecem imunização de adolescente ou adulto (lista geral de serviços)<br>*Percentage of facilities offering adolescent/adult immunizations* | Q204_17 = 1, 2 ou 3 (lista geral de serviços disponíveis); todas as unidades. Aqui obtido da grelha |
+| Linha 16.3.1 · Hepatite B, dose ao nascer | 3.2.1.1.9 | Unidades que oferecem vacinação contra a hepatite B: dose ao nascer<br>*Percentage of facilities offering hepatitis B vaccination: birth dose* | Q2104_1 = 1, 2 ou 3; todas as unidades |
+| Linha 16.3.2 · BCG, dose ao nascer | 3.2.1.1.10 | Unidades que oferecem vacinação BCG: dose ao nascer<br>*Percentage of facilities offering BCG vaccination: birth dose* | Q2104_2 = 1, 2 ou 3; todas as unidades |
+| Linha 16.3.3 · VOP dose zero | 3.2.1.1.11 | Unidades que oferecem vacina oral da poliomielite (VOP): dose ao nascer<br>*Percentage of facilities offering oral polio vaccination (OPV): birth dose* | Q2104_3 = 1, 2 ou 3; todas as unidades |
+| Linha 16.3.4 · BCG, lactente | 3.2.1.1.12 | Unidades que oferecem vacinação BCG: lactente<br>*Percentage of facilities offering BCG vaccination: infant* | Q2104_4 = 1, 2 ou 3; todas as unidades |
+| Linha 16.3.5 · VOP, lactente | 3.2.1.1.13 | Unidades que oferecem VOP: lactente<br>*Percentage of facilities offering oral polio vaccination (OPV): infant* | Q2104_5 = 1, 2 ou 3; todas as unidades |
+| Linha 16.3.6 · Pentavalente, lactente | 3.2.1.1.14 | Unidades que oferecem vacinação DTP: lactente<br>*Percentage of facilities offering DPT vaccination: infant* | Q2104_6 = 1, 2 ou 3; todas as unidades. O HHFA diz DTP; a nossa linha diz pentavalente DTP-Hib-HepB |
+| Linha 16.3.7 · Rotavírus, lactente | 3.2.1.1.15 | Unidades que oferecem vacinação contra o rotavírus: lactente<br>*Percentage of facilities offering rotavirus vaccination: infant* | Q2104_7 = 1, 2 ou 3; todas as unidades |
+| Linha 16.3.8 · VPI, lactente | 3.2.1.1.16 | Unidades que oferecem vacina inactivada da poliomielite (VPI): lactente<br>*Percentage of facilities offering inactivated polio vaccination (IPV): infant* | Q2104_8 = 1, 2 ou 3; todas as unidades |
+| Linha 16.3.9 · Sarampo, lactente | 3.2.1.1.17 | Unidades que oferecem vacinação contra o sarampo: lactente ou criança<br>*Percentage of facilities offering measles vaccination: infant/child* | Q2104_9 = 1, 2 ou 3; todas as unidades |
+| Linha 16.3.10 · Pneumocócica, lactente | 3.2.1.1.18 | Unidades que oferecem vacinação pneumocócica: lactente ou criança<br>*Percentage of facilities offering pneumococcal vaccination: infant/child* | Q2104_10 = 1, 2 ou 3; todas as unidades |
+| Linha 16.3.11 · Reforços do calendário infantil | — (medida própria) | Sem indicador próprio; entra no agregado 3.2.1.1.4 | Corresponde, pela posição, a Q2104_11 |
+| Linha 16.3.12 · COVID-19, criança | 3.2.1.1.19 | Unidades que oferecem vacinação contra a COVID-19: criança<br>*Percentage of facilities offering COVID-19 vaccination: child* | Q2104_12 = 1, 2 ou 3; todas as unidades |
+| Linha 16.3.13 · HPV | 3.2.1.1.21 | Unidades que oferecem vacinação contra o vírus do papiloma humano (HPV): adolescente ou adulto<br>*Percentage of facilities offering human papilloma virus (HPV) vaccination: adolescent/adult* | Q2104_13 = 1, 2 ou 3; todas as unidades |
+| Linha 16.3.13 · HPV | 3.1.9.1.4 | Unidades que oferecem vacinação contra o HPV para adolescentes<br>*Percentage of facilities offering HPV vaccination for adolescents* | Q2104_13 = 1, 2 ou 3; todas as unidades (tabela da saúde do adolescente) |
+| Linha 16.3.14 · Antitetânica | 3.2.1.1.20 | Unidades que oferecem vacinação antitetânica: adolescente ou adulto<br>*Percentage of facilities offering tetanus vaccination: adolescent/adult* | Q2104_14 = 1, 2 ou 3; todas as unidades |
+| Linha 16.3.15 · Gripe | 3.2.1.1.22 | Unidades que oferecem vacinação contra a gripe: adolescente ou adulto<br>*Percentage of facilities offering influenza vaccination: adolescent/adult* | Q2104_15 = 1, 2 ou 3; todas as unidades |
+| Linha 16.3.16 · COVID-19, adolescente ou adulto | 3.2.1.1.23 | Unidades que oferecem vacinação contra a COVID-19: adolescente ou adulto<br>*Percentage of facilities offering COVID-19 vaccination: adolescent/adult* | Q2104_16 = 1, 2 ou 3; todas as unidades |
+| Linha 16.3.17 · Pneumocócica, adolescente ou adulto | 3.2.1.1.24 | Unidades que oferecem vacinação pneumocócica: adolescente ou adulto<br>*Percentage of facilities offering pneumococcal vaccination: adolescent/adult* | Q2104_17 = 1, 2 ou 3; todas as unidades |
+| Linha 16.3.18 · Hepatite B, adolescente ou adulto | 3.2.1.1.25 | Unidades que oferecem vacinação contra a hepatite B: adolescente ou adulto<br>*Percentage of facilities offering hepatitis B vaccination: adolescent/adult* | Q2104_18 = 1 (no catálogo, só o valor 1, ao contrário das outras linhas); todas as unidades |
+| Linha 16.3.19 · Febre amarela | — (medida própria) | Sem indicador no HHFA | — |
+| Calculado com as linhas 16.3.1 a 16.3.3 | 3.2.1.1.2 | Unidades que oferecem qualquer dose ao nascer<br>*Percentage of facilities offering any birth doses* | Q2104_1, _2 ou _3 = 1, 2 ou 3; todas as unidades |
+| Calculado com as linhas 16.3.4 a 16.3.10 | 3.2.1.1.3 | Unidades que oferecem qualquer vacina do lactente<br>*Percentage of facilities offering any infant immunizations* | Q2104_4 a Q2104_10, alguma = 1, 2 ou 3; todas as unidades |
+| Calculado com as linhas 16.3.11 e 16.3.12 | 3.2.1.1.4 | Unidades que oferecem qualquer vacina da criança<br>*Percentage of facilities offering any child immunizations* | Q2104_11 ou Q2104_12 = 1, 2 ou 3; todas as unidades |
+| Calculado com as linhas 16.3.13 a 16.3.18 | 3.2.1.1.5 | Unidades que oferecem qualquer vacina de adolescente ou adulto<br>*Percentage of facilities offering any adolescent/adult immunizations* | Q2104_13 a Q2104_18, alguma = 1, 2 ou 3; todas as unidades |
+| Calculado com as linhas 16.3.4 a 16.3.10 | 1.3.2.2.2 | Unidades que oferecem imunização do lactente (menos de 1 ano) (lista geral de serviços)<br>*Percentage of facilities offering infant (<1 year) immunizations* | Q204_15 = 1, 2 ou 3 (lista geral de serviços disponíveis); todas as unidades. Aqui obtido da grelha |
+| Calculado com as linhas 16.3.11 e 16.3.12 | 1.3.2.2.3 | Unidades que oferecem imunização da criança (1 a 5 anos) (lista geral de serviços)<br>*Percentage of facilities offering child (1-5 year) immunizations* | Q204_16 = 1, 2 ou 3 (lista geral de serviços disponíveis); todas as unidades. Aqui obtido da grelha |
+| Calculado com as linhas 16.3.13 a 16.3.18 | 1.3.2.2.4 | Unidades que oferecem imunização de adolescente ou adulto (lista geral de serviços)<br>*Percentage of facilities offering adolescent/adult immunizations* | Q204_17 = 1, 2 ou 3 (lista geral de serviços disponíveis); todas as unidades. Aqui obtido da grelha |
 :::
 
 ::: {.enunciado .rotulado}
@@ -200,25 +202,25 @@ Considere os últimos 3 meses, e não uma falha pontual de stock.
 
 | Código | Vacina | 1 · Sim, habitualmente administrada | 2 · Não | 98 · Ninguém na unidade sabe responder |
 |---|---|:-:|:-:|:-:|
-| 16.1.2.1 | Hepatite B — dose ao nascer [HHFA 3.2.1.1.9 · 3.2.1.1.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 16.1.2.2 | BCG — dose ao nascer [HHFA 3.2.1.1.10 · 3.2.1.1.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 16.1.2.3 | VOP dose zero — dose ao nascer [HHFA 3.2.1.1.11 · 3.2.1.1.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 16.1.2.4 | BCG — lactente, menos de 1 ano [HHFA 3.2.1.1.12 · 3.2.1.1.3 · 1.3.2.2.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 16.1.2.5 | VOP — lactente, menos de 1 ano [HHFA 3.2.1.1.13 · 3.2.1.1.3 · 1.3.2.2.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 16.1.2.6 | Pentavalente DTP-Hib-HepB — lactente, menos de 1 ano [HHFA 3.2.1.1.14 · 3.2.1.1.3 · 1.3.2.2.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 16.1.2.7 | Rotavírus — lactente, menos de 1 ano [HHFA 3.2.1.1.15 · 3.2.1.1.3 · 1.3.2.2.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 16.1.2.8 | VPI — lactente, menos de 1 ano [HHFA 3.2.1.1.16 · 3.2.1.1.3 · 1.3.2.2.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 16.1.2.9 | Sarampo — lactente, menos de 1 ano [HHFA 3.2.1.1.17 · 3.2.1.1.3 · 1.3.2.2.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 16.1.2.10 | Pneumocócica — lactente, menos de 1 ano [HHFA 3.2.1.1.18 · 3.2.1.1.3 · 1.3.2.2.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 16.1.2.11 | Reforços do calendário infantil — criança de 1 a 5 anos [HHFA 3.2.1.1.4 · 1.3.2.2.3]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 16.1.2.12 | COVID-19 — criança de 1 a 5 anos [HHFA 3.2.1.1.19 · 3.2.1.1.4 · 1.3.2.2.3]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 16.1.2.13 | HPV — adolescente ou adulto [HHFA 3.2.1.1.21 · 3.1.9.1.4 · 3.2.1.1.5 · 1.3.2.2.4]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 16.1.2.14 | Antitetânica — adolescente ou adulto [HHFA 3.2.1.1.20 · 3.2.1.1.5 · 1.3.2.2.4]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 16.1.2.15 | Gripe — adolescente ou adulto [HHFA 3.2.1.1.22 · 3.2.1.1.5 · 1.3.2.2.4]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 16.1.2.16 | COVID-19 — adolescente ou adulto [HHFA 3.2.1.1.23 · 3.2.1.1.5 · 1.3.2.2.4]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 16.1.2.17 | Pneumocócica — adolescente ou adulto [HHFA 3.2.1.1.24 · 3.2.1.1.5 · 1.3.2.2.4]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 16.1.2.18 | Hepatite B — adolescente ou adulto [HHFA 3.2.1.1.25 · 3.2.1.1.5 · 1.3.2.2.4]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 16.1.2.19 | Febre amarela — linha adicional para Angola | ☐ | ☐ | ☐ |
+| 16.3.1 | Hepatite B — dose ao nascer [HHFA 3.2.1.1.9 · 3.2.1.1.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 16.3.2 | BCG — dose ao nascer [HHFA 3.2.1.1.10 · 3.2.1.1.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 16.3.3 | VOP dose zero — dose ao nascer [HHFA 3.2.1.1.11 · 3.2.1.1.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 16.3.4 | BCG — lactente, menos de 1 ano [HHFA 3.2.1.1.12 · 3.2.1.1.3 · 1.3.2.2.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 16.3.5 | VOP — lactente, menos de 1 ano [HHFA 3.2.1.1.13 · 3.2.1.1.3 · 1.3.2.2.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 16.3.6 | Pentavalente DTP-Hib-HepB — lactente, menos de 1 ano [HHFA 3.2.1.1.14 · 3.2.1.1.3 · 1.3.2.2.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 16.3.7 | Rotavírus — lactente, menos de 1 ano [HHFA 3.2.1.1.15 · 3.2.1.1.3 · 1.3.2.2.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 16.3.8 | VPI — lactente, menos de 1 ano [HHFA 3.2.1.1.16 · 3.2.1.1.3 · 1.3.2.2.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 16.3.9 | Sarampo — lactente, menos de 1 ano [HHFA 3.2.1.1.17 · 3.2.1.1.3 · 1.3.2.2.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 16.3.10 | Pneumocócica — lactente, menos de 1 ano [HHFA 3.2.1.1.18 · 3.2.1.1.3 · 1.3.2.2.2]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 16.3.11 | Reforços do calendário infantil — criança de 1 a 5 anos [HHFA 3.2.1.1.4 · 1.3.2.2.3]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 16.3.12 | COVID-19 — criança de 1 a 5 anos [HHFA 3.2.1.1.19 · 3.2.1.1.4 · 1.3.2.2.3]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 16.3.13 | HPV — adolescente ou adulto [HHFA 3.2.1.1.21 · 3.1.9.1.4 · 3.2.1.1.5 · 1.3.2.2.4]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 16.3.14 | Antitetânica — adolescente ou adulto [HHFA 3.2.1.1.20 · 3.2.1.1.5 · 1.3.2.2.4]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 16.3.15 | Gripe — adolescente ou adulto [HHFA 3.2.1.1.22 · 3.2.1.1.5 · 1.3.2.2.4]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 16.3.16 | COVID-19 — adolescente ou adulto [HHFA 3.2.1.1.23 · 3.2.1.1.5 · 1.3.2.2.4]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 16.3.17 | Pneumocócica — adolescente ou adulto [HHFA 3.2.1.1.24 · 3.2.1.1.5 · 1.3.2.2.4]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 16.3.18 | Hepatite B — adolescente ou adulto [HHFA 3.2.1.1.25 · 3.2.1.1.5 · 1.3.2.2.4]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 16.3.19 | Febre amarela — linha adicional para Angola | ☐ | ☐ | ☐ |
 :::
 
 ::: {.nota .interno}
@@ -229,7 +231,7 @@ A **febre amarela** é acrescento próprio, por ser doença com transmissão em 
 **Pendência a abrir com o PAV:** confirmar estas dezanove linhas contra o calendário nacional de vacinação em vigor, retirando os antigénios que Angola não utiliza e acrescentando os que faltem. Retirar uma linha custa apenas o indicador correspondente e não afecta nenhum dos outros.
 :::
 
-## 16.1.3 · Rupturas de stock por antigénio [NOVO]{.etiqueta .novo}
+## 16.4 · Rupturas de stock por antigénio [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
@@ -261,7 +263,7 @@ A **febre amarela** é acrescento próprio, por ser doença com transmissão em 
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Fazer a pergunta para cada uma das 11 vacinas da grelha que a unidade administra (16.1.2). Deixar em branco as que a unidade não administra.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Fazer a pergunta para cada uma das 11 vacinas da grelha que a unidade administra (16.3). Deixar em branco as que a unidade não administra.
 :::
 
 ::: {.enunciado .rotulado}
@@ -292,18 +294,20 @@ Nos últimos 3 meses, houve algum período em que esta vacina não estivesse dis
 **Incluída** por decisão de 2 de Dezembro de 2026, com as 11 vacinas que têm indicador no HHFA. São 11 campos declarados: a ruptura de stock é dita de memória e não exige verificação física. A lista ajusta-se quando se confirmar o calendário nacional com o PAV.
 :::
 
-## 16.1.4.1 e 16.1.4.2 · Cadeia de frio — caixa térmica e porta-vacinas [NOVO]{.etiqueta .novo}
+## 16.5 · Cadeia de frio {.bloco}
+
+## 16.5.1 e 16.5.2 · Caixa térmica e porta-vacinas [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicador.** Percentagem de unidades sanitárias que fazem vacinação com caixa térmica ou porta-vacinas com acumuladores de gelo.
 
-- **Numerador:** unidades com coluna 1 (Observado) em 16.1.4.1 ou em 16.1.4.2. A coluna 2 (referido, não visto) não conta.
+- **Numerador:** unidades com coluna 1 (Observado) em 16.5.1 ou em 16.5.2. A coluna 2 (referido, não visto) não conta.
 - **Denominador:** unidades que fazem alguma vacinação (resposta 1 ou 2 em 16.1).
 - **Desagregação:** categoria da unidade (2.6) e província.
 
-**Leitura.** Numa recolha sem visita não se pode marcar «Observado». Por isso, os indicadores de 16.1.4 só se comparam entre unidades com a mesma forma de recolha (1.4).
+**Leitura.** Numa recolha sem visita não se pode marcar «Observado». Por isso, os indicadores de 16.5 só se comparam entre unidades com a mesma forma de recolha (1.4).
 
 </details>
 
@@ -312,7 +316,7 @@ Nos últimos 3 meses, houve algum período em que esta vacina não estivesse dis
 
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|
-| Linhas 16.1.4.1 e 16.1.4.2, coluna 1 | 3.2.1.2.6 | Unidades com serviços de imunização com caixa térmica ou porta-vacinas com acumuladores de gelo<br>*Percentage of facilities offering immunization services with cold box or vaccine carrier with ice packs* | Q2108_2 = 1 ou Q2108_3 = 1; entre as unidades que vacinam (Q2100 = 1). Aqui: 16.1 = 1 ou 2 |
+| Linhas 16.5.1 e 16.5.2, coluna 1 | 3.2.1.2.6 | Unidades com serviços de imunização com caixa térmica ou porta-vacinas com acumuladores de gelo<br>*Percentage of facilities offering immunization services with cold box or vaccine carrier with ice packs* | Q2108_2 = 1 ou Q2108_3 = 1; entre as unidades que vacinam (Q2100 = 1). Aqui: 16.1 = 1 ou 2 |
 :::
 
 ::: {.enunciado .rotulado}
@@ -326,28 +330,28 @@ Agora gostaria de saber sobre o equipamento para a vacinação de lactentes ou c
 
 | Código | Item | 1 · Observado | 2 · Referido, não visto | 3 · Não disponível |
 |---|---|:-:|:-:|:-:|
-| 16.1.4.1 | Caixa térmica com conjunto de acumuladores de gelo para porta-vacinas (nota: 4 a 5 acumuladores formam um conjunto) [HHFA 3.2.1.2.6]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 16.1.4.2 | Porta-vacinas com conjunto de acumuladores de gelo [HHFA 3.2.1.2.6]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 16.5.1 | Caixa térmica com conjunto de acumuladores de gelo para porta-vacinas (nota: 4 a 5 acumuladores formam um conjunto) [HHFA 3.2.1.2.6]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 16.5.2 | Porta-vacinas com conjunto de acumuladores de gelo [HHFA 3.2.1.2.6]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
 :::
 
 ::: {.nota .interno}
-**Porque entra.** O texto, as opções e os saltos de 16.1.4.1 a 16.1.4.9 são a tradução de Q2108 (linhas 02 e 03) e de Q2109 a Q2114 do questionário combinado do HHFA de Junho de 2023; as linhas Q2108_01 e Q2115 não entram. A pergunta aplica-se também às unidades que só vacinam em campanhas, porque é aí que a caixa térmica e o porta-vacinas importam.
+**Porque entra.** O texto, as opções e os saltos de 16.5.1 a 16.5.9 são a tradução de Q2108 (linhas 02 e 03) e de Q2109 a Q2114 do questionário combinado do HHFA de Junho de 2023; as linhas Q2108_01 e Q2115 não entram. A pergunta aplica-se também às unidades que só vacinam em campanhas, porque é aí que a caixa térmica e o porta-vacinas importam.
 
 **Remissões.** As mini-arcas contam-se em 10.1.2 e a energia que as alimenta em 6.2.3. A manutenção de rotina dos frigoríficos (4.1.2.2.4) pergunta-se em 22.8.3.
 :::
 
-## 16.1.4.3 · Cadeia de frio — frigorífico para vacinas [NOVO]{.etiqueta .novo}
+## 16.5.3 · Frigorífico para vacinas [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicador.** Percentagem de unidades sanitárias que fazem vacinação com frigorífico a funcionar.
 
-- **Numerador:** unidades com opção 1 em 16.1.4.3 (observado, a funcionar).
+- **Numerador:** unidades com opção 1 em 16.5.3 (observado, a funcionar).
 - **Denominador:** unidades que fazem alguma vacinação (resposta 1 ou 2 em 16.1).
 - **Desagregação:** categoria da unidade (2.6) e província.
 
-**Função no formulário.** Porta de 16.1.4.4 a 16.1.4.9: só continuam as unidades com opção 1 ou 3.
+**Função no formulário.** Porta de 16.5.4 a 16.5.9: só continuam as unidades com opção 1 ou 3.
 
 </details>
 
@@ -386,17 +390,17 @@ Sim, referido:
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Se houver vários frigoríficos, ir ao frigorífico principal de conservação das vacinas. Nas opções 2, 4, 5, 6 e 7, passar a 16.1.5; se a resposta a 16.1 tiver sido «Não, apenas em campanhas», passar à secção 17.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Se houver vários frigoríficos, ir ao frigorífico principal de conservação das vacinas. Nas opções 2, 4, 5, 6 e 7, passar a 16.6.1.
 :::
 
-## 16.1.4.4 e 16.1.4.5 · Cadeia de frio — monitorização da temperatura [NOVO]{.etiqueta .novo}
+## 16.5.4 e 16.5.5 · Monitorização da temperatura [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicador.** Percentagem de unidades sanitárias que fazem vacinação com dispositivo de monitorização da temperatura do frigorífico.
 
-- **Numerador:** unidades com coluna A = 1 e coluna B = 1 em 16.1.4.4 ou em 16.1.4.5.
+- **Numerador:** unidades com coluna A = 1 e coluna B = 1 em 16.5.4 ou em 16.5.5.
 - **Denominador:** unidades que fazem alguma vacinação (resposta 1 ou 2 em 16.1); as unidades que não chegam a esta pergunta contam como não tendo o dispositivo.
 - **Desagregação:** categoria da unidade (2.6) e província.
 
@@ -407,7 +411,7 @@ Sim, referido:
 
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|
-| Linhas 16.1.4.4 e 16.1.4.5, colunas A e B | 3.2.1.2.8 | Unidades com serviços de imunização com dispositivo de monitorização da temperatura do frigorífico<br>*Percentage of facilities offering immunization services with temperature monitoring device for the refrigerator* | (Q2110_1A = 1 e Q2110_1B = 1) ou (Q2110_2A = 1 e Q2110_2B = 1); entre as unidades que vacinam (Q2100 = 1). Aqui: 16.1 = 1 ou 2. O código 8 (não sabe) do HHFA é aqui 98 |
+| Linhas 16.5.4 e 16.5.5, colunas A e B | 3.2.1.2.8 | Unidades com serviços de imunização com dispositivo de monitorização da temperatura do frigorífico<br>*Percentage of facilities offering immunization services with temperature monitoring device for the refrigerator* | (Q2110_1A = 1 e Q2110_1B = 1) ou (Q2110_2A = 1 e Q2110_2B = 1); entre as unidades que vacinam (Q2100 = 1). Aqui: 16.1 = 1 ou 2. O código 8 (não sabe) do HHFA é aqui 98 |
 :::
 
 ::: {.enunciado .rotulado}
@@ -417,7 +421,7 @@ Para cada item que eu perguntar, por favor mostre-me o item e diga-me se está a
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Na linha 16.1.4.4, se A = 2, passar à linha 16.1.4.5. Na linha 16.1.4.5, se A = 2, B = 2 ou B = 98, passar a 16.1.5; se a resposta a 16.1 tiver sido «Não, apenas em campanhas», passar à secção 17.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Na linha 16.5.4, se A = 2, passar à linha 16.5.5. Na linha 16.5.5, se A = 2, B = 2 ou B = 98, passar a 16.6.1.
 :::
 
 ::: {.grelha .rotulado}
@@ -428,22 +432,22 @@ Para cada item que eu perguntar, por favor mostre-me o item e diga-me se está a
 
 | Código | Item | A · Disponível | B · A funcionar |
 |---|---|:-:|:-:|
-| 16.1.4.4 | Registador contínuo de temperatura [HHFA 3.2.1.2.8]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 | ☐ 1 ☐ 2 ☐ 98 |
-| 16.1.4.5 | Termómetro [HHFA 3.2.1.2.8]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 | ☐ 1 ☐ 2 ☐ 98 |
+| 16.5.4 | Registador contínuo de temperatura [HHFA 3.2.1.2.8]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 | ☐ 1 ☐ 2 ☐ 98 |
+| 16.5.5 | Termómetro [HHFA 3.2.1.2.8]{.hhfa .cod-hhfa} | ☐ 1 ☐ 2 | ☐ 1 ☐ 2 ☐ 98 |
 :::
 
-## 16.1.4.6 · Cadeia de frio — registo diário da temperatura [NOVO]{.etiqueta .novo}
+## 16.5.6 · Registo diário da temperatura [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicador.** Percentagem de unidades sanitárias que fazem vacinação com a temperatura do frigorífico mantida entre 2 °C e 8 °C.
 
-- **Numerador:** unidades com opção 1 em 16.1.4.6, em 16.1.4.7, em 16.1.4.8 e em 16.1.4.9, as quatro em simultâneo.
+- **Numerador:** unidades com opção 1 em 16.5.6, em 16.5.7, em 16.5.8 e em 16.5.9, as quatro em simultâneo.
 - **Denominador:** unidades que fazem alguma vacinação (resposta 1 ou 2 em 16.1); as unidades que não chegam a estas perguntas contam como não cumprindo.
 - **Desagregação:** categoria da unidade (2.6) e província.
 
-**Função no formulário.** As opções 2 e 3 passam a 16.1.4.9.
+**Função no formulário.** As opções 2 e 3 passam a 16.5.9.
 
 </details>
 
@@ -452,7 +456,7 @@ Para cada item que eu perguntar, por favor mostre-me o item e diga-me se está a
 
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|
-| Opção 1 | 3.2.1.2.9 | Entra no cálculo de 3.2.1.2.9 (ver 16.1.4.9) | Q2111 = 1 |
+| Opção 1 | 3.2.1.2.9 | Entra no cálculo de 3.2.1.2.9 (ver 16.5.9) | Q2111 = 1 |
 :::
 
 ::: {.enunciado .rotulado}
@@ -470,17 +474,17 @@ A temperatura do frigorífico é monitorizada pelo menos uma vez em cada 24 hora
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Nas opções 2 e 3, passar a 16.1.4.9.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Nas opções 2 e 3, passar a 16.5.9.
 :::
 
-## 16.1.4.7 · Cadeia de frio — registo completo nos últimos 30 dias [NOVO]{.etiqueta .novo}
+## 16.5.7 · Registo completo nos últimos 30 dias [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
-**Uso.** Entra no indicador de temperatura mantida entre 2 °C e 8 °C (ver 16.1.4.6).
+**Uso.** Entra no indicador de temperatura mantida entre 2 °C e 8 °C (ver 16.5.6).
 
-**Função no formulário.** A opção 2 passa a 16.1.4.9.
+**Função no formulário.** A opção 2 passa a 16.5.9.
 
 </details>
 
@@ -489,7 +493,7 @@ A temperatura do frigorífico é monitorizada pelo menos uma vez em cada 24 hora
 
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|
-| Opção 1 | 3.2.1.2.9 | Entra no cálculo de 3.2.1.2.9 (ver 16.1.4.9) | Q2112 = 1 |
+| Opção 1 | 3.2.1.2.9 | Entra no cálculo de 3.2.1.2.9 (ver 16.5.9) | Q2112 = 1 |
 :::
 
 ::: {.enunciado .rotulado}
@@ -506,15 +510,15 @@ O registo da temperatura foi preenchido nos últimos 30 dias?
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Rever o registo e verificar se está completo: temperatura anotada pelo menos uma vez por dia nos últimos 30 dias. Na opção 2, passar a 16.1.4.9.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Rever o registo e verificar se está completo: temperatura anotada pelo menos uma vez por dia nos últimos 30 dias. Na opção 2, passar a 16.5.9.
 :::
 
-## 16.1.4.8 · Cadeia de frio — temperatura nos últimos 30 dias [NOVO]{.etiqueta .novo}
+## 16.5.8 · Temperatura nos últimos 30 dias [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
-**Uso.** Entra no indicador de temperatura mantida entre 2 °C e 8 °C (ver 16.1.4.6).
+**Uso.** Entra no indicador de temperatura mantida entre 2 °C e 8 °C (ver 16.5.6).
 
 </details>
 
@@ -523,7 +527,7 @@ O registo da temperatura foi preenchido nos últimos 30 dias?
 
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|
-| Opção 1 | 3.2.1.2.9 | Entra no cálculo de 3.2.1.2.9 (ver 16.1.4.9) | Q2113 = 1 |
+| Opção 1 | 3.2.1.2.9 | Entra no cálculo de 3.2.1.2.9 (ver 16.5.9) | Q2113 = 1 |
 :::
 
 ::: {.enunciado .rotulado}
@@ -543,12 +547,12 @@ A temperatura esteve fora do intervalo de 2 °C a 8 °C, inclusive, nos últimos
 [Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Verificar o registo da temperatura dos 30 dias anteriores para responder à pergunta.
 :::
 
-## 16.1.4.9 · Cadeia de frio — temperatura actual do frigorífico [NOVO]{.etiqueta .novo}
+## 16.5.9 · Temperatura actual do frigorífico [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
-**Uso.** Entra no indicador de temperatura mantida entre 2 °C e 8 °C (ver 16.1.4.6).
+**Uso.** Entra no indicador de temperatura mantida entre 2 °C e 8 °C (ver 16.5.6).
 
 </details>
 
@@ -557,7 +561,7 @@ A temperatura esteve fora do intervalo de 2 °C a 8 °C, inclusive, nos últimos
 
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|
-| Opção 1, com 16.1.4.6, 16.1.4.7 e 16.1.4.8 na opção 1 | 3.2.1.2.9 | Unidades com serviços de imunização com a temperatura do frigorífico mantida entre 2 e 8 °C<br>*Percentage of facilities offering immunization services with refrigerator temperature maintained at 2-8C* | Q2111 = 1 e Q2112 = 1 e Q2113 = 1 e Q2114 = 1; entre as unidades que vacinam (Q2100 = 1). Aqui: 16.1 = 1 ou 2. O código 8 (não sabe) do HHFA é aqui 98 |
+| Opção 1, com 16.5.6, 16.5.7 e 16.5.8 na opção 1 | 3.2.1.2.9 | Unidades com serviços de imunização com a temperatura do frigorífico mantida entre 2 e 8 °C<br>*Percentage of facilities offering immunization services with refrigerator temperature maintained at 2-8C* | Q2111 = 1 e Q2112 = 1 e Q2113 = 1 e Q2114 = 1; entre as unidades que vacinam (Q2100 = 1). Aqui: 16.1 = 1 ou 2. O código 8 (não sabe) do HHFA é aqui 98 |
 :::
 
 ::: {.enunciado .rotulado}
@@ -577,18 +581,428 @@ Qual é agora a temperatura no frigorífico?
 98. Ninguém na unidade sabe responder
 :::
 
-::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Se a resposta a 16.1 tiver sido «Não, apenas em campanhas», passar à secção 17.
+## 16.6 · Injecção segura e resíduos da vacinação {.bloco}
+
+## 16.6.1 · Seringas no posto de vacinação [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicador.** Percentagem de unidades que vacinam cujo posto de vacinação usa seringas autobloqueáveis ou descartáveis de uso único.
+
+- **Numerador:** unidades com opção 1 ou 2 em 16.6.1.
+- **Denominador:** unidades que fazem alguma vacinação (resposta 1 ou 2 em 16.1).
+- **Desagregação:** categoria da unidade (2.6) e província.
+
+**Leitura.** As seringas disponíveis na unidade inteira estão em 23.18.17. As opções 1 a 3 exigem observação: o indicador só se compara entre unidades com a mesma forma de recolha (1.4).
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+**Fonte:** medida própria do Mapa Sanitário, ao nível do posto de vacinação. O indicador 2.5.1.1.7 é ao nível da unidade e obtém-se em 23.18.17, que se mantém.
 :::
 
-## 16.1.5 · Procura activa de faltosos — vacinação [NOVO]{.etiqueta .novo}
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+Posso ver as seringas usadas na vacinação neste posto?
+:::
+
+::: {.respostas .rotulado}
+[Opções de resposta]{.rotulo}
+
+1. Sim, observado — seringas autobloqueáveis
+2. Sim, observado — seringas descartáveis de uso único
+3. Sim, observado — outro tipo de seringa
+4. Referido, não visto
+5. Não há seringas no posto hoje
+
+<!-- -->
+
+98. Ninguém na unidade sabe responder
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Autobloqueável é a seringa que trava depois de uma utilização e não pode ser reutilizada. Na recolha sem visita (1.4 diferente de 1), perguntar se há seringas no posto e usar só as respostas 4, 5 e 98.
+:::
+
+## 16.6.2 · Caixa de corto-perfurantes no posto de vacinação [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicador.** Percentagem de unidades que vacinam com caixa de corto-perfurantes em condições de uso no local onde se vacina.
+
+- **Numerador:** unidades com opção 1 em 16.6.2.
+- **Denominador:** unidades que fazem alguma vacinação (resposta 1 ou 2 em 16.1).
+- **Desagregação:** categoria da unidade (2.6) e província.
+
+**Leitura.** As opções 1 a 3 exigem observação: o indicador só se compara entre unidades com a mesma forma de recolha (1.4).
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+**Fonte:** medida própria do Mapa Sanitário — o catálogo do HHFA não tem indicador para este item.
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+Posso ver a caixa onde são colocadas as agulhas e seringas depois de usadas na vacinação?
+:::
+
+::: {.respostas .rotulado}
+[Opções de resposta]{.rotulo}
+
+1. Sim, observada — caixa própria para corto-perfurantes, fechada e não transbordante
+2. Sim, observada — caixa própria, mas cheia ou a transbordar
+3. Sim, observado — outro recipiente que não caixa própria
+4. Referido, não visto
+5. Não há
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Observar no local onde se administra a vacina, não no armazém nem na sala de tratamentos. Na recolha sem visita (1.4 diferente de 1), perguntar se há caixa e usar só as respostas 4 e 5.
+:::
+
+## 16.6.3 · Destino das seringas e frascos usados [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicador.** Distribuição das unidades que vacinam pelo destino final dado ao material usado na vacinação.
+
+- **Numerador:** unidades com cada opção de resposta em 16.6.3.
+- **Denominador:** unidades que fazem alguma vacinação (resposta 1 ou 2 em 16.1).
+- **Desagregação:** categoria da unidade (2.6) e província.
+
+**Leitura.** O destino dos resíduos da unidade inteira está em 6.5 e 6.6; aqui pergunta-se apenas pelo material da vacinação.
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+**Fonte:** medida própria do Mapa Sanitário. As opções seguem a família de respostas do HHFA para o destino final dos resíduos corto-perfurantes.
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+Que destino é dado às agulhas, seringas e frascos depois de usados na vacinação?
+:::
+
+::: {.respostas .rotulado}
+[Opções de resposta]{.rotulo}
+
+1. Incinerador de duas câmaras
+2. Incinerador de uma câmara, tambor ou forno de tijolo
+3. Queima a céu aberto, em fossa ou terreno protegido
+4. Queima a céu aberto, sem protecção
+5. Fossa protegida, sem queima
+6. Fossa ou terreno sem protecção, sem queima
+7. Recolhido para tratamento fora da unidade
+8. Lixo comum
+9. Outro destino *(especificar)*
+
+<!-- -->
+
+98. Ninguém na unidade sabe responder
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Marcar uma única opção, a do destino principal. Se o material sai da unidade, marcar 7 mesmo que haja queima no destino. Se a resposta a 16.1 tiver sido «Não, apenas em campanhas», passar à secção 17.
+:::
+
+::: {.nota .interno}
+Articula-se com a secção 6, que recolhe o destino dos resíduos da unidade inteira, e com a secção 23, que recolhe as condições gerais de prevenção e controlo de infecções. Aqui a pergunta é do posto de vacinação, porque é onde o material é gerado e onde a segregação acontece ou não acontece.
+:::
+
+## 16.7 · Registo da pessoa vacinada {.bloco}
+
+## 16.7.1 · Suporte do registo [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicadores.**
+
+- Percentagem de unidades que vacinam com registo individual da vacinação.
+  - **Numerador:** unidades com opção 1 a 4 em 16.7.1.
+- Distribuição das unidades que vacinam pelo suporte do registo.
+  - **Numerador:** unidades com cada opção de resposta.
+
+<!-- -->
+
+- **Denominador (de todos):** unidades com resposta 1 em 16.1.
+- **Desagregação:** categoria da unidade (2.6) e província.
+
+**Função no formulário.** É a porta de 16.7.2. O suporte do registo da informação dos utentes em geral está na secção 7.
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+**Fonte:** medida própria do Mapa Sanitário — o catálogo do HHFA não tem indicador para este item.
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+Como é registada a vacinação de cada pessoa nesta unidade sanitária?
+:::
+
+::: {.respostas .rotulado}
+[Opções de resposta]{.rotulo}
+
+1. Livro ou registo em papel do Programa Alargado de Vacinação
+2. Ficha individual em papel
+3. Sistema electrónico
+4. Papel e sistema electrónico
+5. Não há registo individual, apenas a contagem de doses
+
+<!-- -->
+
+98. Ninguém na unidade sabe responder
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Nas opções 5 e 98, passar a 16.7.3.
+:::
+
+## 16.7.2 · Campos do registo individual [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicadores.**
+
+- Para cada campo da grelha: percentagem de unidades cujo registo individual contém esse campo.
+  - **Numerador:** unidades com coluna A = 1 na linha.
+  - **Denominador:** unidades com opção 1 a 4 em 16.7.1.
+- Para cada campo da grelha: percentagem de unidades em que o campo está preenchido.
+  - **Numerador:** unidades com coluna B = 1 na linha.
+  - **Denominador:** unidades com opção 1 a 4 em 16.7.1 e recolha presencial com observação (1.4 = 1); as que têm A = 2 contam como não tendo o campo preenchido.
+- Percentagem de unidades cujo registo permite localizar a pessoa vacinada.
+  - **Numerador:** unidades com coluna A = 1 e coluna B = 1 nas quatro linhas de localização: nome (16.7.2.1), nome da mãe ou do responsável (16.7.2.4), morada (16.7.2.5) e contacto telefónico (16.7.2.6).
+  - **Denominador:** o do indicador anterior.
+
+**Desagregação:** categoria da unidade (2.6) e província.
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+**Fonte:** medida própria do Mapa Sanitário — o catálogo do HHFA não tem indicador para este item.
+
+Indicador mais próximo: 4.5.2.6.9 — Unidades que mantêm uma lista de utentes registados para grupos seleccionados (*Percentage of facilities that maintain a panel/list of registered patients for selected patient groups*) — regista a existência da lista, mas não o seu conteúdo.
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+Para cada campo que eu indicar, diga-me se consta do registo de vacinação.
+
+**Só na recolha com visita:** Posso ver o registo de vacinação?
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 16.7.1 = 1, 2, 3 ou 4. A coluna A pergunta-se a todas essas unidades. A coluna B preenche-se só na recolha com visita (1.4 = 1) e nas linhas com A = 1: rever as últimas 10 linhas preenchidas do registo e verificar se o campo está preenchido.
+:::
+
+::: {.grelha .rotulado}
+[Grelha de resposta]{.rotulo}
+
+- **A · Consta do registo:** 1 Sim · 2 Não · 98 Ninguém na unidade sabe responder
+- **B · Verificação, só na recolha com visita:** 1 Em todas · 2 Em algumas · 3 Em nenhuma
+
+| Código | Campo | A · Consta do registo | B · Verificação: preenchido nas últimas 10 linhas |
+|---|---|:-:|:-:|
+| 16.7.2.1 | Nome completo da pessoa vacinada | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 |
+| 16.7.2.2 | Data de nascimento | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 |
+| 16.7.2.3 | Sexo | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 |
+| 16.7.2.4 | Nome da mãe ou do responsável | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 |
+| 16.7.2.5 | Morada — bairro, aldeia ou ponto de referência | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 |
+| 16.7.2.6 | Contacto telefónico | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 |
+| 16.7.2.7 | Número de identificação do utente | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 |
+| 16.7.2.8 | Antigénio administrado | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 |
+| 16.7.2.9 | Número da dose | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 |
+| 16.7.2.10 | Data da administração | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 |
+| 16.7.2.11 | Lote da vacina | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 |
+| 16.7.2.12 | Data marcada para a dose seguinte | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 |
+| 16.7.2.13 | Nome de quem vacinou | ☐ 1 ☐ 2 ☐ 98 | ☐ 1 ☐ 2 ☐ 3 |
+:::
+
+::: {.nota .interno}
+É o quesito mais pesado da secção: 26 campos. Se for preciso aliviar, a coluna B pode reduzir-se às quatro linhas de localização (16.7.2.1, 16.7.2.4, 16.7.2.5 e 16.7.2.6), que são as que sustentam o índice, baixando o quesito para 17 campos.
+:::
+
+## 16.7.3 · Cartão de vacinação entregue ao utente [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicadores.**
+
+- Percentagem de unidades que vacinam que entregam cartão de vacinação, com o cartão observado.
+  - **Numerador:** unidades com opção 1 em 16.7.3.
+- Percentagem de unidades que vacinam que entregam cartão de vacinação, segundo o respondente ou com o cartão observado.
+  - **Numerador:** unidades com opção 1 ou 2.
+
+<!-- -->
+
+- **Denominador (de todos):** unidades com resposta 1 em 16.1. O primeiro indicador só se compara entre unidades com a mesma forma de recolha (1.4).
+- **Desagregação:** categoria da unidade (2.6) e província.
+
+**Leitura.** A opção 3 mostra onde os cartões se esgotaram.
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+**Fonte:** medida própria do Mapa Sanitário — o catálogo do HHFA não tem indicador para este item.
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+É entregue um cartão de vacinação à pessoa vacinada ou ao seu responsável?
+
+**Só na recolha com visita:** Se sim, posso ver um cartão em branco?
+:::
+
+::: {.respostas .rotulado}
+[Opções de resposta]{.rotulo}
+
+1. Sim, observado
+2. Sim, referido, não visto
+3. Não há cartões disponíveis neste momento
+4. Não se entrega cartão
+
+<!-- -->
+
+98. Ninguém na unidade sabe responder
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Na recolha sem visita (1.4 diferente de 1), não usar a resposta 1.
+:::
+
+## 16.7.4 · Informação reportada ao nível superior [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicadores.** Para cada linha da grelha: percentagem de unidades que vacinam que reportam essa informação ao nível superior.
+
+- **Numerador:** unidades com resposta 1 na linha.
+- **Denominador:** unidades com resposta 1 em 16.1. A resposta 98 fica no denominador e fora do numerador.
+- **Desagregação:** categoria da unidade (2.6) e província.
+
+**Leitura.** Lido com 16.7.2, mostra a distância entre o que a unidade regista e o que o sistema recebe. O reporte da informação em geral está na secção 7.
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+**Fonte:** medida própria do Mapa Sanitário — o catálogo do HHFA não tem indicador para este item.
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+No relatório que esta unidade envia ao nível superior, qual desta informação é reportada?
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Ler cada linha e marcar uma resposta em cada uma.
+:::
+
+::: {.grelha .rotulado}
+[Grelha de resposta]{.rotulo}
+
+| Código | Informação | 1 · Sim | 2 · Não | 98 · Ninguém na unidade sabe responder |
+|---|---|:-:|:-:|:-:|
+| 16.7.4.1 | Doses administradas por antigénio | ☐ | ☐ | ☐ |
+| 16.7.4.2 | Doses administradas por número da dose | ☐ | ☐ | ☐ |
+| 16.7.4.3 | Doses administradas por grupo etário | ☐ | ☐ | ☐ |
+| 16.7.4.4 | Crianças que completaram o calendário | ☐ | ☐ | ☐ |
+| 16.7.4.5 | Crianças com doses em atraso | ☐ | ☐ | ☐ |
+| 16.7.4.6 | Frascos abertos e doses desperdiçadas | ☐ | ☐ | ☐ |
+| 16.7.4.7 | Rupturas de stock por antigénio | ☐ | ☐ | ☐ |
+| 16.7.4.8 | Excursões de temperatura do frigorífico (fora de 2 °C a 8 °C) | ☐ | ☐ | ☐ |
+:::
+
+## 16.8 · Faltosos e procura activa {.bloco}
+
+## 16.8.1 · Registo nominal de faltosos [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicadores.**
+
+- Percentagem de unidades que vacinam que mantêm uma lista nominal das crianças com doses em atraso, com a lista observada.
+  - **Numerador:** unidades com opção 1 em 16.8.1.
+- Percentagem de unidades que vacinam que mantêm essa lista, segundo o respondente ou com a lista observada.
+  - **Numerador:** unidades com opção 1 ou 2.
+
+<!-- -->
+
+- **Denominador (de todos):** unidades com resposta 1 em 16.1. O primeiro indicador só se compara entre unidades com a mesma forma de recolha (1.4).
+- **Desagregação:** categoria da unidade (2.6) e província.
+
+**Leitura.** A lista com o nome de cada criança é a condição da procura activa perguntada em 16.8.2.
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+**Fonte:** medida própria do Mapa Sanitário — o catálogo do HHFA não tem indicador para este item.
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+Esta unidade mantém uma lista das crianças com doses de vacina em atraso, com o nome de cada uma?
+
+**Só na recolha com visita:** Se sim, posso ver a lista do último mês?
+:::
+
+::: {.respostas .rotulado}
+[Opções de resposta]{.rotulo}
+
+1. Sim, observada
+2. Sim, referida, não vista
+3. Não há lista nominal, apenas a contagem de faltosos
+4. Não há registo de faltosos
+
+<!-- -->
+
+98. Ninguém na unidade sabe responder
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Na recolha sem visita (1.4 diferente de 1), não usar a resposta 1: se o respondente diz que a lista existe, marcar 2.
+:::
+
+## 16.8.2 · Procura activa de faltosos [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicador.** Percentagem de unidades que vacinam que registam as crianças com doses de vacina em atraso e as procuram activamente para completar o calendário.
 
-- **Numerador:** unidades com opção 1 em 16.1.5.
+- **Numerador:** unidades com opção 1 em 16.8.2.
 - **Denominador:** unidades com resposta 1 em 16.1.
 - **Desagregação:** a opção 2 (registo da falta sem procura activa) lê-se à parte.
 
@@ -629,5 +1043,5 @@ Quando uma criança tem uma dose de vacina em atraso, esta unidade sanitária id
 ::: {.nota .interno}
 **Porque entra.** A continuidade dos cuidados depende de a unidade saber quem faltou e ir procurá-lo. A mesma pergunta repete-se em cada linha de cuidado com consultas marcadas e, no fim, em 19.4.2, como função dos ADECOS.
 
-**Verificação a programar.** Na resposta 1, pedir para ver a lista ou o livro de faltosos do último mês.
+**Coerência a programar.** A resposta 1 só é coerente com 16.8.1 = 1 ou 2.
 :::

@@ -508,7 +508,7 @@ O **exame parasitológico de fezes** é o item que o Guião exige no seu mínimo
 :::
 
 ::: {.nota .interno}
-**Pendência para o GEPE, com consequência directa neste bloco.** O Guião remete, na folha 13, para a definição do INSP dos **Laboratórios tipo I e tipo II**. Com o texto dessa norma, três coisas mudam: o agrupamento passa a ser por nível em vez de por disciplina clínica; a leitura passa de descritiva — «esta unidade realiza 14 dos 82 exames» — a cumprimento — «este centro de saúde realiza 11 dos 20 exames exigidos a um Laboratório tipo I»; e a pergunta «quem decidiu que um centro de saúde deve fazer TSH?» passa a ter resposta. Escrevemos já com o agrupamento clínico porque, se a norma chegar, a lista de exames não muda — muda apenas o agrupamento.
+**Agrupamento decidido a 3 de Dezembro de 2026.** Mantém-se por disciplina clínica; os revisores acrescentam exames se for preciso. O Guião remete, na folha 13, para a definição do INSP dos **Laboratórios tipo I e tipo II**: com o texto dessa norma, os exames classificam-se por tipo de laboratório na análise, sem mudar as perguntas.
 :::
 
 ## 13.7 · Imagiologia — porta [ALTERADO]{.etiqueta .alterado}

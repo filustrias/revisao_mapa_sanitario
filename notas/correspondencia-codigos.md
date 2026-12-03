@@ -459,3 +459,17 @@ As tabelas anteriores deste ficheiro usam os códigos antigos.
 | 24.3 (realização de investigação) | 24.3 | Núcleo de investigação |
 | — | 24.5 | Vínculo académico |
 | — | 24.6 | Financiamento para investigação |
+
+## Secção 16 renumerada e ampliada (3 de Dezembro de 2026)
+
+| Antes | Agora | Quesito |
+|---|---|---|
+| 16.1.1 | 16.2 | Periodicidade da vacinação de rotina |
+| 16.1.2 (linhas 16.1.2.1 a 16.1.2.19) | 16.3 (16.3.1 a 16.3.19) | Antigénios oferecidos |
+| 16.1.3 | 16.4 | Rupturas de stock por antigénio |
+| 16.1.4.1 a 16.1.4.9 | 16.5.1 a 16.5.9 | Cadeia de frio |
+| — | 16.6.1 a 16.6.3 | Injecção segura e resíduos da vacinação |
+| — | 16.7.1 a 16.7.4 | Registo da pessoa vacinada |
+| — | 16.8.1 | Registo nominal de faltosos |
+| 16.1.5 | 16.8.2 | Procura activa de faltosos |
+| — | 24.7 e 24.8 | Realização de investigação e publicações |
