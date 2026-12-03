@@ -11,8 +11,8 @@ Estatuto de unidade-escola, acolhimento de estudantes e profissionais em formaç
 
 | Forma de recolha | Todas as portas abertas | Todas as portas fechadas |
 |---|:-:|:-:|
-| Com visita (presencial, com inquiridor) | 5 | 4 |
-| Autorreferida | 3 | 2 |
+| Com visita (presencial, com inquiridor) | 4 | 4 |
+| Autorreferida | 2 | 2 |
 :::
 
 <details class="medir-seccao">

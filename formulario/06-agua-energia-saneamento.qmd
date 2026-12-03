@@ -11,7 +11,7 @@ Fontes de água e de electricidade e a sua disponibilidade, painéis solares e a
 
 | Forma de recolha | Todas as portas abertas | Todas as portas fechadas |
 |---|:-:|:-:|
-| Com visita (presencial, com inquiridor) | 9 | 5 |
+| Com visita (presencial, com inquiridor) | 9 | 6 |
 | Autorreferida | 4 | 2 |
 :::
 

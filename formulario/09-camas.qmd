@@ -9,8 +9,8 @@ Camas instaladas por serviço — enfermarias, cuidados intensivos e intermédio
 
 | Forma de recolha | Todas as portas abertas | Todas as portas fechadas |
 |---|:-:|:-:|
-| Com visita (presencial, com inquiridor) | 17 | 17 |
-| Autorreferida | 12 | 12 |
+| Com visita (presencial, com inquiridor) | 13 | 6 |
+| Autorreferida | 9 | 4 |
 :::
 
 <details class="medir-seccao">

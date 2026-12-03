@@ -139,8 +139,8 @@ Cada secção mostra no cabeçalho o **tempo estimado de aplicação**, em minut
 ::: {.tempo-aplicacao}
 | Forma de coleta | Todas as portas abertas | Todas as portas fechadas |
 |---|:-:|:-:|
-| Com visita (presencial, com inquiridor) | cerca de 7 h 40 min | cerca de 3 h |
-| Autorreferida | cerca de 4 h 30 min | cerca de 2 h |
+| Com visita (presencial, com inquiridor) | cerca de 7 h 30 min | cerca de 2 h 30 min |
+| Autorreferida | cerca de 4 h | cerca de 1 h 30 min |
 :::
 
 Os dois extremos são referências, e uma unidade real fica sempre entre eles:
@@ -155,6 +155,7 @@ A recolha presencial sem observação (1.4 = 2) e a recolha por telefone ficam e
 | Tipo de campo | Com visita | Autorreferida |
 |---|:-:|:-:|
 | Pergunta de escolha | 20 s | 10 s |
+| Pergunta em que se pede para ver um documento, um local ou um equipamento | 45 s | 10 s |
 | Linha de grelha | 10 s | 8 s |
 | Produto verificado na farmácia | 15 s | — |
 
@@ -164,15 +165,16 @@ O cálculo não inclui as deslocações entre serviços nem o tempo de procurar 
 ::: {.caixa .caixa-poupam}
 ### O que as portas poupam
 
-Numa recolha com visita, com as portas fechadas o formulário passa de cerca de sete horas para cerca de três. Estas são as portas com mais peso:
+Numa recolha com visita, com as portas fechadas o formulário passa de cerca de sete horas e meia para cerca de duas e meia. Estas são as portas com mais peso:
 
 | Porta | Portas abertas → fechadas |
 |---|---|
 | **Lista de medicamentos** (14.4 e as portas dos antimaláricos, antituberculosos, antirretrovirais, planeamento familiar e suplementos nutricionais) | Com visita: de cerca de 1 h 55 min para 2 min. Autorreferida: de 43 min para 1 min. |
-| **Gestão da informação** (secção 7): bases de dados electrónicas, relatórios, arquivo dos processos e codificação das causas de morte | De 53 para 27 min |
+| **Gestão da informação** (secção 7): bases de dados electrónicas, relatórios, arquivo dos processos e codificação das causas de morte | De 42 para 22 min |
+| **Especialidades clínicas** (11.1 a 11.29): nas que a unidade não oferece, salta-se o resto da linha | De 29 para 5 min |
 | **Doenças crónicas não transmissíveis** (12.1): se a unidade não as acompanha, a secção 12 fecha-se quase inteira | De 23 min para 1 min |
 | **Laboratório e imagiologia** (13.2 e 13.7): ficam só os testes rápidos, que são exactamente o que um centro de saúde faz | De 20 para 6 min |
-| **Partos, vacinação, VIH e tuberculose** (17.2, 16.1, 18.4 e 18.7) | Vacinação: de 22 para 1 min. As outras, poucos minutos cada, mas que, somados, fazem a diferença num posto de saúde |
+| **Partos, vacinação, VIH e tuberculose** (17.2, 16.1, 18.4 e 18.7) | Vacinação: de 26 para 1 min. As outras, poucos minutos cada, mas que, somados, fazem a diferença num posto de saúde |
 | **Cirurgia** (11.31) e **internamento** (9.1) | Fecham os procedimentos cirúrgicos, as salas de operações e os grupos de internamento da grelha de camas |
 
 **Como avaliar o tamanho.** Na revisão, **avalie o volume por tipo de unidade, e não o volume total.** A pergunta útil não é «são muitas perguntas?». É «quantas destas perguntas chegam de facto a um posto de saúde do Cuanza Sul, e são as certas?».
