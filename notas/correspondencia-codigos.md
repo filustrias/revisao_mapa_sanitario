@@ -433,3 +433,29 @@ Sem renumerar os quesitos existentes. Os quesitos 20.1.4 a 20.1.8 traduzem as pe
 | — | 24.4 | Campo de pesquisa |
 
 Secção 24: medida própria, pedida pela equipa; o HHFA não tem este tema. 20.2.8, 20.2.9 e 20.2.15 ficam como estão.
+
+## Secção 20 renumerada e secção 24 ajustada (3 de Dezembro de 2026)
+
+As tabelas anteriores deste ficheiro usam os códigos antigos.
+
+| Antes | Agora | Quesito |
+|---|---|---|
+| 20.1.1 | 20.1 | Propriedade |
+| 20.1.2 | 20.2 | Gestão |
+| 20.1.3 | 20.3 | Orçamento próprio |
+| 20.1.4 a 20.1.4.2 | 20.4 a 20.4.2 | Gestão de fundos pela unidade |
+| 20.1.5 | 20.5 | Linhas orçamentais |
+| 20.1.6 e 20.1.6.1 | 20.6 e 20.6.1 | Fundos de outras fontes |
+| 20.1.7 a 20.1.7.3.1 | 20.7 a 20.7.3.1 | Taxas cobradas aos utentes |
+| 20.1.8 e 20.1.8.1 | 20.8 e 20.8.1 | Auditoria financeira externa |
+| 20.2.1 a 20.2.8 | 20.9.1 a 20.9.8 | Serviços e órgãos de gestão |
+| 20.2.9.1 e 20.2.9.2 | 20.9.9 | Núcleo de formação permanente (ou continuada), numa só linha |
+| 20.2.10 a 20.2.17 | 20.9.10 a 20.9.17 | Serviços e órgãos de gestão |
+| 20.2.19 | 20.9.18 | Gabinete do utente |
+| 20.2.14.1 a 20.2.14.4 | 20.10.1 a 20.10.4 | Revisão de óbitos |
+| 20.2.13.1 e 20.2.13.2 | 20.11.1 e 20.11.2 | Prevenção e controlo de infecções |
+| 20.2.18.1 a 20.2.18.9 | 20.12.1 a 20.12.9 | Garantia de qualidade |
+| 20.2.19.1 e 20.2.19.2 | 20.13.1 e 20.13.2 | Opinião dos utentes |
+| 24.3 (realização de investigação) | 24.3 | Núcleo de investigação |
+| — | 24.5 | Vínculo académico |
+| — | 24.6 | Financiamento para investigação |

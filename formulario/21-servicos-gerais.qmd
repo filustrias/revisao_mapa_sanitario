@@ -86,7 +86,7 @@ Vou ler uma lista de serviços gerais de apoio. Para cada um, diga-me se existe 
 :::
 
 ::: {.nota .interno}
-Mesma razão de 20.2: a escala de três níveis distingue o serviço que existe e funciona do que existe no organigrama. A lista mantém-se por inteiro, incluindo os serviços sem equivalente internacional — capela, ajardinamento, salão de actos —, que são informação de gestão patrimonial com valor próprio.
+Mesma razão de 20.9: a escala de três níveis distingue o serviço que existe e funciona do que existe no organigrama. A lista mantém-se por inteiro, incluindo os serviços sem equivalente internacional — capela, ajardinamento, salão de actos —, que são informação de gestão patrimonial com valor próprio.
 :::
 
 ## 21.4.1 · Gavetas mortuárias [MANTÉM-SE]{.etiqueta .mantem}

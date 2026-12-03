@@ -230,7 +230,7 @@ Para cada um dos sistemas seguintes, diga-me se a manutenção preventiva ou cor
 
 - **Numerador:** unidades com resposta 1 na linha.
 - **Denominador:** todas as unidades sanitárias inquiridas. As unidades com resposta 2 em 22.2 contam no denominador e não no numerador.
-- **Desagregação:** categoria da unidade (2.6), entidade gestora (20.1.2) e província.
+- **Desagregação:** categoria da unidade (2.6), entidade gestora (20.2) e província.
 
 **Uso.** Mostra quanto da manutenção depende de pessoal da própria unidade, dos técnicos do município ou da província, ou de empresas contratadas — informação para planear as equipas de manutenção e os contratos.
 
@@ -419,7 +419,7 @@ Para cada um dos equipamentos seguintes, diga-me se a manutenção preventiva ou
 
 - **Numerador:** unidades com resposta 1 na linha.
 - **Denominador:** todas as unidades sanitárias inquiridas. As unidades com resposta 2 em 22.6 contam no denominador e não no numerador.
-- **Desagregação:** categoria da unidade (2.6), entidade gestora (20.1.2) e província.
+- **Desagregação:** categoria da unidade (2.6), entidade gestora (20.2) e província.
 
 **Uso.** Como em 22.5, para o equipamento médico, de esterilização e de diagnóstico.
 

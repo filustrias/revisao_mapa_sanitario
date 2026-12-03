@@ -4,14 +4,14 @@ title: "Secção 20 — Gestão"
 
 Propriedade e entidade gestora da unidade, orçamento próprio e financiamento, serviços e órgãos de gestão, revisão de óbitos, prevenção e controlo de infecções, garantia de qualidade e opinião dos utentes.
 
-[93 campos, contra 23 na Ficha 19_01, incluindo a propriedade e a entidade gestora (20.1.1 e 20.1.2) e o orçamento próprio e o financiamento (20.1.3 a 20.1.8).]{.campos}
+[92 campos, contra 23 na Ficha 19_01, incluindo a propriedade e a entidade gestora (20.1 e 20.2) e o orçamento próprio e o financiamento (20.3 a 20.8).]{.campos}
 
 ::: {.tempo-aplicacao}
 **Tempo estimado de aplicação, em minutos**
 
 | Forma de recolha | Todas as portas abertas | Todas as portas fechadas |
 |---|:-:|:-:|
-| Com visita (presencial, com inquiridor) | 25 | 11 |
+| Com visita (presencial, com inquiridor) | 24 | 11 |
 | Autorreferida | 16 | 7 |
 :::
 
@@ -20,30 +20,30 @@ Propriedade e entidade gestora da unidade, orçamento próprio e financiamento, 
 
 | Quesito | O que se obtém |
 |---|---|
-| 20.1.1 | Tipo de proprietário da unidade — leitura de todos os indicadores por essa via [(medida própria do Mapa Sanitário)]{.hhfa} |
-| 20.1.2 | Nível que gere a unidade — nacional, provincial ou municipal [(medida própria do Mapa Sanitário)]{.hhfa} |
-| 20.1.3 | Unidades com orçamento próprio [(1 indicador do HHFA)]{.hhfa} |
-| 20.1.4 a 20.1.4.2 | Autonomia de gestão: fundos geridos pela unidade, conta bancária própria e fins em que decide os gastos [(11 indicadores do HHFA)]{.hhfa} |
-| 20.1.5 | Linhas orçamentais para manutenção, medicamentos e melhoria da qualidade [(6 indicadores do HHFA)]{.hhfa} |
-| 20.1.6 e 20.1.6.1 | Fontes de financiamento e peso de cada uma [(10 indicadores do HHFA)]{.hhfa} |
-| 20.1.7 a 20.1.7.3 | Taxas cobradas aos utentes, por que serviços, e isenções [(18 indicadores do HHFA)]{.hhfa} |
-| 20.1.8 | Unidades com auditoria financeira externa anual [(1 indicador do HHFA)]{.hhfa} |
-| 20.2.1 a 20.2.17 e 20.2.19 | Existência e funcionamento de 18 serviços e órgãos de gestão [(4 indicadores do HHFA)]{.hhfa} |
-| 20.2.14.1 a 20.2.14.4 | Revisão de óbitos, por tipo de óbito, nas unidades com internamento [(5 indicadores do HHFA)]{.hhfa} |
-| 20.2.13.1 e 20.2.13.2 | Prevenção e controlo de infecções: comissão, reuniões multidisciplinares e reunião mais recente [(3 indicadores do HHFA)]{.hhfa} |
-| 20.2.18.1 a 20.2.18.9 | Garantia e melhoria da qualidade [(7 indicadores do HHFA)]{.hhfa} |
-| 20.2.19.1 e 20.2.19.2 | Recolha e análise da opinião dos utentes [(2 indicadores do HHFA)]{.hhfa} |
+| 20.1 | Tipo de proprietário da unidade — leitura de todos os indicadores por essa via [(medida própria do Mapa Sanitário)]{.hhfa} |
+| 20.2 | Nível que gere a unidade — nacional, provincial ou municipal [(medida própria do Mapa Sanitário)]{.hhfa} |
+| 20.3 | Unidades com orçamento próprio [(1 indicador do HHFA)]{.hhfa} |
+| 20.4 a 20.4.2 | Autonomia de gestão: fundos geridos pela unidade, conta bancária própria e fins em que decide os gastos [(11 indicadores do HHFA)]{.hhfa} |
+| 20.5 | Linhas orçamentais para manutenção, medicamentos e melhoria da qualidade [(6 indicadores do HHFA)]{.hhfa} |
+| 20.6 e 20.6.1 | Fontes de financiamento e peso de cada uma [(10 indicadores do HHFA)]{.hhfa} |
+| 20.7 a 20.7.3 | Taxas cobradas aos utentes, por que serviços, e isenções [(18 indicadores do HHFA)]{.hhfa} |
+| 20.8 | Unidades com auditoria financeira externa anual [(1 indicador do HHFA)]{.hhfa} |
+| 20.9.1 a 20.9.18 | Existência e funcionamento de 18 serviços e órgãos de gestão [(4 indicadores do HHFA)]{.hhfa} |
+| 20.10.1 a 20.10.4 | Revisão de óbitos, por tipo de óbito, nas unidades com internamento [(5 indicadores do HHFA)]{.hhfa} |
+| 20.11.1 e 20.11.2 | Prevenção e controlo de infecções: comissão, reuniões multidisciplinares e reunião mais recente [(3 indicadores do HHFA)]{.hhfa} |
+| 20.12.1 a 20.12.9 | Garantia e melhoria da qualidade [(7 indicadores do HHFA)]{.hhfa} |
+| 20.13.1 e 20.13.2 | Recolha e análise da opinião dos utentes [(2 indicadores do HHFA)]{.hhfa} |
 
 </details>
 
-## 20.1.1 Propriedade [ALTERADO]{.etiqueta .alterado}
+## 20.1 Propriedade [ALTERADO]{.etiqueta .alterado}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicador.** Distribuição percentual das unidades sanitárias por tipo de proprietário.
 
-- **Numerador:** unidades com cada opção de resposta em 20.1.1 (1 a 6 e 96).
+- **Numerador:** unidades com cada opção de resposta em 20.1 (1 a 6 e 96).
 - **Denominador:** todas as unidades sanitárias inquiridas.
 - **Desagregação:** categoria da unidade (2.6) e província.
 
@@ -88,18 +88,18 @@ A quem pertence esta unidade sanitária, isto é, quem é o proprietário das in
 **Porque mudou.** A opção «privada não lucrativa» desdobra-se em missão religiosa e organização não governamental, que em Angola têm padrões de financiamento, de pessoal e de permanência muito diferentes. Separá-las custa zero caixas e acrescenta uma leitura nova. Acrescenta-se ainda a propriedade pública não pertencente ao Serviço Nacional de Saúde que não seja militar.
 :::
 
-## 20.1.2 Gestão [ALTERADO]{.etiqueta .alterado}
+## 20.2 Gestão [ALTERADO]{.etiqueta .alterado}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicador.** Distribuição percentual das unidades sanitárias pela entidade responsável pela gestão corrente.
 
-- **Numerador:** unidades com cada opção de resposta em 20.1.2 (1 a 5 e 96).
+- **Numerador:** unidades com cada opção de resposta em 20.2 (1 a 5 e 96).
 - **Denominador:** todas as unidades sanitárias inquiridas.
 - **Desagregação:** categoria da unidade (2.6) e província.
 
-**Função no formulário.** Variável de desagregação de todos os indicadores, em particular para separar a rede gerida pelo nível provincial da gerida pelo nível municipal. Lida com 20.1.1, mostra as unidades em que a gestão não coincide com a propriedade.
+**Função no formulário.** Variável de desagregação de todos os indicadores, em particular para separar a rede gerida pelo nível provincial da gerida pelo nível municipal. Lida com 20.1, mostra as unidades em que a gestão não coincide com a propriedade.
 
 </details>
 
@@ -114,7 +114,7 @@ Variável de desagregação de todos os indicadores. Corresponde à Q116 do HHFA
 ::: {.enunciado .rotulado}
 [Pergunta · ler ao respondente]{.rotulo}
 
-Que entidade é responsável pela gestão corrente desta unidade — isto é, quem toma as decisões de política, nomeia a direcção e exerce a supervisão? Pode ser diferente do proprietário indicado em 20.1.1.
+Que entidade é responsável pela gestão corrente desta unidade — isto é, quem toma as decisões de política, nomeia a direcção e exerce a supervisão? Pode ser diferente do proprietário indicado em 20.1.
 :::
 
 ::: {.instrucao .rotulado}
@@ -139,16 +139,16 @@ Que entidade é responsável pela gestão corrente desta unidade — isto é, qu
 **Porque mudou.** Das opções da Ficha — «pública, privada, mista, outra» —, a gestão pública desdobra-se por nível, para responder à pergunta que importa à descentralização: **qual** nível público gere a unidade. A distinção entre gestão provincial e gestão municipal é central ao desenho da reforma dos cuidados primários e passa assim a ser recolhida. O enunciado passa também a dizer por palavras que a gestão pode não coincidir com a propriedade, para facilitar o preenchimento.
 :::
 
-## 20.1.3 Orçamento próprio [MANTÉM-SE]{.etiqueta .mantem}
+## 20.3 Orçamento próprio [MANTÉM-SE]{.etiqueta .mantem}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicador.** Percentagem de unidades sanitárias com orçamento próprio.
 
-- **Numerador:** unidades com resposta 1 em 20.1.3.
+- **Numerador:** unidades com resposta 1 em 20.3.
 - **Denominador:** todas as unidades sanitárias inquiridas.
-- **Desagregação:** categoria da unidade (2.6), entidade gestora (20.1.2) e província.
+- **Desagregação:** categoria da unidade (2.6), entidade gestora (20.2) e província.
 
 **Uso.** Mostra que unidades gerem recursos próprios, por nível de gestão — informação para a descentralização e para o planeamento financeiro.
 
@@ -179,21 +179,21 @@ Esta unidade sanitária tem orçamento próprio?
 :::
 
 ::: {.nota .interno}
-**Porque está aqui.** Na Ficha, este quesito está no cabeçalho, junto da data da recolha. É um quesito de gestão financeira e passa para esta secção, onde é acompanhado pelas perguntas sobre o financiamento da unidade (20.1.4 a 20.1.8), traduzidas das perguntas 902 a 935 do questionário do HHFA (páginas 35 a 38).
+**Porque está aqui.** Na Ficha, este quesito está no cabeçalho, junto da data da recolha. É um quesito de gestão financeira e passa para esta secção, onde é acompanhado pelas perguntas sobre o financiamento da unidade (20.4 a 20.8), traduzidas das perguntas 902 a 935 do questionário do HHFA (páginas 35 a 38).
 :::
 
-## 20.1.4 Gestão de fundos pela unidade [NOVO]{.etiqueta .novo}
+## 20.4 Gestão de fundos pela unidade [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicador.** Percentagem de unidades sanitárias que gerem directamente fundos para o seu funcionamento.
 
-- **Numerador:** unidades com resposta 1 em 20.1.4.
+- **Numerador:** unidades com resposta 1 em 20.4.
 - **Denominador:** todas as unidades sanitárias inquiridas.
-- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1.1), entidade gestora (20.1.2) e província.
+- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1), entidade gestora (20.2) e província.
 
-**Função no formulário.** É a porta de 20.1.4.1 e 20.1.4.2. As unidades com resposta 2 passam a 20.1.5 e contam como não tendo conta bancária própria nem autonomia no uso dos fundos.
+**Função no formulário.** É a porta de 20.4.1 e 20.4.2. As unidades com resposta 2 passam a 20.5 e contam como não tendo conta bancária própria nem autonomia no uso dos fundos.
 
 </details>
 
@@ -219,19 +219,19 @@ Esta unidade sanitária é directamente responsável pela gestão de fundos para
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Se possível, fazer as perguntas 20.1.4 a 20.1.8 a quem melhor conhece o orçamento da unidade: o administrador, o responsável financeiro ou o director. Se a resposta for «Não», passar a 20.1.5.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Se possível, fazer as perguntas 20.4 a 20.8 a quem melhor conhece o orçamento da unidade: o administrador, o responsável financeiro ou o director. Se a resposta for «Não», passar a 20.5.
 :::
 
-## 20.1.4.1 Conta bancária própria [NOVO]{.etiqueta .novo}
+## 20.4.1 Conta bancária própria [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicador.** Percentagem de unidades sanitárias com conta bancária própria.
 
-- **Numerador:** unidades com resposta 1 em 20.1.4.1.
+- **Numerador:** unidades com resposta 1 em 20.4.1.
 - **Denominador:** todas as unidades sanitárias inquiridas.
-- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1.1), entidade gestora (20.1.2) e província.
+- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1), entidade gestora (20.2) e província.
 
 </details>
 
@@ -250,7 +250,7 @@ Esta unidade sanitária tem uma conta bancária própria?
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 20.1.4 = 1.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 20.4 = 1.
 :::
 
 ::: {.respostas .rotulado}
@@ -260,7 +260,7 @@ Esta unidade sanitária tem uma conta bancária própria?
 2. Não
 :::
 
-## 20.1.4.2 Autonomia no uso dos fundos [NOVO]{.etiqueta .novo}
+## 20.4.2 Autonomia no uso dos fundos [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
@@ -269,7 +269,7 @@ Esta unidade sanitária tem uma conta bancária própria?
 
 - **Numerador:** unidades com resposta 1 na linha.
 - **Denominador:** todas as unidades sanitárias inquiridas. As respostas 98 ficam no denominador e fora do numerador.
-- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1.1), entidade gestora (20.1.2) e província.
+- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1), entidade gestora (20.2) e província.
 
 </details>
 
@@ -296,7 +296,7 @@ Esta unidade sanitária tem autonomia para gerir fundos relacionados com cada um
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 20.1.4 = 1. Ler cada linha e marcar uma resposta em cada uma.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 20.4 = 1. Ler cada linha e marcar uma resposta em cada uma.
 :::
 
 ::: {.grelha .rotulado}
@@ -315,7 +315,7 @@ Esta unidade sanitária tem autonomia para gerir fundos relacionados com cada um
 | 9 | Uso ou transferência de verbas entre linhas orçamentais, para responder a novas necessidades [HHFA 4.2.1.1.11]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
 :::
 
-## 20.1.5 Linhas orçamentais [NOVO]{.etiqueta .novo}
+## 20.5 Linhas orçamentais [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
@@ -323,8 +323,8 @@ Esta unidade sanitária tem autonomia para gerir fundos relacionados com cada um
 **Indicadores.** Para cada linha da grelha: percentagem de unidades sanitárias com uma linha orçamental para esse fim.
 
 - **Numerador:** unidades com resposta 1 na linha.
-- **Denominador:** todas as unidades sanitárias inquiridas. As unidades sem orçamento próprio (20.1.3 = 0) contam como não tendo a linha orçamental.
-- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1.1), entidade gestora (20.1.2) e província.
+- **Denominador:** todas as unidades sanitárias inquiridas. As unidades sem orçamento próprio (20.3 = 0) contam como não tendo a linha orçamental.
+- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1), entidade gestora (20.2) e província.
 
 </details>
 
@@ -348,7 +348,7 @@ O orçamento desta unidade sanitária tem uma linha própria, isto é, uma verba
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 20.1.3 = 1. Ler cada linha e marcar uma resposta em cada uma. Uma despesa paga com verbas diversas ou com o fundo de maneio não conta como linha orçamental. Usar 97 quando o fim não existe na unidade, por exemplo, peças para o laboratório numa unidade sem laboratório.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 20.3 = 1. Ler cada linha e marcar uma resposta em cada uma. Uma despesa paga com verbas diversas ou com o fundo de maneio não conta como linha orçamental. Usar 97 quando o fim não existe na unidade, por exemplo, peças para o laboratório numa unidade sem laboratório.
 :::
 
 ::: {.grelha .rotulado}
@@ -364,18 +364,18 @@ O orçamento desta unidade sanitária tem uma linha própria, isto é, uma verba
 | 6 | Actividades de melhoria da qualidade [HHFA 4.2.1.2.6]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
 :::
 
-## 20.1.6 Fundos de outras fontes [NOVO]{.etiqueta .novo}
+## 20.6 Fundos de outras fontes [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicador.** Percentagem de unidades sanitárias que receberam, no último ano financeiro concluído, fundos de outras fontes além da sua entidade gestora.
 
-- **Numerador:** unidades com resposta 1 em 20.1.6.
+- **Numerador:** unidades com resposta 1 em 20.6.
 - **Denominador:** todas as unidades sanitárias inquiridas.
-- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1.1), entidade gestora (20.1.2) e província.
+- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1), entidade gestora (20.2) e província.
 
-**Função no formulário.** É a porta de 20.1.6.1. As unidades com resposta 2 são financiadas só pela entidade gestora.
+**Função no formulário.** É a porta de 20.6.1. As unidades com resposta 2 são financiadas só pela entidade gestora.
 
 </details>
 
@@ -384,7 +384,7 @@ O orçamento desta unidade sanitária tem uma linha própria, isto é, uma verba
 
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|
-| Resposta 1 (Sim) | — | Porta de 4.2.2.1.1 a 4.2.2.1.10 (ver 20.1.6.1) | Q920 |
+| Resposta 1 (Sim) | — | Porta de 4.2.2.1.1 a 4.2.2.1.10 (ver 20.6.1) | Q920 |
 :::
 
 ::: {.enunciado .rotulado}
@@ -405,19 +405,19 @@ No último ano financeiro concluído, esta unidade sanitária recebeu fundos de 
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — A entidade gestora é a indicada em 20.1.2. Se a resposta for «Não» ou 98, passar a 20.1.7.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — A entidade gestora é a indicada em 20.2. Se a resposta for «Não» ou 98, passar a 20.7.
 :::
 
-## 20.1.6.1 Peso de cada fonte de financiamento [NOVO]{.etiqueta .novo}
+## 20.6.1 Peso de cada fonte de financiamento [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicadores.** Para cada fonte da grelha: percentagem de unidades sanitárias em que essa fonte representa mais de metade do orçamento do último ano financeiro concluído.
 
-- **Numerador:** unidades com valor de 51 a 100 na linha. Na linha da entidade gestora contam também as unidades com resposta 2 em 20.1.6.
+- **Numerador:** unidades com valor de 51 a 100 na linha. Na linha da entidade gestora contam também as unidades com resposta 2 em 20.6.
 - **Denominador:** todas as unidades sanitárias inquiridas.
-- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1.1), entidade gestora (20.1.2) e província.
+- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1), entidade gestora (20.2) e província.
 
 </details>
 
@@ -426,7 +426,7 @@ No último ano financeiro concluído, esta unidade sanitária recebeu fundos de 
 
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|
-| Linha 1 · Valor acima de 50 | 4.2.2.1.1 | Unidades com mais de 50% do financiamento do último ano concluído: entidade gestora da unidade<br>*Percentage of facilities with > 50% funding in last complete financial year from managing authority* | Q922_1 > 50 e < 101; todas as unidades. Aproximado: aqui contam também as unidades sem outras fontes (20.1.6 = 2) |
+| Linha 1 · Valor acima de 50 | 4.2.2.1.1 | Unidades com mais de 50% do financiamento do último ano concluído: entidade gestora da unidade<br>*Percentage of facilities with > 50% funding in last complete financial year from managing authority* | Q922_1 > 50 e < 101; todas as unidades. Aproximado: aqui contam também as unidades sem outras fontes (20.6 = 2) |
 | Linha 2 · Valor acima de 50 | 4.2.2.1.2 | Unidades com mais de 50% do financiamento do último ano concluído: governo central (quando não é a entidade gestora)<br>*Percentage of facilities with > 50% funding in last complete financial year from central government (other than managing authority)* | Q922_2 > 50 e < 101; todas as unidades |
 | Linha 3 · Valor acima de 50 | 4.2.2.1.3 | Unidades com mais de 50% do financiamento do último ano concluído: governo provincial ou administração municipal (quando não é a entidade gestora)<br>*Percentage of facilities with > 50% funding in last complete financial year from local government (other than managing authority)* | Q922_3 > 50 e < 101; todas as unidades |
 | Linha 4 · Valor acima de 50 | 4.2.2.1.4 | Unidades com mais de 50% do financiamento do último ano concluído: seguro social obrigatório<br>*Percentage of facilities with > 50% funding in last complete financial year from social (mandatory) insurance* | Q922_4 > 50 e < 101; todas as unidades |
@@ -445,7 +445,7 @@ No último ano financeiro concluído, que percentagem do orçamento total desta 
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 20.1.6 = 1. Escrever a percentagem, de 0 a 100; aceitar uma estimativa. Escrever 998 se a informação não estiver disponível e 997 se a fonte não se aplicar à unidade. A soma das linhas deve ser 100.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 20.6 = 1. Escrever a percentagem, de 0 a 100; aceitar uma estimativa. Escrever 998 se a informação não estiver disponível e 997 se a fonte não se aplicar à unidade. A soma das linhas deve ser 100.
 :::
 
 ::: {.grelha .rotulado}
@@ -465,18 +465,18 @@ No último ano financeiro concluído, que percentagem do orçamento total desta 
 | 96 | Outra (especificar): \_\_\_\_\_\_\_\_ [HHFA 4.2.2.1.10]{.hhfa .cod-hhfa} | \_\_\_ |
 :::
 
-## 20.1.7 Taxas cobradas aos utentes [NOVO]{.etiqueta .novo}
+## 20.7 Taxas cobradas aos utentes [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicador.** Percentagem de unidades sanitárias que cobram taxas aos utentes por algum serviço.
 
-- **Numerador:** unidades com resposta 1 em 20.1.7.
+- **Numerador:** unidades com resposta 1 em 20.7.
 - **Denominador:** todas as unidades sanitárias inquiridas.
-- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1.1), entidade gestora (20.1.2) e província.
+- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1), entidade gestora (20.2) e província.
 
-**Função no formulário.** É a porta de 20.1.7.1 a 20.1.7.3. As unidades com resposta 2 passam a 20.1.8 e contam como não cobrando nenhum dos serviços da grelha.
+**Função no formulário.** É a porta de 20.7.1 a 20.7.3. As unidades com resposta 2 passam a 20.8 e contam como não cobrando nenhum dos serviços da grelha.
 
 </details>
 
@@ -485,7 +485,7 @@ No último ano financeiro concluído, que percentagem do orçamento total desta 
 
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|
-| Resposta 1 (Sim) | — | Porta de 4.2.2.4 a 4.2.2.6 (ver 20.1.7.1 a 20.1.7.3) | Q926 |
+| Resposta 1 (Sim) | — | Porta de 4.2.2.4 a 4.2.2.6 (ver 20.7.1 a 20.7.3) | Q926 |
 :::
 
 ::: {.enunciado .rotulado}
@@ -502,10 +502,10 @@ Esta unidade sanitária cobra taxas aos utentes por algum serviço de ambulatór
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Se a resposta for «Não», passar a 20.1.8.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Se a resposta for «Não», passar a 20.8.
 :::
 
-## 20.1.7.1 Taxas no ambulatório e no internamento [NOVO]{.etiqueta .novo}
+## 20.7.1 Taxas no ambulatório e no internamento [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
@@ -518,8 +518,8 @@ Esta unidade sanitária cobra taxas aos utentes por algum serviço de ambulatór
 <!-- -->
 
 - **Numerador:** unidades com resposta 1 na linha correspondente.
-- **Denominador:** unidades que prestam esse tipo de atendimento, incluindo as que não cobram taxas (20.1.7 = 2).
-- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1.1), entidade gestora (20.1.2) e província.
+- **Denominador:** unidades que prestam esse tipo de atendimento, incluindo as que não cobram taxas (20.7 = 2).
+- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1), entidade gestora (20.2) e província.
 
 </details>
 
@@ -539,7 +539,7 @@ Esta unidade sanitária cobra taxas aos utentes por algum serviço de cada um de
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 20.1.7 = 1.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 20.7 = 1.
 :::
 
 ::: {.grelha .rotulado}
@@ -551,7 +551,7 @@ Esta unidade sanitária cobra taxas aos utentes por algum serviço de cada um de
 | 2 | Internamento [HHFA 4.2.2.4.1]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
 :::
 
-## 20.1.7.2 Serviços pelos quais se cobram taxas [NOVO]{.etiqueta .novo}
+## 20.7.2 Serviços pelos quais se cobram taxas [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
@@ -559,8 +559,8 @@ Esta unidade sanitária cobra taxas aos utentes por algum serviço de cada um de
 **Indicadores.** Para cada linha da grelha: percentagem de unidades sanitárias que cobram taxas por esse serviço.
 
 - **Numerador:** unidades com resposta 1 na linha.
-- **Denominador:** nas linhas 1 a 7, 12 e 13, unidades com ambulatório; nas linhas 8 a 11, 14 e 15, unidades com internamento. Entram também as unidades que não cobram taxas (20.1.7 = 2).
-- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1.1), entidade gestora (20.1.2) e província.
+- **Denominador:** nas linhas 1 a 7, 12 e 13, unidades com ambulatório; nas linhas 8 a 11, 14 e 15, unidades com internamento. Entram também as unidades que não cobram taxas (20.7 = 2).
+- **Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1), entidade gestora (20.2) e província.
 
 </details>
 
@@ -593,7 +593,7 @@ Esta unidade sanitária cobra taxas aos utentes por algum dos seguintes serviço
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 20.1.7 = 1. Ler cada linha e marcar uma resposta em cada uma. Se a unidade cobra todos os medicamentos, marcar «Sim» na linha «Todos» e 97 na linha «Alguns» do mesmo tipo de atendimento.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 20.7 = 1. Ler cada linha e marcar uma resposta em cada uma. Se a unidade cobra todos os medicamentos, marcar «Sim» na linha «Todos» e 97 na linha «Alguns» do mesmo tipo de atendimento.
 :::
 
 ::: {.grelha .rotulado}
@@ -618,7 +618,7 @@ Esta unidade sanitária cobra taxas aos utentes por algum dos seguintes serviço
 | 15 | Alguns medicamentos do internamento [HHFA 4.2.2.4.8]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
 :::
 
-## 20.1.7.3 Isenções e descontos nas taxas [NOVO]{.etiqueta .novo}
+## 20.7.3 Isenções e descontos nas taxas [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
@@ -626,13 +626,13 @@ Esta unidade sanitária cobra taxas aos utentes por algum dos seguintes serviço
 **Indicadores.**
 
 - Percentagem de unidades que cobram taxas e têm uma norma ou orientação escrita sobre isenções ou descontos, segundo o respondente.
-  - **Numerador:** unidades com resposta 1 em 20.1.7.3.
-  - **Denominador:** unidades que cobram taxas (resposta 1 em 20.1.7).
+  - **Numerador:** unidades com resposta 1 em 20.7.3.
+  - **Denominador:** unidades que cobram taxas (resposta 1 em 20.7).
 - Percentagem de unidades que cobram taxas em que essa norma foi observada.
-  - **Numerador:** unidades com resposta 1 em 20.1.7.3.1.
-  - **Denominador:** unidades que cobram taxas, com recolha presencial e observação (1.4 = 1); as que responderam 2 em 20.1.7.3 contam como não tendo.
+  - **Numerador:** unidades com resposta 1 em 20.7.3.1.
+  - **Denominador:** unidades que cobram taxas, com recolha presencial e observação (1.4 = 1); as que responderam 2 em 20.7.3 contam como não tendo.
 
-**Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1.1), entidade gestora (20.1.2) e província.
+**Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1), entidade gestora (20.2) e província.
 
 </details>
 
@@ -641,8 +641,8 @@ Esta unidade sanitária cobra taxas aos utentes por algum dos seguintes serviço
 
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|
-| 20.1.7.3.1 · Resposta 1 (Observado) | 4.2.2.6.1 | Unidades que cobram taxas com norma ou orientações escritas sobre isenções ou descontos<br>*Percentage of facilities charging user fees with written policy or guidelines for exemptions or discounts for any user fees* | Q931 = 1 (observado); unidades que cobram taxas (Q929 = 1 ou Q927 = 1) |
-| 20.1.7.3 · Resposta 1 (Sim) | — (medida própria) | O mesmo, declarado | — |
+| 20.7.3.1 · Resposta 1 (Observado) | 4.2.2.6.1 | Unidades que cobram taxas com norma ou orientações escritas sobre isenções ou descontos<br>*Percentage of facilities charging user fees with written policy or guidelines for exemptions or discounts for any user fees* | Q931 = 1 (observado); unidades que cobram taxas (Q929 = 1 ou Q927 = 1) |
+| 20.7.3 · Resposta 1 (Sim) | — (medida própria) | O mesmo, declarado | — |
 :::
 
 ::: {.enunciado .rotulado}
@@ -652,7 +652,7 @@ Existe uma norma ou orientação escrita sobre isenções ou descontos nas taxas
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 20.1.7 = 1.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Perguntar só se 20.7 = 1.
 :::
 
 ::: {.respostas .rotulado}
@@ -662,10 +662,10 @@ Existe uma norma ou orientação escrita sobre isenções ou descontos nas taxas
 2. Não
 :::
 
-### 20.1.7.3.1 Verificação da norma sobre isenções e descontos (só na recolha com visita)
+### 20.7.3.1 Verificação da norma sobre isenções e descontos (só na recolha com visita)
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Só na recolha presencial com observação (1.4 = 1) e se 20.1.7.3 = 1. Nas outras formas de recolha, e se 20.1.7.3 = 2, deixar em branco.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Só na recolha presencial com observação (1.4 = 1) e se 20.7.3 = 1. Nas outras formas de recolha, e se 20.7.3 = 2, deixar em branco.
 :::
 
 ::: {.enunciado .rotulado}
@@ -681,7 +681,7 @@ Posso ver esse documento?
 2. Não foi possível ver
 :::
 
-## 20.1.8 Auditoria financeira externa [NOVO]{.etiqueta .novo}
+## 20.8 Auditoria financeira externa [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
@@ -689,13 +689,13 @@ Posso ver esse documento?
 **Indicadores.**
 
 - Percentagem de unidades sanitárias com auditoria externa anual às suas contas, segundo o respondente.
-  - **Numerador:** unidades com resposta 1 em 20.1.8.
+  - **Numerador:** unidades com resposta 1 em 20.8.
   - **Denominador:** todas as unidades sanitárias inquiridas.
 - Percentagem de unidades sanitárias em que o relatório dessa auditoria foi observado.
-  - **Numerador:** unidades com resposta 1 em 20.1.8.1.
-  - **Denominador:** unidades com recolha presencial e observação (1.4 = 1); as que responderam 2 em 20.1.8 contam como não tendo.
+  - **Numerador:** unidades com resposta 1 em 20.8.1.
+  - **Denominador:** unidades com recolha presencial e observação (1.4 = 1); as que responderam 2 em 20.8 contam como não tendo.
 
-**Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1.1), entidade gestora (20.1.2) e província.
+**Desagregação:** categoria da unidade (2.6), tipo de proprietário (20.1), entidade gestora (20.2) e província.
 
 </details>
 
@@ -704,8 +704,8 @@ Posso ver esse documento?
 
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|
-| 20.1.8 · Resposta 1 (Sim) | 4.2.3.1.1 | Unidades com auditoria financeira externa anual<br>*Percentage of facilities that receive an annual external financial audit* | Q935 = 1 ou 2; todas as unidades |
-| 20.1.8.1 · Resposta 1 (Observado) | — (medida própria) | Relatório da auditoria observado | — |
+| 20.8 · Resposta 1 (Sim) | 4.2.3.1.1 | Unidades com auditoria financeira externa anual<br>*Percentage of facilities that receive an annual external financial audit* | Q935 = 1 ou 2; todas as unidades |
+| 20.8.1 · Resposta 1 (Observado) | — (medida própria) | Relatório da auditoria observado | — |
 :::
 
 ::: {.enunciado .rotulado}
@@ -721,10 +721,10 @@ As contas desta unidade sanitária são objecto de uma auditoria externa anual?
 2. Não
 :::
 
-### 20.1.8.1 Verificação do relatório da auditoria externa (só na recolha com visita)
+### 20.8.1 Verificação do relatório da auditoria externa (só na recolha com visita)
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Só na recolha presencial com observação (1.4 = 1) e se 20.1.8 = 1. Nas outras formas de recolha, e se 20.1.8 = 2, deixar em branco.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Só na recolha presencial com observação (1.4 = 1) e se 20.8 = 1. Nas outras formas de recolha, e se 20.8 = 2, deixar em branco.
 :::
 
 ::: {.enunciado .rotulado}
@@ -740,12 +740,12 @@ Posso ver o relatório da auditoria?
 2. Não foi possível ver
 :::
 
-## 20.2.1 a 20.2.17 e 20.2.19 · Lista dos serviços e órgãos de gestão [ALTERADO]{.etiqueta .alterado}
+## 20.9.1 a 20.9.18 · Lista dos serviços e órgãos de gestão [ALTERADO]{.etiqueta .alterado}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
-**Indicadores.** Para cada serviço ou órgão da grelha (20.2.1 a 20.2.17 e 20.2.19):
+**Indicadores.** Para cada serviço ou órgão da grelha (20.9.1 a 20.9.18):
 
 - Percentagem de unidades sanitárias em que o serviço ou órgão existe.
 - Percentagem de unidades sanitárias em que existe e funcionou nos últimos 3 meses.
@@ -757,7 +757,7 @@ Posso ver o relatório da auditoria?
 - **Denominador:** todas as unidades sanitárias inquiridas; para a proporção dos que funcionaram, unidades com resposta 1 ou 2 na linha.
 - **Desagregação:** categoria da unidade (2.6), sobretudo para as comissões, que se esperam nos hospitais.
 
-**Função no formulário.** As linhas 20.2.13 (comissão de infecções) e 20.2.14 (comissão de óbitos) lêem-se com os blocos de actividade correspondentes, 20.2.13.1–20.2.13.2 e 20.2.14.1–20.2.14.4: a actividade pode existir sem o órgão constituído, e o órgão sem actividade. A linha 20.2.19 (gabinete do utente) lê-se com 20.2.19.1 e 20.2.19.2, que medem se a opinião dos utentes é de facto recolhida e analisada. As linhas 20.2.8, 20.2.9.1 e 20.2.9.2 (escola de formação e núcleo de formação permanente) lêem-se com a secção 24, que mede se a unidade é unidade-escola e se recebe pessoas em formação.
+**Função no formulário.** As linhas 20.9.13 (comissão de infecções) e 20.9.14 (comissão de óbitos) lêem-se com os blocos de actividade correspondentes, 20.11.1–20.11.2 e 20.10.1–20.10.4: a actividade pode existir sem o órgão constituído, e o órgão sem actividade. A linha 20.9.18 (gabinete do utente) lê-se com 20.13.1 e 20.13.2, que medem se a opinião dos utentes é de facto recolhida e analisada. As linhas 20.9.8 e 20.9.9 (escola de formação e núcleo de formação permanente) lêem-se com a secção 24, que mede se a unidade é unidade-escola, se recebe pessoas em formação e se tem actividade de investigação.
 
 A diferença entre «existe» e «funcionou» mostra onde o órgão existe no papel sem actividade.
 
@@ -768,14 +768,14 @@ A diferença entre «existe» e «funcionou» mostra onde o órgão existe no pa
 
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|
-| Linha 20.2.7 · Recursos humanos, opções 1 e 2 | 4.1.1.2.1 | Unidades com serviço de apoio de recursos humanos<br>*Percentage of facilities with support services for human resources* | Q520_1 = 1, 2 ou 3; todas as unidades. No HHFA contam os códigos 1, 2 e 3; aqui contam as opções 1 e 2 (existe) |
-| Linha 20.2.5 · Administração, opções 1 e 2 | 4.1.1.2.2 | Unidades com serviço de apoio de finanças e contabilidade<br>*Percentage of facilities with support services for finances/accounting* | Q520_2 = 1, 2 ou 3; todas as unidades. No HHFA contam os códigos 1, 2 e 3; aqui contam as opções 1 e 2 (existe). Aproximado: a Administração faz as vezes do serviço de finanças e contabilidade |
-| Linha 20.2.5 · Administração, opções 1 e 2 | 4.1.1.2.8 | Unidades com unidade de administração geral que gere algum serviço de apoio<br>*Percentage of facilities with general administration unit managing any support services* | Q520_8 = 1, 2 ou 3; todas as unidades. No HHFA contam os códigos 1, 2 e 3; aqui contam as opções 1 e 2 (existe) |
-| Linha 20.2.11 · Assistência social, opções 1 e 2 | 4.1.1.2.3 | Unidades com serviço de apoio de assistência social<br>*Percentage of facilities with support services for social services* | Q520_3 = 1, 2 ou 3; todas as unidades. No HHFA contam os códigos 1, 2 e 3; aqui contam as opções 1 e 2 (existe) |
-| Linha 20.2.13 · Comissão de infecções hospitalares | — (medida própria) | A comissão e as reuniões de prevenção e controlo de infecções medem-se em 20.2.13.1 e 20.2.13.2 | — |
-| Linha 20.2.14 · Comissão de óbitos hospitalares | — (medida própria) | A revisão de óbitos mede-se em 20.2.14.1 a 20.2.14.4 | — |
-| Linha 20.2.19 · Gabinete do utente | — (medida própria) | A recolha e a análise da opinião dos utentes medem-se em 20.2.19.1 e 20.2.19.2 | — |
-| Linhas 20.2.1 a 20.2.4, 20.2.6, 20.2.8, 20.2.9.1, 20.2.9.2, 20.2.10, 20.2.12, 20.2.15, 20.2.16 e 20.2.17 | — (medida própria) |  | — |
+| Linha 20.9.7 · Recursos humanos, opções 1 e 2 | 4.1.1.2.1 | Unidades com serviço de apoio de recursos humanos<br>*Percentage of facilities with support services for human resources* | Q520_1 = 1, 2 ou 3; todas as unidades. No HHFA contam os códigos 1, 2 e 3; aqui contam as opções 1 e 2 (existe) |
+| Linha 20.9.5 · Administração, opções 1 e 2 | 4.1.1.2.2 | Unidades com serviço de apoio de finanças e contabilidade<br>*Percentage of facilities with support services for finances/accounting* | Q520_2 = 1, 2 ou 3; todas as unidades. No HHFA contam os códigos 1, 2 e 3; aqui contam as opções 1 e 2 (existe). Aproximado: a Administração faz as vezes do serviço de finanças e contabilidade |
+| Linha 20.9.5 · Administração, opções 1 e 2 | 4.1.1.2.8 | Unidades com unidade de administração geral que gere algum serviço de apoio<br>*Percentage of facilities with general administration unit managing any support services* | Q520_8 = 1, 2 ou 3; todas as unidades. No HHFA contam os códigos 1, 2 e 3; aqui contam as opções 1 e 2 (existe) |
+| Linha 20.9.11 · Assistência social, opções 1 e 2 | 4.1.1.2.3 | Unidades com serviço de apoio de assistência social<br>*Percentage of facilities with support services for social services* | Q520_3 = 1, 2 ou 3; todas as unidades. No HHFA contam os códigos 1, 2 e 3; aqui contam as opções 1 e 2 (existe) |
+| Linha 20.9.13 · Comissão de infecções hospitalares | — (medida própria) | A comissão e as reuniões de prevenção e controlo de infecções medem-se em 20.11.1 e 20.11.2 | — |
+| Linha 20.9.14 · Comissão de óbitos hospitalares | — (medida própria) | A revisão de óbitos mede-se em 20.10.1 a 20.10.4 | — |
+| Linha 20.9.18 · Gabinete do utente | — (medida própria) | A recolha e a análise da opinião dos utentes medem-se em 20.13.1 e 20.13.2 | — |
+| Linhas 20.9.1 a 20.9.4, 20.9.6, 20.9.8, 20.9.9, 20.9.10, 20.9.12, 20.9.15, 20.9.16 e 20.9.17 | — (medida própria) |  | — |
 :::
 
 ::: {.enunciado .rotulado}
@@ -789,25 +789,24 @@ Vou ler uma lista de serviços e órgãos de gestão. Para cada um, diga-me se e
 
 | Código | Serviço ou órgão de gestão | 1 · Existe e funcionou nos últimos 3 meses | 2 · Existe, mas não funcionou | 3 · Não existe |
 |---|---|:-:|:-:|:-:|
-| 20.2.1 | Admissão e arquivo clínico-estatístico | ☐ | ☐ | ☐ |
-| 20.2.2 | Direcção geral | ☐ | ☐ | ☐ |
-| 20.2.3 | Direcção clínica | ☐ | ☐ | ☐ |
-| 20.2.4 | Direcção pedagógica | ☐ | ☐ | ☐ |
-| 20.2.5 | Administração [HHFA 4.1.1.2.2 · 4.1.1.2.8]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 20.2.6 | Chefias | ☐ | ☐ | ☐ |
-| 20.2.7 | Recursos humanos [HHFA 4.1.1.2.1]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 20.2.8 | Escola de formação de técnicos de saúde | ☐ | ☐ | ☐ |
-| 20.2.9.1 | Núcleo de formação permanente — campo de estágio médico | ☐ | ☐ | ☐ |
-| 20.2.9.2 | Núcleo de formação permanente — campo de estágio de enfermagem | ☐ | ☐ | ☐ |
-| 20.2.10 | Informática e estatística | ☐ | ☐ | ☐ |
-| 20.2.11 | Assistência social [HHFA 4.1.1.2.3]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
-| 20.2.12 | Comissão de ética e deontologia | ☐ | ☐ | ☐ |
-| 20.2.13 | Comissão de infecções hospitalares | ☐ | ☐ | ☐ |
-| 20.2.14 | Comissão de óbitos hospitalares | ☐ | ☐ | ☐ |
-| 20.2.15 | Comissão de medicamentos | ☐ | ☐ | ☐ |
-| 20.2.16 | Comissão de segurança no trabalho | ☐ | ☐ | ☐ |
-| 20.2.17 | Comissão de disciplina e auditoria | ☐ | ☐ | ☐ |
-| 20.2.19 | Gabinete do utente | ☐ | ☐ | ☐ |
+| 20.9.1 | Admissão e arquivo clínico-estatístico | ☐ | ☐ | ☐ |
+| 20.9.2 | Direcção geral | ☐ | ☐ | ☐ |
+| 20.9.3 | Direcção clínica | ☐ | ☐ | ☐ |
+| 20.9.4 | Direcção pedagógica | ☐ | ☐ | ☐ |
+| 20.9.5 | Administração [HHFA 4.1.1.2.2 · 4.1.1.2.8]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 20.9.6 | Chefias | ☐ | ☐ | ☐ |
+| 20.9.7 | Recursos humanos [HHFA 4.1.1.2.1]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 20.9.8 | Escola de formação de técnicos de saúde | ☐ | ☐ | ☐ |
+| 20.9.9 | Núcleo de formação permanente (ou continuada) | ☐ | ☐ | ☐ |
+| 20.9.10 | Informática e estatística | ☐ | ☐ | ☐ |
+| 20.9.11 | Assistência social [HHFA 4.1.1.2.3]{.hhfa .cod-hhfa} | ☐ | ☐ | ☐ |
+| 20.9.12 | Comissão de ética e deontologia | ☐ | ☐ | ☐ |
+| 20.9.13 | Comissão de infecções hospitalares | ☐ | ☐ | ☐ |
+| 20.9.14 | Comissão de óbitos hospitalares | ☐ | ☐ | ☐ |
+| 20.9.15 | Comissão de medicamentos | ☐ | ☐ | ☐ |
+| 20.9.16 | Comissão de segurança no trabalho | ☐ | ☐ | ☐ |
+| 20.9.17 | Comissão de disciplina e auditoria | ☐ | ☐ | ☐ |
+| 20.9.18 | Gabinete do utente | ☐ | ☐ | ☐ |
 :::
 
 ::: {.nota .interno}
@@ -816,24 +815,24 @@ Vou ler uma lista de serviços e órgãos de gestão. Para cada um, diga-me se e
 **Todas as comissões nomeadas se mantêm**, por decisão expressa, incluindo as que não têm equivalente no instrumento internacional.
 :::
 
-## 20.2.14.1 a 20.2.14.4 · Revisão de óbitos [ALTERADO]{.etiqueta .alterado}
+## 20.10.1 a 20.10.4 · Revisão de óbitos [ALTERADO]{.etiqueta .alterado}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicadores.**
 
-- Para cada tipo de óbito da grelha: percentagem de unidades com internamento que fazem revisão formal desses óbitos — qualquer óbito (20.2.14.1), materno (20.2.14.2), neonatal (20.2.14.3), nas 24 horas seguintes a uma intervenção cirúrgica (20.2.14.4).
+- Para cada tipo de óbito da grelha: percentagem de unidades com internamento que fazem revisão formal desses óbitos — qualquer óbito (20.10.1), materno (20.10.2), neonatal (20.10.3), nas 24 horas seguintes a uma intervenção cirúrgica (20.10.4).
 - Percentagem de unidades com internamento que realizaram alguma revisão formal de óbito nos últimos 3 meses.
 - Para cada tipo de óbito: percentagem de unidades com internamento que realizaram revisão desse tipo de óbito nos últimos 3 meses.
 
 <!-- -->
 
 - **Numerador:** por tipo, unidades com coluna A = 1 na linha; para a revisão recente, unidades com coluna B = 1 em qualquer linha; por tipo, coluna B = 1 na linha.
-- **Denominador:** unidades com resposta 1 em 9.1 (internamento). Para a linha 20.2.14.4, unidades com resposta 1 em 9.1 e grande cirurgia (resposta 1, 2 ou 3 em 11.31.2).
+- **Denominador:** unidades com resposta 1 em 9.1 (internamento). Para a linha 20.10.4, unidades com resposta 1 em 9.1 e grande cirurgia (resposta 1, 2 ou 3 em 11.31.2).
 - **Desagregação:** categoria da unidade (2.6).
 
-**Função no formulário.** O bloco só se faz nas unidades com «Sim» em 9.1. A resposta 3 (não houve óbito desse tipo) deixa a coluna B em branco; quando a linha 20.2.14.1 é 3, as restantes linhas ficam por preencher e contam como «não houve».
+**Função no formulário.** O bloco só se faz nas unidades com «Sim» em 9.1. A resposta 3 (não houve óbito desse tipo) deixa a coluna B em branco; quando a linha 20.10.1 é 3, as restantes linhas ficam por preencher e contam como «não houve».
 
 </details>
 
@@ -842,10 +841,10 @@ Vou ler uma lista de serviços e órgãos de gestão. Para cada um, diga-me se e
 
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|
-| Linha 20.2.14.1 · Qualquer óbito — coluna A = 1 | 4.4.3.1.3 | Unidades com internamento com sistema formal de revisão de óbitos para qualquer óbito de doente internado<br>*Percentage of facilities offering inpatient services with formal death review system for any inpatient death* | Q719 = 1; entre as unidades com internamento (no HHFA: Q117 = 2 ou 3, ou Q714 = 1) |
-| Linha 20.2.14.2 · Óbito materno — coluna A = 1 | 4.4.3.1.5 | Unidades com internamento com sistema de revisão de óbitos maternos<br>*Percentage of facilities offering inpatient services with maternal death review system* | Q720_1 = 1; entre as unidades com internamento (no HHFA: Q117 = 2 ou 3, ou Q714 = 1) |
-| Linha 20.2.14.3 · Óbito neonatal — coluna A = 1 | 4.4.3.1.4 | Unidades com internamento com sistema de revisão de óbitos neonatais<br>*Percentage of facilities offering inpatient services with neonatal death review system* | Q720_2 = 1; entre as unidades com internamento (no HHFA: Q117 = 2 ou 3, ou Q714 = 1) |
-| Linha 20.2.14.4 · Óbito nas 24 horas após cirurgia — coluna A = 1 | 4.4.3.3.2 | Unidades com internamento cirúrgico que monitorizam os óbitos ocorridos nas 24 horas seguintes a uma intervenção cirúrgica<br>*Percentage of facilities offering inpatient surgical services that monitor deaths occurring within 24 hours of a surgical procedure* | Q720_3 = 1; entre as unidades com internamento (no HHFA: Q117 = 2 ou 3, ou Q714 = 1) |
+| Linha 20.10.1 · Qualquer óbito — coluna A = 1 | 4.4.3.1.3 | Unidades com internamento com sistema formal de revisão de óbitos para qualquer óbito de doente internado<br>*Percentage of facilities offering inpatient services with formal death review system for any inpatient death* | Q719 = 1; entre as unidades com internamento (no HHFA: Q117 = 2 ou 3, ou Q714 = 1) |
+| Linha 20.10.2 · Óbito materno — coluna A = 1 | 4.4.3.1.5 | Unidades com internamento com sistema de revisão de óbitos maternos<br>*Percentage of facilities offering inpatient services with maternal death review system* | Q720_1 = 1; entre as unidades com internamento (no HHFA: Q117 = 2 ou 3, ou Q714 = 1) |
+| Linha 20.10.3 · Óbito neonatal — coluna A = 1 | 4.4.3.1.4 | Unidades com internamento com sistema de revisão de óbitos neonatais<br>*Percentage of facilities offering inpatient services with neonatal death review system* | Q720_2 = 1; entre as unidades com internamento (no HHFA: Q117 = 2 ou 3, ou Q714 = 1) |
+| Linha 20.10.4 · Óbito nas 24 horas após cirurgia — coluna A = 1 | 4.4.3.3.2 | Unidades com internamento cirúrgico que monitorizam os óbitos ocorridos nas 24 horas seguintes a uma intervenção cirúrgica<br>*Percentage of facilities offering inpatient surgical services that monitor deaths occurring within 24 hours of a surgical procedure* | Q720_3 = 1; entre as unidades com internamento (no HHFA: Q117 = 2 ou 3, ou Q714 = 1) |
 | Coluna B = 1 em qualquer linha | 4.4.3.1.6 | Unidades com internamento com revisão formal de óbito realizada nos últimos 3 meses<br>*Percentage of facilities offering inpatient services with a formal death review conducted in last 3 months* | Q721 = 1; entre as unidades com internamento (no HHFA: Q117 = 2 ou 3, ou Q714 = 1) |
 | Coluna B, linha a linha | — (medida própria) | O catálogo só tem a revisão nos últimos 3 meses para qualquer óbito | — |
 :::
@@ -857,7 +856,7 @@ Para cada tipo de óbito seguinte, diga-me (A) se esta unidade sanitária faz re
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Fazer este bloco apenas nas unidades que declararam ter internamento (9.1). Na coluna A, marcar 3 quando não houve nenhum óbito desse tipo na unidade; nesse caso, a coluna B fica em branco. Se nunca houve óbito nenhum na unidade (linha 20.2.14.1 = 3), terminar o bloco.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Fazer este bloco apenas nas unidades que declararam ter internamento (9.1). Na coluna A, marcar 3 quando não houve nenhum óbito desse tipo na unidade; nesse caso, a coluna B fica em branco. Se nunca houve óbito nenhum na unidade (linha 20.10.1 = 3), terminar o bloco.
 :::
 
 ::: {.grelha .rotulado}
@@ -865,19 +864,19 @@ Para cada tipo de óbito seguinte, diga-me (A) se esta unidade sanitária faz re
 
 | Código | Tipo de óbito | A · Faz revisão formal | B · Revisão realizada nos últimos 3 meses |
 |---|---|:-:|:-:|
-| 20.2.14.1 | Qualquer óbito ocorrido na unidade [HHFA 4.4.3.1.3 · 4.4.3.1.6]{.hhfa .cod-hhfa} | ☐1 Sim ☐2 Não ☐3 Não houve | ☐1 Sim ☐2 Não |
-| 20.2.14.2 | Óbito materno [HHFA 4.4.3.1.5 · 4.4.3.1.6]{.hhfa .cod-hhfa} | ☐1 Sim ☐2 Não ☐3 Não houve | ☐1 Sim ☐2 Não |
-| 20.2.14.3 | Óbito neonatal [HHFA 4.4.3.1.4 · 4.4.3.1.6]{.hhfa .cod-hhfa} | ☐1 Sim ☐2 Não ☐3 Não houve | ☐1 Sim ☐2 Não |
-| 20.2.14.4 | Óbito nas 24 horas seguintes a uma intervenção cirúrgica [HHFA 4.4.3.3.2 · 4.4.3.1.6]{.hhfa .cod-hhfa} | ☐1 Sim ☐2 Não ☐3 Não houve | ☐1 Sim ☐2 Não |
+| 20.10.1 | Qualquer óbito ocorrido na unidade [HHFA 4.4.3.1.3 · 4.4.3.1.6]{.hhfa .cod-hhfa} | ☐1 Sim ☐2 Não ☐3 Não houve | ☐1 Sim ☐2 Não |
+| 20.10.2 | Óbito materno [HHFA 4.4.3.1.5 · 4.4.3.1.6]{.hhfa .cod-hhfa} | ☐1 Sim ☐2 Não ☐3 Não houve | ☐1 Sim ☐2 Não |
+| 20.10.3 | Óbito neonatal [HHFA 4.4.3.1.4 · 4.4.3.1.6]{.hhfa .cod-hhfa} | ☐1 Sim ☐2 Não ☐3 Não houve | ☐1 Sim ☐2 Não |
+| 20.10.4 | Óbito nas 24 horas seguintes a uma intervenção cirúrgica [HHFA 4.4.3.3.2 · 4.4.3.1.6]{.hhfa .cod-hhfa} | ☐1 Sim ☐2 Não ☐3 Não houve | ☐1 Sim ☐2 Não |
 :::
 
 ::: {.nota .interno}
-**Porque mudou.** As perguntas sobre a revisão de óbitos (antigos 19.2.14.4 a 19.2.14.6) passam a uma só grelha, com o tipo de óbito em linha e a revisão nos últimos 3 meses em coluna. A revisão de casos de doentes que não faleceram (antigos 19.2.14.1 a 19.2.14.3) foi retirada por decisão da revisão (29/10/2026); perdem-se dois indicadores do instrumento internacional (4.4.3.1.1 e 4.4.3.1.2). A comissão de óbitos continua na lista de órgãos de gestão (20.2.14).
+**Porque mudou.** As perguntas sobre a revisão de óbitos (antigos 19.2.14.4 a 19.2.14.6) passam a uma só grelha, com o tipo de óbito em linha e a revisão nos últimos 3 meses em coluna. A revisão de casos de doentes que não faleceram (antigos 19.2.14.1 a 19.2.14.3) foi retirada por decisão da revisão (29/10/2026); perdem-se dois indicadores do instrumento internacional (4.4.3.1.1 e 4.4.3.1.2). A comissão de óbitos continua na lista de órgãos de gestão (20.9.14).
 
 **A porta é a actividade e não o órgão:** pergunta-se se a unidade faz revisões de óbitos, o que acontece muitas vezes sem comissão formalmente constituída.
 :::
 
-## 20.2.13.1 e 20.2.13.2 · Prevenção e controlo de infecções — comissão, reuniões e reunião mais recente [ALTERADO]{.etiqueta .alterado}
+## 20.11.1 e 20.11.2 · Prevenção e controlo de infecções — comissão, reuniões e reunião mais recente [ALTERADO]{.etiqueta .alterado}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
@@ -890,7 +889,7 @@ Para cada tipo de óbito seguinte, diga-me (A) se esta unidade sanitária faz re
 
 <!-- -->
 
-- **Numerador:** unidades com coluna A = 1 em 20.2.13.1 (comissão); com coluna A = 1 em 20.2.13.2 (reuniões); com coluna B = 1, 2 ou 3 em qualquer das duas linhas (reunião nos últimos 6 meses).
+- **Numerador:** unidades com coluna A = 1 em 20.11.1 (comissão); com coluna A = 1 em 20.11.2 (reuniões); com coluna B = 1, 2 ou 3 em qualquer das duas linhas (reunião nos últimos 6 meses).
 - **Denominador:** todas as unidades sanitárias inquiridas — o bloco é feito a todas.
 - **Desagregação:** categoria da unidade (2.6).
 
@@ -903,8 +902,8 @@ Para cada tipo de óbito seguinte, diga-me (A) se esta unidade sanitária faz re
 
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|
-| Linha 20.2.13.1 · Comissão técnica — coluna A = 1 | 4.4.1.1.4 | Unidades com comissão técnica de prevenção e controlo de infecções<br>*Percentage of facilities with an IPC technical committee* | Q744_1 = 1; todas as unidades |
-| Linha 20.2.13.2 · Reuniões multidisciplinares — coluna A = 1 | 4.4.1.1.5 | Unidades com reuniões multidisciplinares que analisam os resultados de prevenção e controlo de infecções<br>*Percentage of facilities with multidisciplinary meetings that review IPC results* | Q744_2 = 1; todas as unidades |
+| Linha 20.11.1 · Comissão técnica — coluna A = 1 | 4.4.1.1.4 | Unidades com comissão técnica de prevenção e controlo de infecções<br>*Percentage of facilities with an IPC technical committee* | Q744_1 = 1; todas as unidades |
+| Linha 20.11.2 · Reuniões multidisciplinares — coluna A = 1 | 4.4.1.1.5 | Unidades com reuniões multidisciplinares que analisam os resultados de prevenção e controlo de infecções<br>*Percentage of facilities with multidisciplinary meetings that review IPC results* | Q744_2 = 1; todas as unidades |
 | Coluna B com opção 1, 2 ou 3 em qualquer linha | 4.4.1.1.6 | Unidades com reunião de análise de prevenção e controlo de infecções nos últimos 6 meses<br>*Percentage of facilities with IPC review meeting in last 6 months* | Q747 = 1, 2 ou 3; todas as unidades. No HHFA é uma só pergunta sobre a reunião mais recente; aqui conta a mais recente das duas linhas |
 :::
 
@@ -923,26 +922,26 @@ Vou perguntar sobre a estrutura de gestão da prevenção e controlo de infecç�
 
 | Código | Item | A · Existe nesta unidade | B · Reunião mais recente |
 |---|---|:-:|:-:|
-| 20.2.13.1 | Comissão técnica de prevenção e controlo de infecções [HHFA 4.4.1.1.4 · 4.4.1.1.6]{.hhfa .cod-hhfa} | ☐1 Sim ☐2 Não ☐98 | ☐1 ☐2 ☐3 ☐4 ☐98 |
-| 20.2.13.2 | Reuniões multidisciplinares onde os resultados de prevenção e controlo de infecções são reportados ou analisados [HHFA 4.4.1.1.5 · 4.4.1.1.6]{.hhfa .cod-hhfa} | ☐1 Sim ☐2 Não ☐98 | ☐1 ☐2 ☐3 ☐4 ☐98 |
+| 20.11.1 | Comissão técnica de prevenção e controlo de infecções [HHFA 4.4.1.1.4 · 4.4.1.1.6]{.hhfa .cod-hhfa} | ☐1 Sim ☐2 Não ☐98 | ☐1 ☐2 ☐3 ☐4 ☐98 |
+| 20.11.2 | Reuniões multidisciplinares onde os resultados de prevenção e controlo de infecções são reportados ou analisados [HHFA 4.4.1.1.5 · 4.4.1.1.6]{.hhfa .cod-hhfa} | ☐1 Sim ☐2 Não ☐98 | ☐1 ☐2 ☐3 ☐4 ☐98 |
 :::
 
 ::: {.nota .interno}
 **Porque mudou.** A pergunta sobre a comissão e as reuniões (antigo 19.2.13.1) e a pergunta sobre a reunião mais recente (antigo 19.2.13.2) passam a uma só grelha. Mesmo desenho: a actividade, não o órgão — a segunda linha capta as unidades sem comissão constituída que, apesar disso, discutem infecções. O resto da prevenção e controlo de infecções — normas, pessoal formado, avaliação, limpeza — fica para um bloco próprio, ainda por construir.
 :::
 
-## 20.2.18.1 · Actividades de garantia de qualidade [NOVO]{.etiqueta .novo}
+## 20.12.1 · Actividades de garantia de qualidade [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicador.** Percentagem de unidades sanitárias que realizam rotineiramente actividades de garantia de qualidade em alguma área de serviço.
 
-- **Numerador:** unidades com resposta 1 (Sim) em 20.2.18.1.
+- **Numerador:** unidades com resposta 1 (Sim) em 20.12.1.
 - **Denominador:** todas as unidades sanitárias inquiridas.
 - **Desagregação:** categoria da unidade (2.6) e província.
 
-**Função no formulário.** Porta do bloco da garantia de qualidade. As unidades com «Sim» formam o denominador de 20.2.18.2 a 20.2.18.9 (âmbito, comissão, documentação, ponto focal, formação e apoio externo). As unidades com «Não» terminam o bloco e não entram nesses denominadores; quando algum desses indicadores se exprime sobre toda a rede, contam como unidades que não têm o elemento medido.
+**Função no formulário.** Porta do bloco da garantia de qualidade. As unidades com «Sim» formam o denominador de 20.12.2 a 20.12.9 (âmbito, comissão, documentação, ponto focal, formação e apoio externo). As unidades com «Não» terminam o bloco e não entram nesses denominadores; quando algum desses indicadores se exprime sobre toda a rede, contam como unidades que não têm o elemento medido.
 
 </details>
 
@@ -951,7 +950,7 @@ Vou perguntar sobre a estrutura de gestão da prevenção e controlo de infecç�
 
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|
-| Resposta 1 (Sim) | 4.4.2.3.1 · 4.4.2.3.2 | Entra no cálculo (ver 20.2.18.2) | Q705 = 1 |
+| Resposta 1 (Sim) | 4.4.2.3.1 · 4.4.2.3.2 | Entra no cálculo (ver 20.12.2) | Q705 = 1 |
 :::
 
 ::: {.enunciado .rotulado}
@@ -975,7 +974,7 @@ Esta unidade sanitária realiza rotineiramente actividades de garantia de qualid
 **Quesito inteiramente novo**, e o único acrescento desta subsecção que não tem correspondência em nenhuma caixa da Ficha. O bloco tem nove caixas, quase todas de resposta declarada pelo respondente.
 :::
 
-## 20.2.18.2.1 a 20.2.18.2.10 · Âmbito da garantia de qualidade [ALTERADO]{.etiqueta .alterado}
+## 20.12.2.1 a 20.12.2.10 · Âmbito da garantia de qualidade [ALTERADO]{.etiqueta .alterado}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
@@ -984,12 +983,12 @@ Esta unidade sanitária realiza rotineiramente actividades de garantia de qualid
 
 - Percentagem de unidades com actividades de garantia de qualidade aplicadas em toda a unidade.
 - Percentagem de unidades com actividades de garantia de qualidade apenas em serviços específicos.
-- Para cada serviço da grelha (20.2.18.2.2 a 20.2.18.2.10): percentagem de unidades com actividades de garantia de qualidade que as aplicam nesse serviço.
+- Para cada serviço da grelha (20.12.2.2 a 20.12.2.10): percentagem de unidades com actividades de garantia de qualidade que as aplicam nesse serviço.
 
 <!-- -->
 
-- **Numerador:** unidades com resposta 1 em 20.2.18.2.1 (toda a unidade); com resposta 2 em 20.2.18.2.1 e resposta 1 em pelo menos uma das linhas 20.2.18.2.2 a 20.2.18.2.10 (serviços específicos); por serviço, resposta 1 na linha do serviço ou resposta 1 em 20.2.18.2.1.
-- **Denominador:** unidades com resposta 1 em 20.2.18.1.
+- **Numerador:** unidades com resposta 1 em 20.12.2.1 (toda a unidade); com resposta 2 em 20.12.2.1 e resposta 1 em pelo menos uma das linhas 20.12.2.2 a 20.12.2.10 (serviços específicos); por serviço, resposta 1 na linha do serviço ou resposta 1 em 20.12.2.1.
+- **Denominador:** unidades com resposta 1 em 20.12.1.
 
 </details>
 
@@ -998,9 +997,9 @@ Esta unidade sanitária realiza rotineiramente actividades de garantia de qualid
 
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|
-| Linha 20.2.18.2.1 · Em toda a unidade = Sim, com 20.2.18.1 = 1 | 4.4.2.3.1 | Unidades com actividades de rotina de garantia de qualidade em toda a unidade<br>*Percentage of facilities with routine quality assurance activities: facility-wide* | Q705 = 1 e Q706 = 1; todas as unidades |
-| Linha 20.2.18.2.1 = Não e Sim em pelo menos uma das linhas 20.2.18.2.2 a 20.2.18.2.10, com 20.2.18.1 = 1 | 4.4.2.3.2 | Unidades com actividades de rotina de garantia de qualidade em algum serviço específico<br>*Percentage of facilities with routine quality assurance activities: any specific service* | Q705 = 1 e Q706 = 2; todas as unidades |
-| Linhas 20.2.18.2.2 a 20.2.18.2.10, serviço a serviço | — (medida própria) | O catálogo não pergunta em que serviços | — |
+| Linha 20.12.2.1 · Em toda a unidade = Sim, com 20.12.1 = 1 | 4.4.2.3.1 | Unidades com actividades de rotina de garantia de qualidade em toda a unidade<br>*Percentage of facilities with routine quality assurance activities: facility-wide* | Q705 = 1 e Q706 = 1; todas as unidades |
+| Linha 20.12.2.1 = Não e Sim em pelo menos uma das linhas 20.12.2.2 a 20.12.2.10, com 20.12.1 = 1 | 4.4.2.3.2 | Unidades com actividades de rotina de garantia de qualidade em algum serviço específico<br>*Percentage of facilities with routine quality assurance activities: any specific service* | Q705 = 1 e Q706 = 2; todas as unidades |
+| Linhas 20.12.2.2 a 20.12.2.10, serviço a serviço | — (medida própria) | O catálogo não pergunta em que serviços | — |
 :::
 
 ::: {.enunciado .rotulado}
@@ -1010,7 +1009,7 @@ Essas actividades de garantia de qualidade são aplicadas em toda a unidade? Se 
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Se as actividades abrangem toda a unidade, marcar Sim na linha 20.2.18.2.1 e passar a 20.2.18.3. Caso contrário, marcar Não nessa linha e responder serviço a serviço.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Se as actividades abrangem toda a unidade, marcar Sim na linha 20.12.2.1 e passar a 20.12.3. Caso contrário, marcar Não nessa linha e responder serviço a serviço.
 :::
 
 ::: {.grelha .rotulado}
@@ -1018,33 +1017,33 @@ Essas actividades de garantia de qualidade são aplicadas em toda a unidade? Se 
 
 | Código | Âmbito | 1 · Sim | 2 · Não |
 |---|---|:-:|:-:|
-| 20.2.18.2.1 | Em toda a unidade [HHFA 4.4.2.3.1]{.hhfa .cod-hhfa} | ☐ | ☐ |
-| 20.2.18.2.2 | Consulta externa [HHFA 4.4.2.3.2]{.hhfa .cod-hhfa} | ☐ | ☐ |
-| 20.2.18.2.3 | Internamento [HHFA 4.4.2.3.2]{.hhfa .cod-hhfa} | ☐ | ☐ |
-| 20.2.18.2.4 | Maternidade e partos [HHFA 4.4.2.3.2]{.hhfa .cod-hhfa} | ☐ | ☐ |
-| 20.2.18.2.5 | Urgência [HHFA 4.4.2.3.2]{.hhfa .cod-hhfa} | ☐ | ☐ |
-| 20.2.18.2.6 | Bloco operatório [HHFA 4.4.2.3.2]{.hhfa .cod-hhfa} | ☐ | ☐ |
-| 20.2.18.2.7 | Laboratório [HHFA 4.4.2.3.2]{.hhfa .cod-hhfa} | ☐ | ☐ |
-| 20.2.18.2.8 | Farmácia [HHFA 4.4.2.3.2]{.hhfa .cod-hhfa} | ☐ | ☐ |
-| 20.2.18.2.9 | Vacinação [HHFA 4.4.2.3.2]{.hhfa .cod-hhfa} | ☐ | ☐ |
-| 20.2.18.2.10 | Outro serviço *(especificar)* [HHFA 4.4.2.3.2]{.hhfa .cod-hhfa} | ☐ | ☐ |
+| 20.12.2.1 | Em toda a unidade [HHFA 4.4.2.3.1]{.hhfa .cod-hhfa} | ☐ | ☐ |
+| 20.12.2.2 | Consulta externa [HHFA 4.4.2.3.2]{.hhfa .cod-hhfa} | ☐ | ☐ |
+| 20.12.2.3 | Internamento [HHFA 4.4.2.3.2]{.hhfa .cod-hhfa} | ☐ | ☐ |
+| 20.12.2.4 | Maternidade e partos [HHFA 4.4.2.3.2]{.hhfa .cod-hhfa} | ☐ | ☐ |
+| 20.12.2.5 | Urgência [HHFA 4.4.2.3.2]{.hhfa .cod-hhfa} | ☐ | ☐ |
+| 20.12.2.6 | Bloco operatório [HHFA 4.4.2.3.2]{.hhfa .cod-hhfa} | ☐ | ☐ |
+| 20.12.2.7 | Laboratório [HHFA 4.4.2.3.2]{.hhfa .cod-hhfa} | ☐ | ☐ |
+| 20.12.2.8 | Farmácia [HHFA 4.4.2.3.2]{.hhfa .cod-hhfa} | ☐ | ☐ |
+| 20.12.2.9 | Vacinação [HHFA 4.4.2.3.2]{.hhfa .cod-hhfa} | ☐ | ☐ |
+| 20.12.2.10 | Outro serviço *(especificar)* [HHFA 4.4.2.3.2]{.hhfa .cod-hhfa} | ☐ | ☐ |
 :::
 
 ::: {.nota .interno}
 **Porque mudou.** A escolha entre «toda a unidade» e «serviços específicos» passa a grelha: quando as actividades não abrangem toda a unidade, fica a saber-se em que serviços são feitas. Os dois indicadores do instrumento internacional calculam-se da primeira linha e das restantes.
 :::
 
-## 20.2.18.3 · Comissão de garantia de qualidade [NOVO]{.etiqueta .novo}
+## 20.12.3 · Comissão de garantia de qualidade [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicador.** Percentagem de unidades com actividades de garantia de qualidade que têm comissão de garantia de qualidade.
 
-- **Numerador:** unidades com resposta 1 (Sim) em 20.2.18.3.
-- **Denominador:** unidades com resposta 1 em 20.2.18.1.
+- **Numerador:** unidades com resposta 1 (Sim) em 20.12.3.
+- **Denominador:** unidades com resposta 1 em 20.12.1.
 
-**Função no formulário.** As unidades com «Sim» formam o denominador da frequência das reuniões (20.2.18.4) e da reunião mais recente (20.2.18.5). As unidades com «Não» passam a 20.2.18.6.
+**Função no formulário.** As unidades com «Sim» formam o denominador da frequência das reuniões (20.12.4) e da reunião mais recente (20.12.5). As unidades com «Não» passam a 20.12.6.
 
 </details>
 
@@ -1053,7 +1052,7 @@ Essas actividades de garantia de qualidade são aplicadas em toda a unidade? Se 
 
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|
-| Resposta 1 (Sim) | 4.4.2.3.3 | Entra no cálculo (ver 20.2.18.5) | Q707 = 1 |
+| Resposta 1 (Sim) | 4.4.2.3.3 | Entra no cálculo (ver 20.12.5) | Q707 = 1 |
 :::
 
 ::: {.enunciado .rotulado}
@@ -1070,20 +1069,20 @@ Esta unidade sanitária tem uma comissão de garantia de qualidade?
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Se a resposta for «Não», passar a 20.2.18.6.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Se a resposta for «Não», passar a 20.12.6.
 :::
 
-## 20.2.18.4 · Frequência das reuniões da comissão [NOVO]{.etiqueta .novo}
+## 20.12.4 · Frequência das reuniões da comissão [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicador.** Percentagem de comissões de garantia de qualidade que se reúnem pelo menos a cada 3 meses.
 
-- **Numerador:** unidades com resposta 1 ou 2 em 20.2.18.4. A distribuição completa das opções 1 a 4 mostra a periodicidade das reuniões.
-- **Denominador:** unidades com resposta 1 em 20.2.18.3.
+- **Numerador:** unidades com resposta 1 ou 2 em 20.12.4. A distribuição completa das opções 1 a 4 mostra a periodicidade das reuniões.
+- **Denominador:** unidades com resposta 1 em 20.12.3.
 
-**Função no formulário.** Lê-se com 20.2.18.5: uma comissão declarada como mensal cuja reunião mais recente foi há mais de 6 meses é uma inconsistência a verificar.
+**Função no formulário.** Lê-se com 20.12.5: uma comissão declarada como mensal cuja reunião mais recente foi há mais de 6 meses é uma inconsistência a verificar.
 
 </details>
 
@@ -1112,7 +1111,7 @@ Com que frequência se reúne essa comissão?
 98. Ninguém na unidade sabe responder
 :::
 
-## 20.2.18.5 · Reunião mais recente da comissão [NOVO]{.etiqueta .novo}
+## 20.12.5 · Reunião mais recente da comissão [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
@@ -1124,8 +1123,8 @@ Com que frequência se reúne essa comissão?
 
 <!-- -->
 
-- **Numerador:** unidades com resposta 1 em 20.2.18.3 e resposta 1 ou 2 em 20.2.18.5.
-- **Denominador:** unidades com resposta 1 em 20.2.18.1 (primeiro indicador); unidades com resposta 1 em 20.2.18.3 (proporção das comissões).
+- **Numerador:** unidades com resposta 1 em 20.12.3 e resposta 1 ou 2 em 20.12.5.
+- **Denominador:** unidades com resposta 1 em 20.12.1 (primeiro indicador); unidades com resposta 1 em 20.12.3 (proporção das comissões).
 
 </details>
 
@@ -1134,7 +1133,7 @@ Com que frequência se reúne essa comissão?
 
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|
-| Opções 1 e 2 (nos últimos 3 meses), com 20.2.18.3 = 1 | 4.4.2.3.3 | Unidades com comissão de garantia de qualidade que se reuniu nos últimos 3 meses<br>*Percentage of facilities with quality assurance committee that met in last 3 months* | Q707 = 1 e Q709 = 1 ou 2; todas as unidades |
+| Opções 1 e 2 (nos últimos 3 meses), com 20.12.3 = 1 | 4.4.2.3.3 | Unidades com comissão de garantia de qualidade que se reuniu nos últimos 3 meses<br>*Percentage of facilities with quality assurance committee that met in last 3 months* | Q707 = 1 e Q709 = 1 ou 2; todas as unidades |
 :::
 
 ::: {.enunciado .rotulado}
@@ -1156,15 +1155,15 @@ Quando foi a reunião mais recente dessa comissão?
 98. Ninguém na unidade sabe responder
 :::
 
-## 20.2.18.6 · Documentação da análise da qualidade [NOVO]{.etiqueta .novo}
+## 20.12.6 · Documentação da análise da qualidade [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicador.** Percentagem de unidades com actividades de garantia de qualidade em que existe documentação, verificada pelo inquiridor, de que a informação de garantia de qualidade é analisada.
 
-- **Numerador:** unidades com resposta 1 (Sim, observado) em 20.2.18.6. Somando a resposta 2 obtém-se a existência declarada.
-- **Denominador:** unidades com resposta 1 em 20.2.18.1.
+- **Numerador:** unidades com resposta 1 (Sim, observado) em 20.12.6. Somando a resposta 2 obtém-se a existência declarada.
+- **Denominador:** unidades com resposta 1 em 20.12.1.
 
 A diferença entre a documentação observada e a apenas referida separa o sistema que funciona do sistema declarado.
 
@@ -1197,18 +1196,18 @@ Existe documentação que mostre que a informação de garantia de qualidade é 
 :::
 
 ::: {.nota .interno}
-O quesito **20.2.18.6** é o que separa um sistema real de um sistema declarado: pede documentação, e distingue «observado» de «referido, não visto».
+O quesito **20.12.6** é o que separa um sistema real de um sistema declarado: pede documentação, e distingue «observado» de «referido, não visto».
 :::
 
-## 20.2.18.7 · Ponto focal para a qualidade [NOVO]{.etiqueta .novo}
+## 20.12.7 · Ponto focal para a qualidade [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicador.** Percentagem de unidades com actividades de garantia de qualidade que têm ponto focal para a melhoria da qualidade e a segurança do doente.
 
-- **Numerador:** unidades com resposta 1 (Sim) em 20.2.18.7.
-- **Denominador:** unidades com resposta 1 em 20.2.18.1.
+- **Numerador:** unidades com resposta 1 (Sim) em 20.12.7.
+- **Denominador:** unidades com resposta 1 em 20.12.1.
 
 </details>
 
@@ -1233,15 +1232,15 @@ Esta unidade sanitária tem um ponto focal para melhoria da qualidade e seguran�
 2. Não
 :::
 
-## 20.2.18.8 · Formação em qualidade [NOVO]{.etiqueta .novo}
+## 20.12.8 · Formação em qualidade [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicador.** Percentagem de unidades com actividades de garantia de qualidade em que algum profissional recebeu formação em melhoria da qualidade ou segurança do doente nos últimos 2 anos.
 
-- **Numerador:** unidades com resposta 1 (Sim) em 20.2.18.8.
-- **Denominador:** unidades com resposta 1 em 20.2.18.1.
+- **Numerador:** unidades com resposta 1 (Sim) em 20.12.8.
+- **Denominador:** unidades com resposta 1 em 20.12.1.
 
 </details>
 
@@ -1266,15 +1265,15 @@ O senhor, ou algum profissional desta unidade, recebeu formação em melhoria da
 2. Não
 :::
 
-## 20.2.18.9 · Apoio externo para a qualidade [NOVO]{.etiqueta .novo}
+## 20.12.9 · Apoio externo para a qualidade [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicador.** Percentagem de unidades com actividades de garantia de qualidade que recebem apoio de parceiros externos para a garantia ou melhoria da qualidade.
 
-- **Numerador:** unidades com resposta 1 (Sim) em 20.2.18.9.
-- **Denominador:** unidades com resposta 1 em 20.2.18.1.
+- **Numerador:** unidades com resposta 1 (Sim) em 20.12.9.
+- **Denominador:** unidades com resposta 1 em 20.12.1.
 - **Desagregação:** província.
 
 </details>
@@ -1304,18 +1303,18 @@ Esta unidade sanitária recebe apoio de parceiros externos na implementação de
 98. Ninguém na unidade sabe responder
 :::
 
-## 20.2.19.1 · Recolha da opinião dos utentes [NOVO]{.etiqueta .novo}
+## 20.13.1 · Recolha da opinião dos utentes [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicador.** Percentagem de unidades sanitárias com procedimento de rotina para recolher ou reportar a opinião dos utentes, verificado pelo inquiridor.
 
-- **Numerador:** unidades com resposta 1 (Sim, observado) em 20.2.19.1. A resposta 2 (referido, não visto) não conta.
+- **Numerador:** unidades com resposta 1 (Sim, observado) em 20.13.1. A resposta 2 (referido, não visto) não conta.
 - **Denominador:** todas as unidades sanitárias inquiridas.
 - **Desagregação:** categoria da unidade (2.6).
 
-**Função no formulário.** Porta de 20.2.19.2: as unidades com resposta 1 ou 2 respondem à frequência da análise; as unidades com resposta 3 (Não) não a fazem. A resposta 1 é condição do indicador de 20.2.19.2.
+**Função no formulário.** Porta de 20.13.2: as unidades com resposta 1 ou 2 respondem à frequência da análise; as unidades com resposta 3 (Não) não a fazem. A resposta 1 é condição do indicador de 20.13.2.
 
 </details>
 
@@ -1325,7 +1324,7 @@ Esta unidade sanitária recebe apoio de parceiros externos na implementação de
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|
 | Opção 1 (Sim, observado) | 4.4.2.3.9 | Unidades com sistema para recolher a opinião dos utentes sobre os serviços<br>*Percentage of facilities with system for eliciting client opinions on facility services* | Q730 = 1; todas as unidades |
-| Opção 1 (Sim, observado) | 4.4.2.3.10 | Entra no cálculo (ver 20.2.19.2) | Faz as vezes da Q731 = 1 |
+| Opção 1 (Sim, observado) | 4.4.2.3.10 | Entra no cálculo (ver 20.13.2) | Faz as vezes da Q731 = 1 |
 :::
 
 ::: {.enunciado .rotulado}
@@ -1345,22 +1344,22 @@ Existe nesta unidade sanitária um procedimento de rotina para recolher ou repor
 ::: {.instrucao .rotulado}
 [Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Se a resposta for sim, pedir para ver notas ou relatórios relativos à opinião dos utentes antes de marcar «Sim, observado» ou «Sim, referido, não visto».
 
-Se a resposta for «Não», não fazer 20.2.19.2.
+Se a resposta for «Não», não fazer 20.13.2.
 :::
 
 ::: {.nota .interno}
 O Gabinete do Utente existe na Ficha como caixa e passa a ter o seu conteúdo medido: não se pergunta apenas se existe, mas se a opinião dos utentes é de facto recolhida e analisada, e com que periodicidade. É a única porta de entrada do instrumento para a perspectiva de quem usa os serviços.
 :::
 
-## 20.2.19.2 · Análise da opinião dos utentes [NOVO]{.etiqueta .novo}
+## 20.13.2 · Análise da opinião dos utentes [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
 **Indicador.** Percentagem de unidades sanitárias com sistema de análise da opinião dos utentes pelo menos a cada 3 meses.
 
-- **Numerador:** unidades com resposta 1 em 20.2.19.1 e resposta 1 ou 2 em 20.2.19.2.
-- **Denominador:** todas as unidades sanitárias inquiridas; as unidades sem procedimento observado contam como não tendo análise. Pode ler-se também entre as unidades com resposta 1 em 20.2.19.1.
+- **Numerador:** unidades com resposta 1 em 20.13.1 e resposta 1 ou 2 em 20.13.2.
+- **Denominador:** todas as unidades sanitárias inquiridas; as unidades sem procedimento observado contam como não tendo análise. Pode ler-se também entre as unidades com resposta 1 em 20.13.1.
 
 </details>
 
@@ -1369,7 +1368,7 @@ O Gabinete do Utente existe na Ficha como caixa e passa a ter o seu conteúdo me
 
 | Item do quesito | Código HHFA | Indicador | Cálculo no HHFA |
 |---|---|---|---|
-| Opções 1 e 2 (pelo menos a cada 3 meses), com 20.2.19.1 = 1 | 4.4.2.3.10 | Unidades com sistema de análise da opinião dos utentes pelo menos a cada 3 meses<br>*Percentage of facilities with system of reviewing client feedback at least every 3 months* | Q731 = 1 e Q732 = 1 ou 2; todas as unidades. O formulário não tem pergunta própria equivalente à Q731; faz as vezes dela 20.2.19.1 = 1 |
+| Opções 1 e 2 (pelo menos a cada 3 meses), com 20.13.1 = 1 | 4.4.2.3.10 | Unidades com sistema de análise da opinião dos utentes pelo menos a cada 3 meses<br>*Percentage of facilities with system of reviewing client feedback at least every 3 months* | Q731 = 1 e Q732 = 1 ou 2; todas as unidades. O formulário não tem pergunta própria equivalente à Q731; faz as vezes dela 20.13.1 = 1 |
 :::
 
 ::: {.enunciado .rotulado}

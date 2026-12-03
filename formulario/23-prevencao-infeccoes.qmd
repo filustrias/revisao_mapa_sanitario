@@ -2,7 +2,7 @@
 title: "Secção 23 — Prevenção e controlo de infecções"
 ---
 
-Avaliação da prevenção e controlo de infecções e da higiene das mãos, normas, pessoal designado e formação, limpeza da unidade, equipamento de esterilização observado e artigos de protecção e de precauções padrão. A comissão técnica, as reuniões multidisciplinares e a data da reunião mais recente estão em 20.2.13.1 e 20.2.13.2; o método de esterilização, em 10.2; a gestão dos resíduos, em 6.6 a 6.8.
+Avaliação da prevenção e controlo de infecções e da higiene das mãos, normas, pessoal designado e formação, limpeza da unidade, equipamento de esterilização observado e artigos de protecção e de precauções padrão. A comissão técnica, as reuniões multidisciplinares e a data da reunião mais recente estão em 20.11.1 e 20.11.2; o método de esterilização, em 10.2; a gestão dos resíduos, em 6.6 a 6.8.
 
 [42 campos, todos novos.]{.campos}
 
@@ -32,7 +32,7 @@ Avaliação da prevenção e controlo de infecções e da higiene das mãos, nor
 </details>
 
 ::: {.nota .interno}
-**De onde vem.** Tradução das perguntas 733 a 751 (secção 7.4, «Systems for monitoring and implementing infection prevention and control») e 1225 (reprocessamento do material) e da lista 3003 (secção 30.2, «Commodities for standard precautions») do questionário do HHFA de Junho de 2023. As perguntas 744 e 747 já estão em 20.2.13.1 e 20.2.13.2; a pergunta 1223 (local do reprocessamento) corresponde a 10.2.
+**De onde vem.** Tradução das perguntas 733 a 751 (secção 7.4, «Systems for monitoring and implementing infection prevention and control») e 1225 (reprocessamento do material) e da lista 3003 (secção 30.2, «Commodities for standard precautions») do questionário do HHFA de Junho de 2023. As perguntas 744 e 747 já estão em 20.11.1 e 20.11.2; a pergunta 1223 (local do reprocessamento) corresponde a 10.2.
 
 **Porque é uma secção à parte.** As notas de 6.7 e 10.2 remetiam para um bloco de prevenção e controlo de infecções que ainda não existia. Entra no fim do formulário, para não alterar os códigos das secções anteriores.
 
@@ -371,7 +371,7 @@ Alguma das pessoas encarregadas da monitorização da prevenção e controlo de 
 - **Denominador:** todas as unidades sanitárias inquiridas.
 - **Desagregação:** categoria da unidade (2.6) e província.
 
-**Leitura.** Lê-se com a data da reunião mais recente (20.2.13.1 e 20.2.13.2, coluna B). Conta só o documento observado (resposta 1).
+**Leitura.** Lê-se com a data da reunião mais recente (20.11.1 e 20.11.2, coluna B). Conta só o documento observado (resposta 1).
 
 </details>
 

@@ -9,7 +9,7 @@ Como a unidade regista a informação dos utentes e das consultas — em papel o
 ::: {.nota .interno}
 **O papel conta como sistema de informação.** A maior parte das unidades regista em papel. Nesta secção, cada pergunta sobre registos aplica-se da mesma forma ao papel e ao suporte electrónico, e o suporte é uma resposta à parte. Só as perguntas sobre bases de dados electrónicas (7.3.1, 7.3.3 e 7.3.4) e sobre o programa informático do processo clínico (7.5.6) se restringem às unidades que já usam meios electrónicos. Uma unidade que regista tudo em papel, com livros completos, processos individuais e arquivo organizado, fica com bons resultados em quase todos os indicadores desta secção.
 
-**Quem responde.** As subsecções 7.5 a 7.7 respondem-se melhor com o responsável pela admissão e arquivo clínico-estatístico (20.2.1) ou pela estatística. Se o respondente principal não souber, procurar quem sabe.
+**Quem responde.** As subsecções 7.5 a 7.7 respondem-se melhor com o responsável pela admissão e arquivo clínico-estatístico (20.9.1) ou pela estatística. Se o respondente principal não souber, procurar quem sabe.
 
 **Ordem.** Para não alterar códigos durante a rodada de revisão, o bloco novo sobre o registo da informação dos utentes entra como 7.5, depois dos quesitos existentes. Terminada a rodada, a secção pode ser reordenada para começar pela gestão da informação.
 :::
@@ -841,7 +841,7 @@ De que formas esta unidade guarda as cópias dos relatórios enviados?
 :::
 
 ::: {.nota .interno}
-**Sai do parqueamento.** Com 7.3.10 e 7.3.11 entra a parte da «cadeia de arquivo e reporte» que estava parqueada na secção 20 (20.2.1 + 20.2.10).
+**Sai do parqueamento.** Com 7.3.10 e 7.3.11 entra a parte da «cadeia de arquivo e reporte» que estava parqueada na secção 20 (20.9.1 + 20.9.10).
 :::
 
 ## 7.3.12 Verificação dos três últimos relatórios [NOVO]{.etiqueta .novo}
@@ -1583,7 +1583,7 @@ Quando é preciso o processo de um utente que já foi atendido, com que rapidez 
 - **Denominador:** unidades que prestam esse tipo de atendimento.
 - **Desagregação:** categoria da unidade (2.6) e província.
 
-Lê-se com 20.2.1 (área de admissão e arquivo clínico-estatístico) e com 7.4.1 (pessoa designada para os dados).
+Lê-se com 20.9.1 (área de admissão e arquivo clínico-estatístico) e com 7.4.1 (pessoa designada para os dados).
 
 </details>
 
@@ -1892,7 +1892,7 @@ Quando foi a última vez que alguém de fora da unidade — da direcção munici
 :::
 
 ::: {.nota .interno}
-**Subsecção 7.7 — Codificação dos diagnósticos e das causas de morte.** Segue o HHFA, perguntas 1119 a 1136 (páginas 45 e 46). As perguntas sobre o internamento e sobre as causas de morte aplicam-se às unidades com internamento (9.1); as do ambulatório, a todas. Lê-se com a revisão de óbitos (20.2.14).
+**Subsecção 7.7 — Codificação dos diagnósticos e das causas de morte.** Segue o HHFA, perguntas 1119 a 1136 (páginas 45 e 46). As perguntas sobre o internamento e sobre as causas de morte aplicam-se às unidades com internamento (9.1); as do ambulatório, a todas. Lê-se com a revisão de óbitos (20.9.14).
 :::
 
 ## 7.7.1 Codificação dos diagnósticos [NOVO]{.etiqueta .novo}

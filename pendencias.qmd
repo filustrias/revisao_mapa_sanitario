@@ -16,7 +16,6 @@ Confirmar se o certificado de óbito oficial em Angola segue o modelo internacio
 
 | Quesito ou secção | O que falta decidir |
 |---|---|
-| [1.8.3](formulario/01-identificacao.qmd) · Categoria profissional | Fechar a lista de categorias profissionais, com a nomenclatura nacional de carreiras da saúde. |
 | [7.5.6](formulario/07-conectividade.qmd) · Programa informático do processo clínico electrónico | Confirmar com o GEPE e com os programas de saúde que sistemas estão instalados em Angola e com que nome os profissionais os conhecem. A lista deve ser coerente com a da plataforma de reporte (7.3.6). |
 | [13.3 a 13.6](formulario/13-diagnostico-apoio.qmd) · Blocos de exames | Agrupar os exames pelos Laboratórios tipo I e tipo II do INSP, quando houver o texto da norma. |
 | [16.1.2](formulario/16-vacinacao.qmd) · Antigénios | Confirmar as 19 linhas contra o calendário nacional de vacinação em vigor. |
@@ -32,4 +31,3 @@ Normas nacionais que a proposta invoca e que não estão em nosso poder. Cada um
 | **Calendário nacional de vacinação** em vigor | Confirmar as 19 linhas de antigénios |
 | **Populações-chave definidas pelo PNLS** para a profilaxia pré-exposição ao VIH (PrEP) | Fixar a grelha de 18.2 |
 | **Norma nacional sobre atendimento a sobreviventes de violência sexual**, se existir | Ancorar o enunciado do bloco 11.30 |
-| **Nomenclatura nacional de carreiras da saúde** | Fechar a lista de categorias profissionais de 1.8.3 |

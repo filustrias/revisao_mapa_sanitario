@@ -2,17 +2,17 @@
 title: "Secção 24 — Ensino, formação e investigação"
 ---
 
-Estatuto de unidade-escola, acolhimento de estudantes e profissionais em formação, e investigação em saúde.
+Estatuto de unidade-escola, acolhimento de estudantes e profissionais em formação, investigação em saúde, vínculo académico e financiamento para investigação.
 
-[9 campos. Os órgãos de formação da unidade — escola de formação de técnicos de saúde e núcleo de formação permanente — estão em 20.2.8 e 20.2.9.]{.campos}
+[11 campos. Os órgãos de formação da unidade — escola de formação de técnicos de saúde e núcleo de formação permanente — estão em 20.9.8 e 20.9.9.]{.campos}
 
 ::: {.tempo-aplicacao}
 **Tempo estimado de aplicação, em minutos**
 
 | Forma de recolha | Todas as portas abertas | Todas as portas fechadas |
 |---|:-:|:-:|
-| Com visita (presencial, com inquiridor) | 4 | 2 |
-| Autorreferida | 2 | 1 |
+| Com visita (presencial, com inquiridor) | 4 | 3 |
+| Autorreferida | 3 | 1 |
 :::
 
 <details class="medir-seccao">
@@ -22,8 +22,10 @@ Estatuto de unidade-escola, acolhimento de estudantes e profissionais em formaç
 |---|---|
 | 24.1 | Unidades-escola [(medida própria do Mapa Sanitário)]{.hhfa} |
 | 24.2 e 24.2.1 | Unidades que recebem pessoas em formação, e quem recebem: graduandos, alunos de cursos técnicos, internos e médicos em especialização [(medida própria do Mapa Sanitário)]{.hhfa} |
-| 24.3 | Unidades que realizam investigação em saúde [(medida própria do Mapa Sanitário)]{.hhfa} |
+| 24.3 | Unidades com núcleo de investigação [(medida própria do Mapa Sanitário)]{.hhfa} |
 | 24.4 | Unidades que são campo de pesquisa de outras instituições [(medida própria do Mapa Sanitário)]{.hhfa} |
+| 24.5 | Unidades com vínculo académico com instituições de ensino e investigação, em Angola e fora de Angola [(medida própria do Mapa Sanitário)]{.hhfa} |
+| 24.6 | Unidades que receberam financiamento para investigação [(medida própria do Mapa Sanitário)]{.hhfa} |
 
 </details>
 
@@ -51,7 +53,7 @@ Estatuto de unidade-escola, acolhimento de estudantes e profissionais em formaç
 ::: {.enunciado .rotulado}
 [Pergunta · ler ao respondente]{.rotulo}
 
-Esta unidade sanitária é uma unidade-escola, isto é, está reconhecida oficialmente como local de ensino de profissionais de saúde?
+Esta unidade sanitária é uma unidade-escola, isto é, está reconhecida oficialmente como local de ensino e prática de profissionais de saúde em formação ou especialização?
 :::
 
 ::: {.respostas .rotulado}
@@ -66,7 +68,7 @@ Esta unidade sanitária é uma unidade-escola, isto é, está reconhecida oficia
 :::
 
 ::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — O reconhecimento pode ser um acto oficial ou um acordo com uma instituição de ensino. Receber estagiários, só por si, não faz da unidade uma unidade-escola: isso regista-se em 24.2.
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Receber estagiários ou ter um acordo com uma instituição de ensino, só por si, não faz da unidade uma unidade-escola: isso regista-se em 24.2 e em 24.5.
 :::
 
 ## 24.2 Formação de profissionais na unidade — porta [NOVO]{.etiqueta .novo}
@@ -80,7 +82,7 @@ Esta unidade sanitária é uma unidade-escola, isto é, está reconhecida oficia
 - **Denominador:** todas as unidades sanitárias inquiridas. A resposta 98 fica no denominador e não conta no numerador.
 - **Desagregação:** categoria da unidade (2.6), província e município (2.1 a 2.5).
 
-**Leitura.** Lê-se com 20.2.8, 20.2.9.1 e 20.2.9.2, que registam os órgãos de formação: uma unidade pode receber pessoas em formação sem ter escola nem núcleo de formação.
+**Leitura.** Lê-se com 20.9.8 e 20.9.9, que registam os órgãos de formação: uma unidade pode receber pessoas em formação sem ter escola nem núcleo de formação.
 
 </details>
 
@@ -152,12 +154,12 @@ Nos últimos 12 meses, quais destes grupos fizeram formação nesta unidade sani
 | 96 | Outro grupo (especificar): \_\_\_\_\_\_\_\_ | ☐ | ☐ | ☐ |
 :::
 
-## 24.3 Realização de investigação [NOVO]{.etiqueta .novo}
+## 24.3 Núcleo de investigação [NOVO]{.etiqueta .novo}
 
 <details class="medir">
 <summary>O que este quesito permite medir</summary>
 
-**Indicador.** Percentagem de unidades sanitárias que realizaram investigação em saúde nos últimos 12 meses.
+**Indicador.** Percentagem de unidades sanitárias com um núcleo de investigação.
 
 - **Numerador:** unidades com resposta 1 em 24.3.
 - **Denominador:** todas as unidades sanitárias inquiridas. A resposta 98 fica no denominador e não conta no numerador.
@@ -174,7 +176,7 @@ Nos últimos 12 meses, quais destes grupos fizeram formação nesta unidade sani
 ::: {.enunciado .rotulado}
 [Pergunta · ler ao respondente]{.rotulo}
 
-Nos últimos 12 meses, os profissionais desta unidade sanitária realizaram algum projecto de investigação em saúde, sozinhos ou com outras instituições?
+Esta unidade sanitária possui um núcleo de investigação que coordena a realização das actividades de investigação, seja internamente, seja em parceria com alguma instituição de ensino e investigação?
 :::
 
 ::: {.respostas .rotulado}
@@ -188,10 +190,6 @@ Nos últimos 12 meses, os profissionais desta unidade sanitária realizaram algu
 98. Ninguém na unidade sabe responder
 :::
 
-::: {.instrucao .rotulado}
-[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Não contar os relatórios de rotina, a notificação de doenças nem os inquéritos de supervisão.
-:::
-
 ## 24.4 Campo de pesquisa [NOVO]{.etiqueta .novo}
 
 <details class="medir">
@@ -203,7 +201,7 @@ Nos últimos 12 meses, os profissionais desta unidade sanitária realizaram algu
 - **Denominador:** todas as unidades sanitárias inquiridas. A resposta 98 fica no denominador e não conta no numerador.
 - **Desagregação:** categoria da unidade (2.6), província e município (2.1 a 2.5).
 
-**Leitura.** Lê-se com 24.3: a unidade pode ser campo de pesquisa sem que os seus profissionais façam investigação.
+**Leitura.** Lê-se com 24.3: a unidade pode ser campo de pesquisa sem ter um núcleo de investigação.
 
 </details>
 
@@ -232,4 +230,90 @@ Nos últimos 12 meses, esta unidade sanitária foi campo de pesquisa de universi
 
 ::: {.instrucao .rotulado}
 [Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — Contar também os trabalhos de fim de curso, mestrado ou doutoramento. Não contar este inquérito.
+:::
+
+## 24.5 Vínculo académico [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicadores.**
+
+- Percentagem de unidades sanitárias com vínculo académico activo.
+  - **Numerador:** unidades com resposta 1 ou 2 em 24.5.
+- Percentagem de unidades sanitárias com vínculo académico activo com uma instituição em Angola, e com uma instituição fora de Angola.
+  - **Numerador:** unidades com resposta 1; unidades com resposta 2.
+- Percentagem de unidades sanitárias com vínculo académico inoperante.
+  - **Numerador:** unidades com resposta 3.
+
+<!-- -->
+
+- **Denominador (de todos):** todas as unidades sanitárias inquiridas. A resposta 98 fica no denominador e não conta no numerador.
+- **Desagregação:** categoria da unidade (2.6), província e município (2.1 a 2.5).
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+**Fonte:** medida própria do Mapa Sanitário — o catálogo do HHFA não tem indicador para este item.
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+Esta unidade sanitária possui algum tipo de vínculo académico (Memorando de Entendimento) com alguma instituição de ensino e investigação?
+:::
+
+::: {.respostas .rotulado}
+[Opções de resposta]{.rotulo}
+
+1. Sim, em Angola
+2. Sim, fora de Angola (instituição internacional)
+3. Possui, mas está inoperante
+4. Não possui
+
+<!-- -->
+
+98. Ninguém na unidade sabe responder
+:::
+
+::: {.instrucao .rotulado}
+[Instrução ao inquiridor (não ler para o respondente)]{.rotulo .em-linha} — As respostas 1 e 2 podem marcar-se em conjunto. Marcar 3 só se nenhum dos vínculos estiver activo.
+:::
+
+## 24.6 Financiamento para investigação [NOVO]{.etiqueta .novo}
+
+<details class="medir">
+<summary>O que este quesito permite medir</summary>
+
+**Indicador.** Percentagem de unidades sanitárias que receberam financiamento para investigação nos últimos 12 meses.
+
+- **Numerador:** unidades com resposta 1 em 24.6.
+- **Denominador:** todas as unidades sanitárias inquiridas. A resposta 98 fica no denominador e não conta no numerador.
+- **Desagregação:** categoria da unidade (2.6), província e município (2.1 a 2.5).
+
+</details>
+
+::: {.hhfa .fonte-indicadores}
+**Fonte dos indicadores** · catálogo do HHFA (OMS)
+
+**Fonte:** medida própria do Mapa Sanitário — o catálogo do HHFA não tem indicador para este item.
+:::
+
+::: {.enunciado .rotulado}
+[Pergunta · ler ao respondente]{.rotulo}
+
+Nos últimos 12 meses, esta unidade sanitária recebeu algum tipo de financiamento para investigação?
+:::
+
+::: {.respostas .rotulado}
+[Opções de resposta]{.rotulo}
+
+1. Sim
+2. Não
+
+<!-- -->
+
+98. Ninguém na unidade sabe responder
 :::

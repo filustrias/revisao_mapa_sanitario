@@ -754,7 +754,7 @@ Para cada uma das áreas de especialidade seguintes, diga-me se esta unidade san
 :::
 
 ::: {.nota .interno}
-**Fecho da secção 11.** Decisão de fundo a registar: nesta secção adopta-se o olhar internacional, que é o mais adequado ao objecto, **sem retirar a lista de especialidades da Ficha**. As duas convivem porque respondem a perguntas diferentes — a especialidade diz como a unidade está organizada e serve a gestão da rede; a condição diz o que a unidade consegue resolver e serve o planeamento do cuidado. É o mesmo desenho usado nas comissões de 20.2, onde o órgão e a actividade convivem.
+**Fecho da secção 11.** Decisão de fundo a registar: nesta secção adopta-se o olhar internacional, que é o mais adequado ao objecto, **sem retirar a lista de especialidades da Ficha**. As duas convivem porque respondem a perguntas diferentes — a especialidade diz como a unidade está organizada e serve a gestão da rede; a condição diz o que a unidade consegue resolver e serve o planeamento do cuidado. É o mesmo desenho usado nas comissões de 20.9, onde o órgão e a actividade convivem.
 
 [**81 indicadores do HHFA** nesta secção.]{.hhfa}
 :::

@@ -257,7 +257,17 @@ Quem é o gerente, chefe ou responsável desta unidade sanitária?
   <!-- -->
 
   96. Outro *(especificar)*
-- **1.8.3** Categoria profissional — lista fechada, a definir (ver a pendência no fim da secção)
+- **1.8.3** Categoria profissional:
+  1. Médico
+  2. Enfermeiro
+  3. Odontólogo
+  4. Psicólogo
+  5. Administrador hospitalar
+  6. Técnico de enfermagem
+
+  <!-- -->
+
+  96. Outra *(especificar)*
 - **1.8.4** Telefone — texto
 - **1.8.5** E-mail — texto
 :::
@@ -324,10 +334,4 @@ Responsável pelo preenchimento desta ficha.
 
 ::: {.nota .interno}
 Mantém-se exactamente como está, incluindo o título e os códigos. Enquanto 1.9 nomeia todas as pessoas que responderam, até cinco, 1.10 identifica a pessoa que responde pela ficha no seu todo.
-:::
-
-## Pendência desta secção
-
-::: {.nota}
-**Lista de categorias profissionais (1.8.3).** A lista fechada deve seguir a nomenclatura nacional das carreiras da saúde. A mesma lista servirá também o futuro bloco sobre o pessoal da unidade, pelo que convém defini-la uma só vez com o GEPE e usá-la nos dois lugares.
 :::
